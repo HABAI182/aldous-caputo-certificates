@@ -119,9 +119,9 @@
     73,
     61
    ],
-   "archive_run_windows_seconds": null,
+   "archive_run_windows_seconds": 86.8,
    "archive_run_github_linux_seconds": null,
-   "second_check_windows_seconds": null,
+   "second_check_windows_seconds": 12.3,
    "second_check_github_linux_seconds": null,
    "log": [
     "reports/logs/n7/hashrun_4_2_1.txt"
@@ -236,9 +236,9 @@
     76,
     64
    ],
-   "archive_run_windows_seconds": null,
+   "archive_run_windows_seconds": 91.1,
    "archive_run_github_linux_seconds": null,
-   "second_check_windows_seconds": null,
+   "second_check_windows_seconds": 12.4,
    "second_check_github_linux_seconds": null,
    "log": [
     "reports/logs/n7/hashrun_3_2_1_1.txt"
@@ -548,7 +548,7 @@
    ],
    "archive_run_windows_seconds": null,
    "archive_run_github_linux_seconds": null,
-   "second_check_windows_seconds": null,
+   "second_check_windows_seconds": 135.2,
    "second_check_github_linux_seconds": null,
    "log": [
     "reports/logs/n8_521_json/verify_521_local.txt"
@@ -620,7 +620,7 @@
    "recorded_exact_seconds": [
     329
    ],
-   "archive_run_windows_seconds": null,
+   "archive_run_windows_seconds": 261.8,
    "archive_run_github_linux_seconds": null,
    "second_check_windows_seconds": null,
    "second_check_github_linux_seconds": null,

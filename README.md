@@ -58,7 +58,7 @@ The script downloads missing large files, compares every SHA-256 value, reads pi
 gh release download v1.0.0 -R HABAI182/aldous-caputo-certificates -D certificates/large
 cd certificates/large
 cat exact3b_5_2.pkl.part0 exact3b_5_2.pkl.part1 exact3b_5_2.pkl.part2 > exact3b_5_2.pkl
-sha256sum exact3b_5_2.pkl    # db1ea932b1766f490995116d7e9e544bb74c6db79e1f336260a2aba35851a9fa
+sha256sum -c ../../SHA256SUMS.release
 ```
 
 **Pickle files.** Loading a pickle can execute code. `scripts/scan_pickle.py` lists what a file would import without loading it; the files here refer only to `fractions.Fraction`, NumPy arrays and one empty class. Compare the SHA-256 value first in any case.
@@ -92,7 +92,8 @@ Random seeds are fixed in the programs or in `scripts/jobs.json`. In the exact v
 | `verifiers/` | verification programs and programs that alter certificates |
 | `scripts/` | one-click scripts, job list, pinned versions, pickle scanner |
 | `reports/` | failure counts, limitations, measured times, raw logs |
-| `MANIFEST.json`, `MANIFEST.csv`, `SHA256SUMS` | inventory and checksums (`release:` marks release assets) |
+| `MANIFEST.json`, `MANIFEST.csv` | inventory |
+| `SHA256SUMS`, `SHA256SUMS.release` | checksums of the repository files and of the release assets |
 
 ## Reports
 

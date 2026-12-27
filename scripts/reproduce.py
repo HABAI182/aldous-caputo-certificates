@@ -30,8 +30,9 @@ def sha256(p):
 
 def sums():
     out = {}
-    for line in (ROOT / 'SHA256SUMS').read_text().splitlines():
-        if line.strip(): h, name = line.split(maxsplit=1); out[name.lstrip('*')] = h
+    for source, prefix in (('SHA256SUMS', ''), ('SHA256SUMS.release', 'release:')):
+        for line in (ROOT / source).read_text().splitlines():
+            if line.strip(): h, name = line.split(maxsplit=1); out[prefix + name.lstrip('*')] = h
     return out
 
 def download(name, target):

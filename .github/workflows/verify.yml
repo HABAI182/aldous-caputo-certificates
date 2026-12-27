@@ -3,7 +3,7 @@ name: verify
 on:
   push:
     branches: [main]
-    paths: ['verifiers/**', 'scripts/**', 'certificates/**', 'SHA256SUMS', '.github/workflows/verify.yml']
+    paths: ['verifiers/**', 'scripts/**', 'certificates/**', 'SHA256SUMS*', '.github/workflows/verify.yml']
   workflow_dispatch:
     inputs:
       groups: {description: 'all, or names from scripts/ci_matrix.json separated by commas', type: string, default: all}
