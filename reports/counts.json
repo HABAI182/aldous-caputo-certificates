@@ -1,0 +1,539 @@
+{
+ "controls": {
+  "n7": {
+   "rejected": 3,
+   "falsely_accepted": 0,
+   "unaltered_comparison_passed": 0,
+   "no_verdict": 0
+  },
+  "n8_44": {
+   "rejected": 3,
+   "falsely_accepted": 0,
+   "unaltered_comparison_passed": 0,
+   "no_verdict": 0
+  },
+  "n8_422": {
+   "rejected": 9,
+   "falsely_accepted": 0,
+   "unaltered_comparison_passed": 0,
+   "no_verdict": 0
+  },
+  "n8_4211": {
+   "rejected": 8,
+   "falsely_accepted": 0,
+   "unaltered_comparison_passed": 0,
+   "no_verdict": 1
+  },
+  "n8_521_pkl": {
+   "rejected": 12,
+   "falsely_accepted": 0,
+   "unaltered_comparison_passed": 1,
+   "no_verdict": 0
+  },
+  "n8_62": {
+   "rejected": 9,
+   "falsely_accepted": 0,
+   "unaltered_comparison_passed": 1,
+   "no_verdict": 0
+  },
+  "n8_53": {
+   "rejected": 7,
+   "falsely_accepted": 0,
+   "unaltered_comparison_passed": 0,
+   "no_verdict": 0
+  },
+  "mu3_221": {
+   "rejected": 9,
+   "falsely_accepted": 0,
+   "unaltered_comparison_passed": 0,
+   "no_verdict": 0
+  },
+  "mu3_321": {
+   "rejected": 9,
+   "falsely_accepted": 0,
+   "unaltered_comparison_passed": 0,
+   "no_verdict": 0
+  },
+  "mu3_331": {
+   "rejected": 0,
+   "falsely_accepted": 0,
+   "unaltered_comparison_passed": 0,
+   "no_verdict": 0
+  }
+ },
+ "control_totals": {
+  "rejected": 69,
+  "falsely_accepted": 0,
+  "unaltered_comparison_passed": 2,
+  "no_verdict": 1
+ },
+ "acceptance_logs": {
+  "n7": [
+   {
+    "log": "reports/logs/n7/det2_3_2_1.txt",
+    "source": "aldous_caputo_phase2/workspace/logs/det2_3_2_1.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n7/det2_3_2_1_1.txt",
+    "source": "aldous_caputo_phase2/workspace/logs/det2_3_2_1_1.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n7/det2_3_2_2.txt",
+    "source": "aldous_caputo_phase2/workspace/logs/det2_3_2_2.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n7/det2_3_3_1.txt",
+    "source": "aldous_caputo_phase2/workspace/logs/det2_3_3_1.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n7/det2_4_2_1.txt",
+    "source": "aldous_caputo_phase2/workspace/logs/det2_4_2_1.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n7/det2_4_3.txt",
+    "source": "aldous_caputo_phase2/workspace/logs/det2_4_3.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n7/det2_5_2_clean.txt",
+    "source": "aldous_caputo_phase2/workspace/logs/det2_5_2_clean.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n7/hashrun_3_2_1_1.txt",
+    "source": "aldous_caputo_paper/workspace/logs/hashrun_3_2_1_1.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n7/hashrun_3_2_2.txt",
+    "source": "aldous_caputo_paper/workspace/logs/hashrun_3_2_2.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n7/hashrun_3_3_1.txt",
+    "source": "aldous_caputo_paper/workspace/logs/hashrun_3_3_1.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n7/hashrun_4_2_1.txt",
+    "source": "aldous_caputo_paper/workspace/logs/hashrun_4_2_1.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n7/hashrun_4_3.txt",
+    "source": "aldous_caputo_paper/workspace/logs/hashrun_4_3.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n7/det2_5_2_restored_clean.txt",
+    "source": "aldous_caputo_paper/workspace/logs/det2_5_2_restored_clean.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n7/restored_5_2_det_T.txt",
+    "source": "aldous_caputo_paper/workspace/logs/restored_5_2_det_T.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n7/restored_5_2_randompoint.txt",
+    "source": "aldous_caputo_paper/workspace/logs/restored_5_2_randompoint.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n7/own2_3_2_1_1.txt",
+    "source": "paper_cli_referee/workspace/logs/own2_3_2_1_1.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n7/own2_3_2_2.txt",
+    "source": "paper_cli_referee/workspace/logs/own2_3_2_2.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n7/own2_3_3_1.txt",
+    "source": "paper_cli_referee/workspace/logs/own2_3_3_1.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n7/own2_4_2_1.txt",
+    "source": "paper_cli_referee/workspace/logs/own2_4_2_1.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n7/own2_4_3.txt",
+    "source": "paper_cli_referee/workspace/logs/own2_4_3.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n7/own2_5_2.txt",
+    "source": "paper_cli_referee/workspace/logs/own2_5_2.txt",
+    "verdict_lines": 1,
+    "complete": false
+   }
+  ],
+  "n8_44": [
+   {
+    "log": "reports/logs/n8_44/verify_44.txt",
+    "source": "aldous_caputo_mu4/workspace/logs/verify_44.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n8_44/verify_44_local.txt",
+    "source": "aldous_caputo_mu4/workspace/logs/verify_44_local.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n8_44/verify3_44.txt",
+    "source": "aldous_caputo_mu4/workspace/logs/verify3_44.txt",
+    "verdict_lines": 1,
+    "complete": false
+   }
+  ],
+  "n8_422": [
+   {
+    "log": "reports/logs/n8_422/verify_422_2.txt",
+    "source": "aldous_caputo_mu4_exact/workspace/logs/verify_422_2.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_422/verify_422_3_slice0.txt",
+    "source": "aldous_caputo_mu4_exact/workspace/logs/verify_422_3_slice0.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_422/verify_422_3_slice1.txt",
+    "source": "aldous_caputo_mu4_exact/workspace/logs/verify_422_3_slice1.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_422/verify_422_3_slice2.txt",
+    "source": "aldous_caputo_mu4_exact/workspace/logs/verify_422_3_slice2.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_422/verify_422_4_slice0.txt",
+    "source": "aldous_caputo_mu4_exact/workspace/logs/verify_422_4_slice0.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_422/verify_422_4_slice1.txt",
+    "source": "aldous_caputo_mu4_exact/workspace/logs/verify_422_4_slice1.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_422/verify_422_4_slice2.txt",
+    "source": "aldous_caputo_mu4_exact/workspace/logs/verify_422_4_slice2.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_422/verify_422_4_slice3.txt",
+    "source": "aldous_caputo_mu4_exact/workspace/logs/verify_422_4_slice3.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_422/verify_422_4_slice4.txt",
+    "source": "aldous_caputo_mu4_exact/workspace/logs/verify_422_4_slice4.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_422/verify_422_PT.txt",
+    "source": "aldous_caputo_mu4_exact/workspace/logs/verify_422_PT.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_422/verify_422_second_checker.txt",
+    "source": "aldous_caputo_mu4_exact/workspace/logs/verify_422_second_checker.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_422/verify_422_struct.txt",
+    "source": "aldous_caputo_mu4_exact/workspace/logs/verify_422_struct.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_422/verify_422_second_checker_seed2.txt",
+    "source": "aldous_caputo_paper/workspace/logs/verify_422_second_checker_seed2.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_422/verify_422_single_process.txt",
+    "source": "aldous_caputo_paper/workspace/logs/verify_422_single_process.txt",
+    "verdict_lines": 1,
+    "complete": true
+   }
+  ],
+  "n8_431": [
+   {
+    "log": "reports/logs/n8_431/verify_431_fast.txt",
+    "source": "aldous_caputo_mu4_exact_431/workspace/logs/verify_431_fast.txt",
+    "verdict_lines": 0,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_431/verify_431_tag4_local.txt",
+    "source": "aldous_caputo_mu4_exact_431/workspace/logs/verify_431_tag4_local.txt",
+    "verdict_lines": 1,
+    "complete": false
+   }
+  ],
+  "n8_4211": [
+   {
+    "log": "reports/logs/n8_4211/verify_4211.txt",
+    "source": "aldous_caputo_mu4_exact_4211/workspace/logs/verify_4211.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n8_4211/verify_4211_full_local.txt",
+    "source": "aldous_caputo_mu4_exact_4211/workspace/logs/verify_4211_full_local.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n8_4211/verify_4211_second_checker.txt",
+    "source": "aldous_caputo_mu4_exact_4211/workspace/logs/verify_4211_second_checker.txt",
+    "verdict_lines": 1,
+    "complete": false
+   }
+  ],
+  "n8_521_pkl": [
+   {
+    "log": "reports/logs/n8_521_pkl/verify_521_fast.txt",
+    "source": "aldous_caputo_mu5_exact_521/workspace/logs/verify_521_fast.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n8_521_pkl/verify_521_reference_PT.txt",
+    "source": "aldous_caputo_mu5_exact_521/workspace/logs/verify_521_reference_PT.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_521_pkl/verify_521_second_checker.txt",
+    "source": "aldous_caputo_mu5_exact_521/workspace/logs/verify_521_second_checker.txt",
+    "verdict_lines": 1,
+    "complete": false
+   }
+  ],
+  "n8_521_json": [
+   {
+    "log": "reports/logs/n8_521_json/verify_521_local.txt",
+    "source": "aldous_caputo_mu5_exact_521_duet/verify_521_local.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n8_521_json/crosscheck_local.txt",
+    "source": "aldous_caputo_mu5_exact_521_duet/crosscheck_local.txt",
+    "verdict_lines": 1,
+    "complete": false
+   }
+  ],
+  "n8_62": [
+   {
+    "log": "reports/logs/n8_62/verify62_4_0_3.txt",
+    "source": "aldous_caputo_mu6_exact_62/workspace/logs/verify62_4_0_3.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_62/verify62_4_1_3.txt",
+    "source": "aldous_caputo_mu6_exact_62/workspace/logs/verify62_4_1_3.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_62/verify62_4_2_3.txt",
+    "source": "aldous_caputo_mu6_exact_62/workspace/logs/verify62_4_2_3.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_62/verify62_5_0_2.txt",
+    "source": "aldous_caputo_mu6_exact_62/workspace/logs/verify62_5_0_2.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_62/verify62_5_1_2.txt",
+    "source": "aldous_caputo_mu6_exact_62/workspace/logs/verify62_5_1_2.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_62/verify62_6_0_1.txt",
+    "source": "aldous_caputo_mu6_exact_62/workspace/logs/verify62_6_0_1.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_62/verify62_local.txt",
+    "source": "aldous_caputo_mu6_exact_62/workspace/logs/verify62_local.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n8_62/verify62_struct_0_1.txt",
+    "source": "aldous_caputo_mu6_exact_62/workspace/logs/verify62_struct_0_1.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_62/verify62_T_2_0_1.txt",
+    "source": "aldous_caputo_mu6_exact_62/workspace/logs/verify62_T_2_0_1.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_62/verify62b.txt",
+    "source": "aldous_caputo_mu6_exact_62/workspace/logs/verify62b.txt",
+    "verdict_lines": 1,
+    "complete": false
+   },
+   {
+    "log": "reports/logs/n8_62/pointcheck62.txt",
+    "source": "aldous_caputo_mu6_exact_62/workspace/logs/pointcheck62.txt",
+    "verdict_lines": 0,
+    "complete": false
+   }
+  ],
+  "n8_53": [
+   {
+    "log": "reports/logs/n8_53/verify53_full.txt",
+    "source": "aldous_caputo_mu5_exact_531/workspace/logs/verify53_full.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n8_53/verify53_full_run1.txt",
+    "source": "aldous_caputo_mu5_exact_531/workspace/logs/verify53_full_run1.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n8_53/verify53_local.txt",
+    "source": "aldous_caputo_mu5_exact_531/workspace/logs/verify53_local.txt",
+    "verdict_lines": 1,
+    "complete": true
+   },
+   {
+    "log": "reports/logs/n8_53/verify53_second_checker.txt",
+    "source": "aldous_caputo_mu5_exact_531/workspace/logs/verify53_second_checker.txt",
+    "verdict_lines": 1,
+    "complete": false
+   }
+  ],
+  "mu3_221": [
+   {
+    "log": "reports/logs/mu3_221/verification_log.txt",
+    "source": "aldous_caputo_phase3_mu3/cert221/verification_log.txt",
+    "verdict_lines": 1,
+    "complete": true
+   }
+  ],
+  "mu3_321": [
+   {
+    "log": "reports/logs/mu3_321/verification_log.txt",
+    "source": "aldous_caputo_phase3_mu3/cert321/verification_log.txt",
+    "verdict_lines": 1,
+    "complete": true
+   }
+  ],
+  "mu3_331": [
+   {
+    "log": "reports/logs/mu3_331/verification_log.txt",
+    "source": "aldous_caputo_phase3_mu3/cert331/verification_log.txt",
+    "verdict_lines": 1,
+    "complete": true
+   }
+  ]
+ },
+ "float_gate_lines": {
+  "aldous_caputo_phase3_n8": {
+   "feasible": 22,
+   "infeasible": 12,
+   "undecided": 2
+  },
+  "aldous_caputo_mu4": {
+   "feasible": 23,
+   "infeasible": 9,
+   "undecided": 0
+  },
+  "aldous_caputo_mu4_exact": {
+   "feasible": 0,
+   "infeasible": 0,
+   "undecided": 0
+  },
+  "aldous_caputo_mu4_exact_431": {
+   "feasible": 0,
+   "infeasible": 0,
+   "undecided": 0
+  },
+  "aldous_caputo_mu4_exact_4211": {
+   "feasible": 0,
+   "infeasible": 0,
+   "undecided": 0
+  },
+  "aldous_caputo_mu5_exact_521": {
+   "feasible": 0,
+   "infeasible": 0,
+   "undecided": 0
+  },
+  "aldous_caputo_mu5_exact_531": {
+   "feasible": 1,
+   "infeasible": 1,
+   "undecided": 0
+  },
+  "aldous_caputo_mu6_exact_62": {
+   "feasible": 2,
+   "infeasible": 0,
+   "undecided": 2
+  },
+  "aldous_caputo_n8_residual": {
+   "feasible": 10,
+   "infeasible": 0,
+   "undecided": 0
+  }
+ }
+}

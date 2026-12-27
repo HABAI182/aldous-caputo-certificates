@@ -1,0 +1,8 @@
+[    1.8s] control: one Gram entry of tag 5 scaled by 1+1e-9
+[    1.8s] loaded certs_62.json.gz sha256=210949863f1f7dd14123342f382453971b77708c4bb8d81b2546a24e201cad41: mu=(6, 2) dim=20, 106 blocks, sizes [2, 4, 5, 6]; part ['5'] slice (1, 40)
+[    2.0s] 1 OK: V_(6,2) (Coxeter, invariant form, character); P_[7]=P_[8]=0; L_[3]=(2/3) sum of pair terms on V and on R^8
+[    2.1s] 4 invariant dimensions in degree 6 (Molien): {5: 514}
+[    5.6s] 5 tag 5: nonzero residuals 13 of 13 points (of 518); bits of the Gram denominator 18580
+[    5.6s] FAILED: identity 5: 13 nonzero residuals
+VERDICT: REJECTED - identity 5: 13 nonzero residuals
+[runpeak] wall 6s, peak working set 0.21 GiB

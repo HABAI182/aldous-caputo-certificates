@@ -1,0 +1,5 @@
+[    5.9s] loaded D:/AutoMath/aldous_caputo_phase1/workspace/exact3b_5_2.pkl: mu=(5, 2) dim=14 degree 2d=8 sizes [2, 3, 4, 5], 85 blocks
+[    5.9s] 1 OK: Coxeter relations, positive invariant form, full character of (5, 2)
+[   14.3s] FAILED: block format
+VERDICT: REJECTED - block format
+exit 1

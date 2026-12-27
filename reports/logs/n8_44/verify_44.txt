@@ -1,0 +1,15 @@
+[    1.7s] loaded ../workspace/certs/exact3b_4_4.pkl: mu=(4, 4) dim=14 degree 2d=8 sizes [2, 3, 4], 103 blocks
+[    1.7s] 1 OK: Coxeter relations, positive invariant form, full character of (4, 4)
+[    2.2s] 2 OK: 103 Gram blocks (largest 47) exactly positive definite, weights positive
+[   15.0s] 3 OK: 3334 exact intertwining identities (804167 level-tensor entries): S equivariant, S1=0, SOS_T and SOS_k invariant, as polynomial identities
+[   15.0s] 4 invariant dimensions (Molien): {'T': 31, 2: 244, 3: 358, 4: 523}   [all monomials: 203490]
+[   19.1s] 4 OK tag T: 43 points, evaluation rank mod 2147483629 = 31 = dim of invariants => unisolvent
+[   22.1s] 4 OK tag 2: 248 points, evaluation rank mod 2147483629 = 244 = dim of invariants => unisolvent
+[   27.8s] 4 OK tag 3: 362 points, evaluation rank mod 2147483629 = 358 = dim of invariants => unisolvent
+[   37.0s] 4 OK tag 4: 527 points, evaluation rank mod 2147483629 = 523 = dim of invariants => unisolvent
+[   37.1s] 5 Gram vectors ready; bits of common denominators {'T': 3354, 2: 25196, 3: 47906, 4: 63723}
+[   66.2s]   40 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0}; time features/S/slack/bigmul [6, 17, 4, 2]
+[  197.0s]   200 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0}; time features/S/slack/bigmul [33, 99, 17, 11]
+[  370.8s]   400 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0}; time features/S/slack/bigmul [68, 216, 29, 21]
+[  550.4s] 5 OK: residuals vanish at all points {'T': 43, 2: 248, 3: 362, 4: 527}
+VERDICT: DETERMINISTICALLY VERIFIED degree-8 certificate: gap_(4, 4)(w) >= gap_RW(w) for all w>=0 supported on sizes [2, 3, 4]

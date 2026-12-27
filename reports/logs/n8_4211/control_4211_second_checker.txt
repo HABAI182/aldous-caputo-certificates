@@ -1,0 +1,7 @@
+control: one S Gram entry scaled by 1+1e-9
+file sha256 898af702651c93d7a2f69ab0f2ec2cf25ac3851355cc82312400e20d3d095186  mu=(4, 2, 1, 1)
+a representation OK  t=4.4s
+b 84 Gram matrices positive definite OK  t=6.1s
+  size 4 at this point: tr(S L_4)/(|x|^2<x,L_4 x>) = 0.5966
+c point 0 (with equivariance of S): MISMATCH ['T', 2, 3]  t=33.6s
+VERDICT: REJECTED 898af702651c93d7a2f69ab0f2ec2cf25ac3851355cc82312400e20d3d095186

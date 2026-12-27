@@ -1,0 +1,6 @@
+1 V=(4, 4): Coxeter relations, positive invariant form, full character: OK  t=2.2s
+2 103 Gram blocks (largest 47) positive definite, weights positive: OK  t=2.8s
+3 point 0 (with equivariance): OK  t=59.5s
+3 point 1: OK  t=69.9s
+3 point 2: OK  t=80.5s
+VERDICT: VALID degree-8 certificate: gap_(4, 4)(w) >= gap_RW(w) for all w>=0 on sizes [2, 3, 4]; sizes > 4 are automatic (P_A=0)

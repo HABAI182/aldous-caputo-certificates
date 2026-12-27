@@ -1,0 +1,25 @@
+[    0.8s] loaded ycert_5_2_1.pkl sha256=2243c79dc746f8532c24f36dab3fea169462783c74a5069c3d076a09757239dd: mu=(5, 2, 1) dim=64 degree 2d=4 sizes [2, 3, 4, 5], 133 blocks; part ALL slice (0, 1)
+[    0.9s] 1 OK: Coxeter relations, positive invariant form, full character of (5, 2, 1)
+[    1.5s] 2 OK: 133 Gram blocks (largest 42) exactly positive definite, weights positive
+[   12.9s] 3 level-2 tensors intertwine 126
+[   19.5s] 3 OK: 3297 exact intertwining identities (1337245 tensor entries): S equivariant, S1=0, SOS_P, SOS_T, SOS_k invariant, as polynomial identities
+[   22.6s] 3y OK: y built from 211 projections and 67 rational numbers; equivariant by construction and at test points; delta=1/20
+[   22.7s] 4 invariant dimensions (Molien): {'P': 35, 'T': 35, 2: 670, 3: 1268, 4: 1568, 5: 1268}   [all monomials: 766480]
+[   33.8s] 4 OK tag P: 39 points, evaluation rank mod 268435399 = 35 = dim of invariants => unisolvent; averages invariant
+[   44.6s] 4 OK tag T: 39 points, evaluation rank mod 268435399 = 35 = dim of invariants => unisolvent; averages invariant
+[   51.2s] 4 OK tag 2: 674 points, evaluation rank mod 268435399 = 670 = dim of invariants => unisolvent; averages invariant
+[   57.7s] 4 OK tag 3: 1272 points, evaluation rank mod 268435399 = 1268 = dim of invariants => unisolvent; averages invariant
+[   66.5s] 4 OK tag 4: 1572 points, evaluation rank mod 268435399 = 1568 = dim of invariants => unisolvent; averages invariant
+[   75.2s] 4 OK tag 5: 1272 points, evaluation rank mod 268435399 = 1268 = dim of invariants => unisolvent; averages invariant
+[   84.5s] 5 tag P: nonzero residuals 0 of 39 points (of 39); bits of the Gram denominator 1379
+[   93.3s]    S values at 39 points; 29 primes, bound 2^646
+[   95.5s] 5 tag T: nonzero residuals 0 of 39 points (of 39); bits of the Gram denominator 1483
+[  121.1s]    S values at 674 points; 29 primes, bound 2^646
+[  163.3s] 5 tag 2: nonzero residuals 0 of 674 points (of 674); bits of the Gram denominator 22029
+[  222.4s]    S values at 1272 points; 29 primes, bound 2^646
+[  332.5s] 5 tag 3: nonzero residuals 0 of 1272 points (of 1272); bits of the Gram denominator 81755
+[  400.9s]    S values at 1572 points; 29 primes, bound 2^646
+[  546.4s] 5 tag 4: nonzero residuals 0 of 1572 points (of 1572); bits of the Gram denominator 86501
+[  595.2s]    S values at 1272 points; 29 primes, bound 2^647
+[  682.8s] 5 tag 5: nonzero residuals 0 of 1272 points (of 1272); bits of the Gram denominator 73433
+VERDICT: DETERMINISTICALLY VERIFIED degree-4 certificate with multiplier: gap_(5, 2, 1)(w) >= gap_RW(w) for all w>=0 supported on sizes [2, 3, 4, 5]; sha256 2243c79dc746f8532c24f36dab3fea169462783c74a5069c3d076a09757239dd

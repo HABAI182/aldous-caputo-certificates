@@ -1,0 +1,8 @@
+[    0.5s] control: Gram entry of the first S block scaled by 1+1e-9
+[    0.5s] loaded ycert_4_2_2.pkl sha256=c11a68c395fbd6140b93797256c05a170f9bf3924f125453d0189745e2fd41e7: mu=(4, 2, 2) dim=56 degree 2d=4 sizes [2, 3, 4], 114 blocks; part ['T'] slice (0, 1)
+[    0.7s] 1 OK: Coxeter relations, positive invariant form, full character of (4, 2, 2)
+[    2.3s] 4 invariant dimensions (Molien): {'T': 26}   [all monomials: 455126]
+[   11.4s] 4 OK tag T: 30 points, evaluation rank mod 2147483629 = 26 = dim of invariants => unisolvent; averages invariant
+[   16.0s] 5 tag T: nonzero residuals 30 of 30 points (of 30); bits of the Gram denominator 1242
+[   16.0s] FAILED: identity T: 30 nonzero residuals
+VERDICT: REJECTED - identity T: 30 nonzero residuals

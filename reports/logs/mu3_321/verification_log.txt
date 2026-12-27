@@ -1,0 +1,35 @@
+Verification log, (3,2,1) certificate
+Sat Dec 26 15:07:37 UTC 2026
+Python 3.13.18
+python-flint 0.9.0  FLINT 3.6.0
+
+$ sha256sum cert_321.json.gz verify_blocks.py tamper.py
+e3b11fdeae590f1715aba52498aa94c3867819ddae7d7fe0bb038fed2c931f3c  cert_321.json.gz
+4a5499ae3fe465b5c2cf0dcbf4d39d31c175328d3fa961b0079c3236c2abadd7  verify_blocks.py
+67d0ea01ffb34158c183d4488f46435952043b7808129f623b737de01d325c4e  tamper.py
+
+$ python3 -I verify_blocks.py cert_321.json.gz 4
+[   0s] (0) modules V_(3, 2, 1) (dim 16) and V_(5,1): Coxeter relations, invariant forms, characters: OK
+[  96s] Gram matrices exactly positive definite, blocks: {'S': 10, 'H': 10, 'P': 11, 'T': 11}
+[  96s] (4) covariance y(gx)=g y(x), S(gx)=g S(x) g^T for every adjacent transposition: OK
+[  97s] (1) <y,x> = eta|x|^6 + SOS: OK, eta = 1/20
+[  97s] (2) tr S - 2<y,x> = SOS: OK
+[  97s] (3) <y,(1-(12))x> - tr(S(1-(12))) = SOS: OK
+[  97s] monomials of degree 6 compared: 25836 25836 24543
+CERTIFICATE VALID: lambda_min(L(G),V_(3, 2, 1)) >= 2 gap_RW(G)
+exit code 0
+
+$ python3 -I tamper.py cert_321.json.gz verify_blocks.py 4
+rejected one S Gram entry changed by 1e-40 ['AssertionError: identity (2)']
+rejected one H Gram entry changed by 1e-40 ['AssertionError: identity (3)']
+rejected one T Gram entry changed by 1e-40 ['AssertionError: identity (2)']
+rejected one coefficient of y changed by 1e-40 ['AssertionError: identity (1)']
+rejected one H Gram diagonal entry made negative ['AssertionError: Gram matrix not positive definite']
+rejected one integer of an S basis vector changed by 1 ['AssertionError: covariance fails']
+rejected eta changed to 1/21 ['AssertionError: identity (1)']
+rejected constant raised to 2.000001 ['AssertionError: identity (2)']
+rejected label mu changed to (3,3) ['AssertionError']
+NEGATIVE CONTROLS PASSED
+exit code 0
+
+Arithmetic in both runs: exact integers and fractions; no floating point.

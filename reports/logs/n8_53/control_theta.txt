@@ -1,0 +1,8 @@
+[   0.2s] SHA-256 5b546e88d669f176a48b3dc0601849c11d9187a66766bedf30b4c7ca78e5692d
+[   0.4s] CONTROL: theta=7/10 instead of 3/4
+[   1.5s] 5 monomials of degree 6: 1107568 ; peak 0.78
+[   5.0s]    integer coefficients bounded by 2^473, 25 primes
+[  10.0s]    prime 1 of 25 ; peak 1.55
+[  15.2s]    prime 2 of 25 ; peak 1.60
+[ 136.6s]    prime 25 of 25 ; peak 1.69
+[ 140.8s] REJECTED: identity 4: diagonal dominance surplus 2.224e-03 against correction 1.229e+00

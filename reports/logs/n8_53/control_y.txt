@@ -1,0 +1,8 @@
+[   0.3s] SHA-256 5b546e88d669f176a48b3dc0601849c11d9187a66766bedf30b4c7ca78e5692d
+[   0.6s] CONTROL: one multiplier coefficient multiplied by 1.05
+[   1.9s] 5 monomials of degree 6: 1107568 ; peak 0.76
+[   3.2s]    integer coefficients bounded by 2^453, 24 primes
+[   4.7s]    prime 1 of 24 ; peak 1.30
+[   6.2s]    prime 2 of 24 ; peak 1.30
+[  38.3s]    prime 24 of 24 ; peak 1.39
+[  42.8s] REJECTED: identity P: diagonal dominance surplus 5.481e-02 against correction 9.467e-02

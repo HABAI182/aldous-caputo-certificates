@@ -1,0 +1,9 @@
+[    3.1s] control: Gram entry of the last block of tag 2 scaled by 1+1e-9
+[    3.1s] loaded rcert_4_2_1_1.pkl sha256=898af702651c93d7a2f69ab0f2ec2cf25ac3851355cc82312400e20d3d095186: mu=(4, 2, 1, 1) dim=90 degree 2d=4 sizes [2, 3], 84 blocks; part ['2'] slice (1, 200)
+[    3.4s] 1 OK: Coxeter relations, positive invariant form, full character of (4, 2, 1, 1)
+[    4.0s] 4 invariant dimensions (Molien): {2: 2188}   [all monomials: 2919735]
+[    4.0s] 4 tag 2: rank test left to slice 0 (same points)
+[   43.0s]    S values at 11 points; 35 primes, bound 2^801
+[   45.3s] 5 tag 2: nonzero residuals 11 of 11 points (of 2192); bits of the Gram denominator 83607
+[   45.3s] FAILED: identity 2: 11 nonzero residuals
+VERDICT: REJECTED - identity 2: 11 nonzero residuals

@@ -1,0 +1,23 @@
+[    3.5s] loaded D:/AutoMath/aldous_caputo_phase1/workspace/exact3b_5_2.pkl: mu=(5, 2) dim=14 degree 2d=8 sizes [2, 3, 4, 5], 85 blocks
+[    3.5s] 1 OK: Coxeter relations, positive invariant form, full character of (5, 2)
+[   21.7s] 2 OK: 85 Gram blocks (largest 115) exactly positive definite, weights positive
+[   23.6s] 3 OK: 2570 exact intertwining identities (250440 level-tensor entries): S equivariant, S1=0, SOS_T and SOS_k invariant, as polynomial identities
+[   23.6s] 4 invariant dimensions (Molien): {'T': 83, 2: 1155, 3: 1818, 4: 1818, 5: 1155}   [all monomials: 203490]
+[   25.1s] 4 OK tag T: 87 points, evaluation rank mod 2147483629 = 83 = dim of invariants => unisolvent
+[   40.6s] 4 OK tag 2: 1159 points, evaluation rank mod 2147483629 = 1155 = dim of invariants => unisolvent
+[   64.4s] 4 OK tag 3: 1822 points, evaluation rank mod 2147483629 = 1818 = dim of invariants => unisolvent
+[   88.4s] 4 OK tag 4: 1822 points, evaluation rank mod 2147483629 = 1818 = dim of invariants => unisolvent
+[  103.7s] 4 OK tag 5: 1159 points, evaluation rank mod 2147483629 = 1155 = dim of invariants => unisolvent
+[  106.6s] 5 Gram vectors ready; bits of common denominators {'T': 7463, 2: 90599, 3: 182339, 4: 188193, 5: 108717}
+[  140.1s]   40 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0, 5: 0}; time features/S/slack/bigmul [2, 7, 3, 21]
+[  279.5s]   200 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0, 5: 0}; time features/S/slack/bigmul [9, 43, 17, 104]
+[  474.6s]   400 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0, 5: 0}; time features/S/slack/bigmul [19, 97, 36, 215]
+[  688.5s]   600 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0, 5: 0}; time features/S/slack/bigmul [29, 163, 58, 332]
+[  910.1s]   800 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0, 5: 0}; time features/S/slack/bigmul [39, 233, 81, 450]
+[ 1121.4s]   1000 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0, 5: 0}; time features/S/slack/bigmul [49, 300, 102, 563]
+[ 1311.7s]   1200 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0, 5: 0}; time features/S/slack/bigmul [59, 360, 119, 666]
+[ 1475.7s]   1400 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0, 5: 0}; time features/S/slack/bigmul [68, 419, 131, 751]
+[ 1641.1s]   1600 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0, 5: 0}; time features/S/slack/bigmul [77, 478, 143, 835]
+[ 1808.1s]   1800 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0, 5: 0}; time features/S/slack/bigmul [86, 539, 156, 920]
+[ 1829.4s] 5 OK: residuals vanish at all points {'T': 87, 2: 1159, 3: 1822, 4: 1822, 5: 1159}
+VERDICT: DETERMINISTICALLY VERIFIED degree-8 certificate: gap_(5, 2)(w) >= gap_RW(w) for all w>=0 supported on sizes [2, 3, 4, 5]

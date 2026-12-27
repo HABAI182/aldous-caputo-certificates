@@ -1,0 +1,6 @@
+[    1.0s] loaded certs_62.json.gz sha256=210949863f1f7dd14123342f382453971b77708c4bb8d81b2546a24e201cad41: mu=(6, 2) dim=20, 106 blocks, sizes [2, 4, 5, 6]; part ['6'] slice (1, 40)
+[    1.2s] 1 OK: V_(6,2) (Coxeter, invariant form, character); P_[7]=P_[8]=0; L_[3]=(2/3) sum of pair terms on V and on R^8
+[    1.4s] 4 invariant dimensions in degree 6 (Molien): {6: 309}
+[    4.0s] 5 tag 6: nonzero residuals 0 of 8 points (of 313); bits of the Gram denominator 11012
+VERDICT: identities [6] passed (steps 1,4,5; slice 1/40) for sha256 210949863f1f7dd14123342f382453971b77708c4bb8d81b2546a24e201cad41
+[runpeak] wall 4s, peak working set 0.21 GiB

@@ -1,0 +1,7 @@
+sizes 22745 22745 file 2378786758 t=5.3
+differing bytes inside the entry (offset, entry(21,60), entry(60,21)): [(18560, '00111010', '01111010'), (18572, '00100011', '00000011')]
+sha256 as stored 1456f918f3a917c7e858850b0b0cbb88c1490aaa863dc46dfeaab8efeddf2988
+(21,60) := (60,21) entry at file offset 742981989 -> 13f10b159bf8dfc1cb285c3ef492964145f2f9cdd1b38c1a44095bf4a5a91850 no match t=7.5
+(60,21) := (21,60) entry at file offset 801546818 -> db1ea932b1766f490995116d7e9e544bb74c6db79e1f336260a2aba35851a9fa MATCH t=8.6
+restored file written to D:/AutoMath/aldous_caputo_paper/certificates/exact3b_5_2_restored.pkl
+db1ea932b1766f490995116d7e9e544bb74c6db79e1f336260a2aba35851a9fa *certificates/exact3b_5_2_restored.pkl

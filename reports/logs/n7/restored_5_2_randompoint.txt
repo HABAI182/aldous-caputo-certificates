@@ -1,0 +1,9 @@
+1 V=(5, 2): Coxeter relations, positive invariant form, full character: OK  t=5.9s
+2 85 Gram blocks (largest 115) positive definite, weights positive: OK  t=31.4s
+3 point 0 (with equivariance): OK  t=73.1s
+3 point 1: OK  t=99.2s
+3 point 2: OK  t=125.1s
+3 point 3: OK  t=151.1s
+3 point 4: OK  t=177.2s
+VERDICT: VALID degree-8 certificate: gap_(5, 2)(w) >= gap_RW(w) for all w>=0 on sizes [2, 3, 4, 5]; sizes > 5 are automatic (P_A=0)
+exit 0

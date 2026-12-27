@@ -1,0 +1,19 @@
+[    0.3s] loaded ycert_4_2_2.pkl sha256=c11a68c395fbd6140b93797256c05a170f9bf3924f125453d0189745e2fd41e7: mu=(4, 2, 2) dim=56 degree 2d=4 sizes [2, 3, 4], 114 blocks; part ALL slice (0, 1)
+[    0.4s] 1 OK: Coxeter relations, positive invariant form, full character of (4, 2, 2)
+[    0.6s] 2 OK: 114 Gram blocks (largest 27) exactly positive definite, weights positive
+[    7.7s] 3 level-2 tensors intertwine 119
+[   13.7s] 3 OK: 2534 exact intertwining identities (962481 tensor entries): S equivariant, S1=0, SOS_P, SOS_T, SOS_k invariant, as polynomial identities
+[   15.2s] 3y OK: y built from 155 projections and 39 rational numbers; equivariant by construction and at test points; delta=1/20
+[   15.3s] 4 invariant dimensions (Molien): {'P': 26, 'T': 26, 2: 383, 3: 708, 4: 896}   [all monomials: 455126]
+[   23.0s] 4 OK tag P: 30 points, evaluation rank mod 2147483629 = 26 = dim of invariants => unisolvent; averages invariant
+[   30.6s] 4 OK tag T: 30 points, evaluation rank mod 2147483629 = 26 = dim of invariants => unisolvent; averages invariant
+[   44.8s] 4 OK tag 2: 387 points, evaluation rank mod 2147483629 = 383 = dim of invariants => unisolvent; averages invariant
+[   68.7s] 4 OK tag 3: 712 points, evaluation rank mod 2147483629 = 708 = dim of invariants => unisolvent; averages invariant
+[   99.6s] 4 OK tag 4: 900 points, evaluation rank mod 2147483629 = 896 = dim of invariants => unisolvent; averages invariant
+[  100.8s] 5 tag P: nonzero residuals 0 of 30 points (of 30); bits of the Gram denominator 1117
+[  103.9s] 5 tag T: nonzero residuals 0 of 30 points (of 30); bits of the Gram denominator 1242
+[  145.6s] 5 tag 2: nonzero residuals 0 of 387 points (of 387); bits of the Gram denominator 15567
+[  248.0s] 5 tag 3: nonzero residuals 0 of 712 points (of 712); bits of the Gram denominator 47804
+[  396.2s] 5 tag 4: nonzero residuals 0 of 900 points (of 900); bits of the Gram denominator 46737
+VERDICT: DETERMINISTICALLY VERIFIED degree-4 certificate with multiplier: gap_(4, 2, 2)(w) >= gap_RW(w) for all w>=0 supported on sizes [2, 3, 4]; sha256 c11a68c395fbd6140b93797256c05a170f9bf3924f125453d0189745e2fd41e7
+exit 0

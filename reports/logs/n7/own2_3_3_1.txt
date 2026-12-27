@@ -1,0 +1,6 @@
+(3, 3, 1) degree 4 blocks 47 Gram entry types {'Fraction'} tags ['2', '3', 'S', 'T'] 0.1s
+all Gram positive definite (characteristic polynomial signs), weights positive: True 0.1s
+point 0 residuals zero True S1=0 True equivariant True slack invariant True 0.7s
+point 1 residuals zero True S1=0 True equivariant True slack invariant True 1.3s
+point 2 residuals zero True S1=0 True equivariant True slack invariant True 1.9s
+REFEREE CHECK (3, 3, 1) PASS

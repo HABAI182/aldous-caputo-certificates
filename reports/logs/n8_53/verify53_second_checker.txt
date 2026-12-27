@@ -1,0 +1,6 @@
+[   3.5s] loaded
+[  11.3s] residual coefficients loaded {'P': 1107568, 'T': 1107568, '2': 1107568, '4': 1107568}
+[  37.4s] point 1 : equivariance and the four identities with the saved residual hold
+[  47.3s] point 2 : equivariance and the four identities with the saved residual hold
+[  50.5s] fixed-space conditions hold for k=2,4
+[  50.5s] VERDICT: second checker ACCEPTED (probabilistic, prime 2^61-1)

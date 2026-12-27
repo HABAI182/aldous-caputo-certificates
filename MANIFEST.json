@@ -1,0 +1,676 @@
+{
+ "archive": "https://github.com/HABAI182/aldous-caputo-certificates",
+ "version": "1.0.0",
+ "date": "2026-12-27",
+ "certificates": [
+  {
+   "group": "n7",
+   "n": 7,
+   "shape": "(5,2)",
+   "statement": "gap_mu(w) >= gap_RW(w) for all weights w >= 0 on the subsets of [n]",
+   "degree": 8,
+   "multiplier": "fixed multiplier",
+   "reduced": false,
+   "reduction": "",
+   "gram_blocks": 85,
+   "file": "exact3b_5_2.pkl",
+   "bytes": 2378786758,
+   "sha256": "db1ea932b1766f490995116d7e9e544bb74c6db79e1f336260a2aba35851a9fa",
+   "storage": "release v1.0.0, 3 parts",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/releases/download/v1.0.0/exact3b_5_2.pkl.part0",
+    "https://github.com/HABAI182/aldous-caputo-certificates/releases/download/v1.0.0/exact3b_5_2.pkl.part1",
+    "https://github.com/HABAI182/aldous-caputo-certificates/releases/download/v1.0.0/exact3b_5_2.pkl.part2"
+   ],
+   "parts": [
+    {
+     "name": "exact3b_5_2.pkl.part0",
+     "sha256": "01640e2e87c7c2b7d4e057adc7ac7dc978faf6e0b8f3aaafbd722d2c183983a9"
+    },
+    {
+     "name": "exact3b_5_2.pkl.part1",
+     "sha256": "1e31d4e44ede6fc96b2d59c35dd550f974ef676e61b75f9fb107821b37c333a6"
+    },
+    {
+     "name": "exact3b_5_2.pkl.part2",
+     "sha256": "7fbf6dd46c4f4c26e9e5a8357293e44d4a198344084612c1b955409892eec5e3"
+    }
+   ],
+   "exact_verifier": "verifiers/verify_det2.py",
+   "second_verifier": "verifiers/own_verify2.py",
+   "second_method": "random points or primes, probabilistic",
+   "recorded_exact_seconds": [
+    1829.4,
+    1945.9
+   ],
+   "archive_run_windows_seconds": null,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": null,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/n7/det2_5_2_restored_clean.txt"
+   ],
+   "jobs": [
+    "n7_52",
+    "n7_52_second"
+   ],
+   "source_workspace": "aldous_caputo_phase1/workspace"
+  },
+  {
+   "group": "n7",
+   "n": 7,
+   "shape": "(4,3)",
+   "statement": "gap_mu(w) >= gap_RW(w) for all weights w >= 0 on the subsets of [n]",
+   "degree": 6,
+   "multiplier": "fixed multiplier",
+   "reduced": false,
+   "reduction": "",
+   "gram_blocks": 71,
+   "file": "exact3_4_3.pkl",
+   "bytes": 12659906,
+   "sha256": "dbc502ab0c9dfdff1c20e345205e19fc12a9142080ada3c2815ec9385117f63b",
+   "storage": "repository",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/raw/main/certificates/exact3_4_3.pkl"
+   ],
+   "parts": [],
+   "exact_verifier": "verifiers/verify_det2.py",
+   "second_verifier": "verifiers/own_verify2.py",
+   "second_method": "random points or primes, probabilistic",
+   "recorded_exact_seconds": [
+    24,
+    16
+   ],
+   "archive_run_windows_seconds": null,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": null,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/n7/hashrun_4_3.txt"
+   ],
+   "jobs": [
+    "n7_43",
+    "n7_43_second"
+   ],
+   "source_workspace": "aldous_caputo_phase1/workspace"
+  },
+  {
+   "group": "n7",
+   "n": 7,
+   "shape": "(4,2,1)",
+   "statement": "gap_mu(w) >= gap_RW(w) for all weights w >= 0 on the subsets of [n]",
+   "degree": 4,
+   "multiplier": "fixed multiplier",
+   "reduced": false,
+   "reduction": "",
+   "gram_blocks": 69,
+   "file": "exact3_4_2_1.pkl",
+   "bytes": 39876984,
+   "sha256": "d51f7a539d2b7a628a8248e3723ce32665d37f2b3e98ebdc7f51fa40a2cabecd",
+   "storage": "repository",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/raw/main/certificates/exact3_4_2_1.pkl"
+   ],
+   "parts": [],
+   "exact_verifier": "verifiers/verify_det2.py",
+   "second_verifier": "verifiers/own_verify2.py",
+   "second_method": "random points or primes, probabilistic",
+   "recorded_exact_seconds": [
+    73,
+    61
+   ],
+   "archive_run_windows_seconds": null,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": null,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/n7/hashrun_4_2_1.txt"
+   ],
+   "jobs": [
+    "n7_421",
+    "n7_421_second"
+   ],
+   "source_workspace": "aldous_caputo_phase1/workspace"
+  },
+  {
+   "group": "n7",
+   "n": 7,
+   "shape": "(3,3,1)",
+   "statement": "gap_mu(w) >= gap_RW(w) for all weights w >= 0 on the subsets of [n]",
+   "degree": 4,
+   "multiplier": "fixed multiplier",
+   "reduced": false,
+   "reduction": "",
+   "gram_blocks": 47,
+   "file": "exact3_3_3_1.pkl",
+   "bytes": 3736851,
+   "sha256": "298e7cfd768814601f2bc6e1ec5a85267c5d8e41a906b916d7ed00fb0b614b66",
+   "storage": "repository",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/raw/main/certificates/exact3_3_3_1.pkl"
+   ],
+   "parts": [],
+   "exact_verifier": "verifiers/verify_det2.py",
+   "second_verifier": "verifiers/own_verify2.py",
+   "second_method": "random points or primes, probabilistic",
+   "recorded_exact_seconds": [
+    3,
+    2
+   ],
+   "archive_run_windows_seconds": null,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": null,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/n7/hashrun_3_3_1.txt"
+   ],
+   "jobs": [
+    "n7_331",
+    "n7_331_second",
+    "ctl_331_G",
+    "ctl_331_B",
+    "ctl_331_C"
+   ],
+   "source_workspace": "aldous_caputo_phase1/workspace"
+  },
+  {
+   "group": "n7",
+   "n": 7,
+   "shape": "(3,2,2)",
+   "statement": "gap_mu(w) >= gap_RW(w) for all weights w >= 0 on the subsets of [n]",
+   "degree": 4,
+   "multiplier": "fixed multiplier",
+   "reduced": false,
+   "reduction": "",
+   "gram_blocks": 49,
+   "file": "exact3_3_2_2.pkl",
+   "bytes": 3872834,
+   "sha256": "70540e846aa108dcf3fd10ea3c4346b13f59160aa6ceb835b2f44563cd15382d",
+   "storage": "repository",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/raw/main/certificates/exact3_3_2_2.pkl"
+   ],
+   "parts": [],
+   "exact_verifier": "verifiers/verify_det2.py",
+   "second_verifier": "verifiers/own_verify2.py",
+   "second_method": "random points or primes, probabilistic",
+   "recorded_exact_seconds": [
+    4,
+    3
+   ],
+   "archive_run_windows_seconds": null,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": null,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/n7/hashrun_3_2_2.txt"
+   ],
+   "jobs": [
+    "n7_322",
+    "n7_322_second"
+   ],
+   "source_workspace": "aldous_caputo_phase1/workspace"
+  },
+  {
+   "group": "n7",
+   "n": 7,
+   "shape": "(3,2,1,1)",
+   "statement": "gap_mu(w) >= gap_RW(w) for all weights w >= 0 on the subsets of [n]",
+   "degree": 4,
+   "multiplier": "fixed multiplier",
+   "reduced": false,
+   "reduction": "",
+   "gram_blocks": 57,
+   "file": "exact3_3_2_1_1.pkl",
+   "bytes": 36738756,
+   "sha256": "36e5cfa6893d1fead610a5f4f382de4fc677f0760344cf90df30687ddd63470d",
+   "storage": "repository",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/raw/main/certificates/exact3_3_2_1_1.pkl"
+   ],
+   "parts": [],
+   "exact_verifier": "verifiers/verify_det2.py",
+   "second_verifier": "verifiers/own_verify2.py",
+   "second_method": "random points or primes, probabilistic",
+   "recorded_exact_seconds": [
+    76,
+    64
+   ],
+   "archive_run_windows_seconds": null,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": null,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/n7/hashrun_3_2_1_1.txt"
+   ],
+   "jobs": [
+    "n7_3211",
+    "n7_3211_second"
+   ],
+   "source_workspace": "aldous_caputo_phase1/workspace"
+  },
+  {
+   "group": "mu3",
+   "n": 5,
+   "shape": "(2,2,1)",
+   "statement": "least eigenvalue of L(G) on V_mu >= 2 gap_RW(G) for all weighted graphs G on [n]",
+   "degree": 6,
+   "multiplier": "free multiplier",
+   "reduced": false,
+   "reduction": "",
+   "gram_blocks": null,
+   "file": "cert_221.json",
+   "bytes": 187420,
+   "sha256": "1e108647a11cfeb621092d67bee930fc0efcb2e08fea3064a0cbcc9cf6fa0289",
+   "storage": "repository",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/raw/main/certificates/cert_221.json"
+   ],
+   "parts": [],
+   "exact_verifier": "verifiers/verify_221.py",
+   "second_verifier": "verifiers/check_221_points.py",
+   "second_method": "random points or primes, probabilistic",
+   "recorded_exact_seconds": [
+    1
+   ],
+   "archive_run_windows_seconds": null,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": 2.4,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/mu3_221/verification_log.txt"
+   ],
+   "jobs": [
+    "mu3_221",
+    "ctl_221",
+    "mu3_221_second",
+    "ctl_221_second"
+   ],
+   "source_workspace": "aldous_caputo_phase3_mu3/cert221"
+  },
+  {
+   "group": "mu3",
+   "n": 6,
+   "shape": "(3,2,1)",
+   "statement": "least eigenvalue of L(G) on V_mu >= 2 gap_RW(G) for all weighted graphs G on [n]",
+   "degree": 6,
+   "multiplier": "free multiplier",
+   "reduced": false,
+   "reduction": "",
+   "gram_blocks": 42,
+   "file": "cert_321.json.gz",
+   "bytes": 2685436,
+   "sha256": "e3b11fdeae590f1715aba52498aa94c3867819ddae7d7fe0bb038fed2c931f3c",
+   "storage": "repository",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/raw/main/certificates/cert_321.json.gz"
+   ],
+   "parts": [],
+   "exact_verifier": "verifiers/verify_blocks_win.py",
+   "second_verifier": "verifiers/modcheck.py",
+   "second_method": "random points or primes, probabilistic",
+   "recorded_exact_seconds": [
+    97,
+    138
+   ],
+   "archive_run_windows_seconds": null,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": 3.4,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/mu3_321/verification_log.txt"
+   ],
+   "jobs": [
+    "mu3_321",
+    "mu3_321_second",
+    "ctl_321",
+    "ctl_321_second"
+   ],
+   "source_workspace": "aldous_caputo_phase3_mu3/cert321"
+  },
+  {
+   "group": "mu3",
+   "n": 7,
+   "shape": "(3,3,1)",
+   "statement": "least eigenvalue of L(G) on V_mu >= 2 gap_RW(G) for all weighted graphs G on [n]",
+   "degree": 6,
+   "multiplier": "free multiplier",
+   "reduced": false,
+   "reduction": "",
+   "gram_blocks": 57,
+   "file": "cert_331.json.gz",
+   "bytes": 5347687,
+   "sha256": "73a78ed27f8ed073820e17286eb95ca605c279026e0a66cda1c832b6591282cc",
+   "storage": "repository",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/raw/main/certificates/cert_331.json.gz"
+   ],
+   "parts": [],
+   "exact_verifier": "verifiers/verify_blocks_win.py",
+   "second_verifier": "verifiers/modcheck.py",
+   "second_method": "random points or primes, probabilistic",
+   "recorded_exact_seconds": [
+    801,
+    939
+   ],
+   "archive_run_windows_seconds": null,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": null,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/mu3_331/verification_log.txt"
+   ],
+   "jobs": [
+    "mu3_331",
+    "mu3_331_second",
+    "ctl_mu3_331_gram",
+    "ctl_mu3_331_y"
+   ],
+   "source_workspace": "aldous_caputo_phase3_mu3/cert331"
+  },
+  {
+   "group": "n8",
+   "n": 8,
+   "shape": "(4,4)",
+   "statement": "gap_mu(w) >= gap_RW(w) for all weights w >= 0 on the subsets of [n]",
+   "degree": 8,
+   "multiplier": "fixed multiplier",
+   "reduced": false,
+   "reduction": "",
+   "gram_blocks": 103,
+   "file": "exact3b_4_4.pkl",
+   "bytes": 240283998,
+   "sha256": "3aa34dad9c1e980ebe3b9641998e27610c6c7775f7ff8040ab8783abd47257fe",
+   "storage": "release v1.0.0",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/releases/download/v1.0.0/exact3b_4_4.pkl"
+   ],
+   "parts": [],
+   "exact_verifier": "verifiers/verify_det2.py",
+   "second_verifier": "verifiers/verify3.py",
+   "second_method": "random points or primes, probabilistic",
+   "recorded_exact_seconds": [
+    550,
+    445
+   ],
+   "archive_run_windows_seconds": null,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": null,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/n8_44/verify_44_local.txt"
+   ],
+   "jobs": [
+    "n8_44",
+    "n8_44_second",
+    "ctl_44_second"
+   ],
+   "source_workspace": "aldous_caputo_mu4/workspace/certs"
+  },
+  {
+   "group": "n8",
+   "n": 8,
+   "shape": "(4,2,2)",
+   "statement": "gap_mu(w) >= gap_RW(w) for all weights w >= 0 on the subsets of [n]",
+   "degree": 4,
+   "multiplier": "free multiplier",
+   "reduced": false,
+   "reduction": "",
+   "gram_blocks": 114,
+   "file": "ycert_4_2_2.pkl",
+   "bytes": 73927025,
+   "sha256": "c11a68c395fbd6140b93797256c05a170f9bf3924f125453d0189745e2fd41e7",
+   "storage": "repository",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/raw/main/certificates/ycert_4_2_2.pkl"
+   ],
+   "parts": [],
+   "exact_verifier": "verifiers/verify_y.py",
+   "second_verifier": "verifiers/verify_y2.py",
+   "second_method": "random points or primes, probabilistic",
+   "recorded_exact_seconds": [
+    396
+   ],
+   "archive_run_windows_seconds": null,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": null,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/n8_422/verify_422_single_process.txt"
+   ],
+   "jobs": [
+    "n8_422",
+    "n8_422_second",
+    "ctl_422_second"
+   ],
+   "source_workspace": "aldous_caputo_mu4_exact/workspace/certs"
+  },
+  {
+   "group": "n8",
+   "n": 8,
+   "shape": "(4,3,1)",
+   "statement": "gap_mu(w) >= gap_RW(w) for all weights w >= 0 on the subsets of [n]",
+   "degree": 4,
+   "multiplier": "free multiplier",
+   "reduced": false,
+   "reduction": "",
+   "gram_blocks": 120,
+   "file": "ycert_4_3_1.pkl",
+   "bytes": 320396514,
+   "sha256": "d89b8ffdb942c0fa2b78ccb4a8609d3c2ddac800ffd25bcabb1ab650eb2dbf12",
+   "storage": "release v1.0.0",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/releases/download/v1.0.0/ycert_4_3_1.pkl"
+   ],
+   "parts": [],
+   "exact_verifier": "verifiers/verify_y_fast.py",
+   "second_verifier": "verifiers/verify_y2.py",
+   "second_method": "random points or primes, probabilistic",
+   "recorded_exact_seconds": null,
+   "archive_run_windows_seconds": null,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": null,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/n8_431/verify_431_fast.txt",
+    "reports/logs/n8_431/verify_431_tag4_local.txt"
+   ],
+   "jobs": [
+    "n8_431",
+    "n8_431_second",
+    "ctl_431_G",
+    "ctl_431_Y",
+    "ctl_431_second"
+   ],
+   "source_workspace": "aldous_caputo_mu4_exact_431/workspace/certs"
+  },
+  {
+   "group": "n8",
+   "n": 8,
+   "shape": "(4,2,1,1)",
+   "statement": "gap_mu(w) >= gap_RW(w) for all weights w >= 0 on the subsets of [n]",
+   "degree": 4,
+   "multiplier": "fixed multiplier",
+   "reduced": true,
+   "reduction": "size 4 follows from size 3",
+   "gram_blocks": 84,
+   "file": "rcert_4_2_1_1.pkl",
+   "bytes": 999465755,
+   "sha256": "898af702651c93d7a2f69ab0f2ec2cf25ac3851355cc82312400e20d3d095186",
+   "storage": "release v1.0.0",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/releases/download/v1.0.0/rcert_4_2_1_1.pkl"
+   ],
+   "parts": [],
+   "exact_verifier": "verifiers/verify_r.py",
+   "second_verifier": "verifiers/verify_r2.py",
+   "second_method": "random points or primes, probabilistic",
+   "recorded_exact_seconds": [
+    3097,
+    3013
+   ],
+   "archive_run_windows_seconds": null,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": null,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/n8_4211/verify_4211_full_local.txt"
+   ],
+   "jobs": [
+    "n8_4211",
+    "n8_4211_second"
+   ],
+   "source_workspace": "aldous_caputo_mu4_exact_4211/workspace/certs"
+  },
+  {
+   "group": "n8",
+   "n": 8,
+   "shape": "(5,2,1)",
+   "statement": "gap_mu(w) >= gap_RW(w) for all weights w >= 0 on the subsets of [n]",
+   "degree": 4,
+   "multiplier": "free multiplier",
+   "reduced": false,
+   "reduction": "",
+   "gram_blocks": null,
+   "file": "cert_5_2_1.json.gz",
+   "bytes": 15639112,
+   "sha256": "bcb4f942905fa176c8699cfa4f69ab33a08fcbf386ca9cef68dbb76104631c49",
+   "storage": "repository",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/raw/main/certificates/cert_5_2_1.json.gz"
+   ],
+   "parts": [],
+   "exact_verifier": "verifiers/verify_521.py",
+   "second_verifier": "verifiers/crosscheck_521.py",
+   "second_method": "random points or primes, probabilistic",
+   "recorded_exact_seconds": [
+    303
+   ],
+   "archive_run_windows_seconds": null,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": null,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/n8_521_json/verify_521_local.txt"
+   ],
+   "jobs": [
+    "n8_521_json",
+    "n8_521_json_second"
+   ],
+   "source_workspace": "aldous_caputo_mu5_exact_521_duet"
+  },
+  {
+   "group": "n8 (second certificate)",
+   "n": 8,
+   "shape": "(5,2,1)",
+   "statement": "gap_mu(w) >= gap_RW(w) for all weights w >= 0 on the subsets of [n]",
+   "degree": 4,
+   "multiplier": "free multiplier",
+   "reduced": false,
+   "reduction": "",
+   "gram_blocks": 133,
+   "file": "ycert_5_2_1.pkl",
+   "bytes": 236655811,
+   "sha256": "2243c79dc746f8532c24f36dab3fea169462783c74a5069c3d076a09757239dd",
+   "storage": "release v1.0.0",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/releases/download/v1.0.0/ycert_5_2_1.pkl"
+   ],
+   "parts": [],
+   "exact_verifier": "verifiers/verify_y_fast.py",
+   "second_verifier": "verifiers/verify_y2.py",
+   "second_method": "random points or primes, probabilistic",
+   "recorded_exact_seconds": [
+    683
+   ],
+   "archive_run_windows_seconds": null,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": null,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/n8_521_pkl/verify_521_fast.txt"
+   ],
+   "jobs": [
+    "n8_521_pkl",
+    "n8_521_pkl_second"
+   ],
+   "source_workspace": "aldous_caputo_mu5_exact_521/workspace/certs"
+  },
+  {
+   "group": "n8",
+   "n": 8,
+   "shape": "(6,2)",
+   "statement": "gap_mu(w) >= gap_RW(w) for all weights w >= 0 on the subsets of [n]",
+   "degree": 6,
+   "multiplier": "free multiplier",
+   "reduced": true,
+   "reduction": "size 3 follows from size 2",
+   "gram_blocks": 106,
+   "file": "certs_62.json.gz",
+   "bytes": 22840920,
+   "sha256": "210949863f1f7dd14123342f382453971b77708c4bb8d81b2546a24e201cad41",
+   "storage": "repository",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/raw/main/certificates/certs_62.json.gz"
+   ],
+   "parts": [],
+   "exact_verifier": "verifiers/verify62.py",
+   "second_verifier": "verifiers/verify62b.py",
+   "second_method": "random points or primes, probabilistic",
+   "recorded_exact_seconds": [
+    329
+   ],
+   "archive_run_windows_seconds": null,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": null,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/n8_62/verify62_local.txt"
+   ],
+   "jobs": [
+    "n8_62",
+    "n8_62_second"
+   ],
+   "source_workspace": "aldous_caputo_mu6_exact_62/workspace"
+  },
+  {
+   "group": "n8",
+   "n": 8,
+   "shape": "(5,3)",
+   "statement": "gap_mu(w) >= gap_RW(w) for all weights w >= 0 on the subsets of [n]",
+   "degree": 6,
+   "multiplier": "free multiplier",
+   "reduced": true,
+   "reduction": "sizes 3 and 5 follow from sizes 2 and 4",
+   "gram_blocks": 14,
+   "file": "cert_5_3.npz",
+   "bytes": 324837883,
+   "sha256": "5b546e88d669f176a48b3dc0601849c11d9187a66766bedf30b4c7ca78e5692d",
+   "storage": "release v1.0.0",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/releases/download/v1.0.0/cert_5_3.npz"
+   ],
+   "parts": [],
+   "exact_verifier": "verifiers/verify53_portable.py",
+   "second_verifier": "verifiers/verify53b.py",
+   "second_method": "random points or primes, probabilistic",
+   "recorded_exact_seconds": [
+    534,
+    433,
+    390
+   ],
+   "archive_run_windows_seconds": null,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": null,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/n8_53/verify53_local.txt"
+   ],
+   "jobs": [
+    "n8_53",
+    "n8_53_second"
+   ],
+   "source_workspace": "aldous_caputo_mu5_exact_531/workspace/certs"
+  }
+ ]
+}

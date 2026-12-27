@@ -1,0 +1,4 @@
+keys ['model', 'gram'] blocks 85 85 t=3.6
+BLOCK 48 3 ((2, 1), (2, 2)) size 67 bits L 182339 ['1 asymmetric pairs [(21, 60)]']
+   (21, 60) bits 181953 181953 signs False False values/L -7.738576260959565e-117 -7.738576260959565e-117 xor popcount 2 lowest/highest differing bit 148486 148581 rel diff -0.0
+done t=3.9

@@ -1,0 +1,16 @@
+D:/AutoMath/aldous_caputo_phase1/workspace/exact3_3_3_1.pkl
+  base        as expected: accepted
+  too_small   as expected: VERDICT: REJECTED - unisolvence of 6 points for tag T: rank 6
+  degenerate  as expected: VERDICT: REJECTED - unisolvence of 19 points for tag T: rank 2
+  old_action  as expected: rank test accepts the superseded action (the ranks still equal the dimensions)
+  invariance  as expected: final: generators violating invariance, per identity {'T': '0 of 6', '2': '0 of 5', '3': '0 of 5'}
+  invariance  as expected: superseded: generators violating invariance, per identity {'T': '5 of 6', '2': '4 of 5', '3': '4 of 5'}
+D:/AutoMath/aldous_caputo_phase1/workspace/exact3_4_3.pkl
+  base        as expected: accepted
+  too_small   as expected: VERDICT: REJECTED - unisolvence of 15 points for tag T: rank 15
+  degenerate  as expected: VERDICT: REJECTED - unisolvence of 28 points for tag T: rank 2
+  old_action  as expected: rank test accepts the superseded action (the ranks still equal the dimensions)
+  invariance  as expected: final: generators violating invariance, per identity {'T': '0 of 6', '2': '0 of 5', '3': '0 of 5', '4': '0 of 5'}
+  invariance  as expected: superseded: generators violating invariance, per identity {'T': '5 of 6', '2': '4 of 5', '3': '4 of 5', '4': '4 of 5'}
+ALL AS EXPECTED
+exit 0

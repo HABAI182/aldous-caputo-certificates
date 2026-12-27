@@ -1,0 +1,7 @@
+[   0.3s] SHA-256 5b546e88d669f176a48b3dc0601849c11d9187a66766bedf30b4c7ca78e5692d
+[   0.5s] CONTROL: negative diagonal entry in a Gram matrix of S
+[   0.6s] 1 module V_(5,3), dimension 28 : Coxeter relations, invariant form and all 22 character values
+[   0.6s] 2 L_[3]=(2/3)sum L_pair on R^8 and V;  L_[5]=(4/15)sum L_B on R^8 and L_[5]>=(4/15)theta sum L_B on V, theta = 3/4
+[  20.3s] 3a covariants intertwine: 140 identities, integer bound 2^181, modulus 2^243
+[  32.8s] 3b tensors of S intertwine: 504 identities; S(x)1=0
+[  32.8s] REJECTED: Gram matrix of S not positive definite

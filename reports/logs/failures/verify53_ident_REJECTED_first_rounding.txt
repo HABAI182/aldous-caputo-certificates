@@ -1,0 +1,8 @@
+[   0.3s] SHA-256 5b9eed82eaa0f81ab9bc90f73930926b9bf5ecf55b12a145b84eeccae4773868
+[   1.7s] 5 monomials of degree 6: 1107568
+[  12.2s]    integer coefficients bounded by 2^368, 20 primes
+[  27.4s]    prime 1 of 20
+[  41.7s]    prime 2 of 20
+[ 323.2s]    prime 20 of 20
+[ 328.5s] 6 identity P: size 4060, nonzero residual coefficients 513307, largest 1.0e-07; surplus 5.481e-02 > correction row sum 2.842e-06: VALID
+[ 333.2s] REJECTED: identity T: diagonal dominance surplus 1.259e-03 against correction 2.685e+01

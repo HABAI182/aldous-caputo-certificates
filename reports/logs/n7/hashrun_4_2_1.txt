@@ -1,0 +1,21 @@
+start 2026-12-26T03:31:06-08:00
+verifier    d456cb6002d1862aa56119dbe00ca9524e811fccbcb74597bfb3dfde95756624 D:/AutoMath/aldous_caputo_phase2/scripts/verify_det2.py
+certificate d51f7a539d2b7a628a8248e3723ce32665d37f2b3e98ebdc7f51fa40a2cabecd D:/AutoMath/aldous_caputo_phase1/workspace/exact3_4_2_1.pkl
+[    1.2s] loaded D:/AutoMath/aldous_caputo_phase1/workspace/exact3_4_2_1.pkl: mu=(4, 2, 1) dim=35 degree 2d=4 sizes [2, 3, 4], 69 blocks
+[    1.3s] 1 OK: Coxeter relations, positive invariant form, full character of (4, 2, 1)
+[    1.3s] 2 OK: 69 Gram blocks (largest 28) exactly positive definite, weights positive
+[    3.5s] 3 OK: 1443 exact intertwining identities (285200 level-tensor entries): S equivariant, S1=0, SOS_T and SOS_k invariant, as polynomial identities
+[    3.5s] 4 invariant dimensions (Molien): {'T': 24, 2: 356, 3: 573, 4: 573}   [all monomials: 73815]
+[    4.3s] 4 OK tag T: 36 points, evaluation rank mod 2147483629 = 24 = dim of invariants => unisolvent
+[    6.0s] 4 OK tag 2: 360 points, evaluation rank mod 2147483629 = 356 = dim of invariants => unisolvent
+[    8.7s] 4 OK tag 3: 577 points, evaluation rank mod 2147483629 = 573 = dim of invariants => unisolvent
+[   11.7s] 4 OK tag 4: 577 points, evaluation rank mod 2147483629 = 573 = dim of invariants => unisolvent
+[   11.8s] 5 Gram vectors ready; bits of common denominators {'T': 1200, 2: 11671, 3: 26640, 4: 25545}
+[   16.3s]   40 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0}; time features/S/slack/bigmul [2, 2, 1, 0]
+[   31.5s]   200 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0}; time features/S/slack/bigmul [8, 8, 3, 1]
+[   46.9s]   400 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0}; time features/S/slack/bigmul [14, 15, 4, 2]
+[   60.9s]   585 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0}; time features/S/slack/bigmul [19, 22, 6, 2]
+[   60.9s] 5 OK: residuals vanish at all points {'T': 36, 2: 360, 3: 577, 4: 577}
+VERDICT: DETERMINISTICALLY VERIFIED degree-4 certificate: gap_(4, 2, 1)(w) >= gap_RW(w) for all w>=0 supported on sizes [2, 3, 4]
+exit code 0 | hashes unchanged after the run: True
+end 2026-12-26T03:32:07-08:00

@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 VER, CERT, LARGE, LOGS = ROOT / 'verifiers', ROOT / 'certificates', ROOT / 'certificates' / 'large', Path(os.environ.get('ACC_LOG_DIR', ROOT / 'run_logs'))
 RELEASE = os.environ.get('ACC_RELEASE_URL', 'https://github.com/HABAI182/aldous-caputo-certificates/releases/download/v1.0.0')
 PARTS = {'exact3b_5_2.pkl': ['exact3b_5_2.pkl.part0', 'exact3b_5_2.pkl.part1', 'exact3b_5_2.pkl.part2']}
-QUICK = ['n7_322', 'n7_331', 'n7_43', 'n7_322_second', 'n7_331_second', 'n7_43_second', 'mu3_221', 'n8_422_second', 'n8_62_second', 'ctl_221', 'ctl_331_G', 'ctl_331_B', 'ctl_331_C', 'ctl_422_second']
+QUICK = ['n7_322', 'n7_331', 'n7_43', 'n7_322_second', 'n7_331_second', 'n7_43_second', 'mu3_221', 'mu3_221_second', 'mu3_321_second', 'n8_422_second', 'n8_62_second', 'ctl_221', 'ctl_221_second', 'ctl_321_second', 'ctl_331_G', 'ctl_331_B', 'ctl_331_C', 'ctl_422_second']
 LONG = ('n7_52', 'n7_52_second', 'n8_4211', 'n8_4211_second')
 
 def sha256(p):
@@ -72,6 +72,12 @@ def certificate(name, expected, allow_download, done={}):
     print(f'  {name}: SHA-256 {h[:16]}... as recorded', flush=True); done[name] = p
     return p
 
+def peak():
+    """largest peak memory in GiB of any single child process so far (Linux and macOS only)"""
+    try: import resource
+    except ImportError: return None
+    return round(resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss / (2**30 if sys.platform == 'darwin' else 2**20), 2)
+
 def run(job, path, tmp, a):
     sub = {'{cert}': str(path), '{tmp}': str(tmp), '{verifiers}': str(VER), '{procs}': str(a.procs)}; cmd = []
     for c in job['cmd']:
@@ -85,7 +91,7 @@ def run(job, path, tmp, a):
     good = code != 'timeout' and job['expect'] in text and (want is None or code == want)
     if job['kind'] == 'control': good = good and 'DETERMINISTICALLY VERIFIED' not in text
     last = [l for l in text.splitlines() if l.strip()][-1:] or ['(no output)']
-    return dict(id=job['id'], certificate=job['cert'], kind=job['kind'], verifier=[c for c in job['cmd'] if c.endswith('.py')][0], result='timeout' if code == 'timeout' else 'as expected' if good else 'FAILED', exit_code=code, seconds=round(time.time() - t, 1), last_line=last[0][:300])
+    return dict(id=job['id'], certificate=job['cert'], kind=job['kind'], verifier=[c for c in job['cmd'] if c.endswith('.py')][0], result='timeout' if code == 'timeout' else 'as expected' if good else 'FAILED', exit_code=code, seconds=round(time.time() - t, 1), peak_gib_so_far=peak(), last_line=last[0][:300])
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--group', default='quick', choices=['quick', 'standard', 'all', 'controls', 'second']); ap.add_argument('--only'); ap.add_argument('--list', action='store_true')

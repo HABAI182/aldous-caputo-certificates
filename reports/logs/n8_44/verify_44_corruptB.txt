@@ -1,0 +1,6 @@
+[    1.6s] control: one block tensor entry changed by 1
+[    1.6s] loaded ../workspace/certs/exact3b_4_4.pkl: mu=(4, 4) dim=14 degree 2d=8 sizes [2, 3, 4], 103 blocks
+[    1.6s] 1 OK: Coxeter relations, positive invariant form, full character of (4, 4)
+[    2.2s] 2 OK: 103 Gram blocks (largest 47) exactly positive definite, weights positive
+[   14.8s] FAILED: intertwining of block 2 ((1, 1), (1, 1, 1, 1, 1, 1)) generator 5
+VERDICT: REJECTED - intertwining of block 2 ((1, 1), (1, 1, 1, 1, 1, 1)) generator 5

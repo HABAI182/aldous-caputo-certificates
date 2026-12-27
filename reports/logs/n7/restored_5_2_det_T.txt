@@ -1,0 +1,11 @@
+[    6.0s] loaded D:/AutoMath/aldous_caputo_paper/certificates/exact3b_5_2_restored.pkl: mu=(5, 2) dim=14 degree 2d=8 sizes [2, 3, 4, 5], 85 blocks
+[    6.0s] 1 OK: Coxeter relations, positive invariant form, full character of (5, 2)
+[   31.4s] 2 OK: 85 Gram blocks (largest 115) exactly positive definite, weights positive
+[   34.6s] 3 OK: 2570 exact intertwining identities (250440 level-tensor entries): S equivariant, S1=0, SOS_T and SOS_k invariant, as polynomial identities
+[   34.7s] 4 invariant dimensions (Molien): {'T': 83}   [all monomials: 203490]
+[   36.9s] 4 OK tag T: 87 points, evaluation rank mod 2147483629 = 83 = dim of invariants => unisolvent
+[   36.9s] 5 Gram vectors ready; bits of common denominators {'T': 7463}
+[   52.0s]   40 points, nonzero residuals {'T': 0}; time features/S/slack/bigmul [3, 11, 0, 0]
+[   73.6s] 5 OK: residuals vanish at all points {'T': 87}
+VERDICT: identities ['T'] deterministically verified (partial run)
+exit 0

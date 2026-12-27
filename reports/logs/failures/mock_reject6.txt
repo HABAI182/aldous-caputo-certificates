@@ -1,0 +1,8 @@
+[    0.7s] loaded mock_unsolved_4_5_6.json.gz sha256=4a3435d70962857e0b07b707c507ab0a661cc90de2bc2f679f68fd89d2f04ae2: mu=(6, 2) dim=20, 106 blocks, sizes [2, 4, 5, 6]; part ['6'] slice (0, 8)
+[    0.8s] 1 OK: V_(6,2) (Coxeter, invariant form, character); P_[7]=P_[8]=0; L_[3]=(2/3) sum of pair terms on V and on R^8
+[    0.9s] 4 invariant dimensions in degree 6 (Molien): {6: 309}
+[    8.6s] 4 OK tag 6: 313 points, evaluation rank mod 2147483629 = 309 = dim of invariants => unisolvent
+[   14.7s] 5 tag 6: nonzero residuals 40 of 40 points (of 313); bits of the Gram denominator 250
+[   14.7s] FAILED: identity 6: 40 nonzero residuals
+VERDICT: REJECTED - identity 6: 40 nonzero residuals
+[runpeak] wall 15s, peak working set 0.20 GiB

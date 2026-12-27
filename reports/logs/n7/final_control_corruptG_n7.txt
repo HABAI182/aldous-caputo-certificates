@@ -1,0 +1,40 @@
+start 2026-12-26T03:29:10-08:00
+verifier    d456cb6002d1862aa56119dbe00ca9524e811fccbcb74597bfb3dfde95756624 D:/AutoMath/aldous_caputo_phase2/scripts/verify_det2.py
+certificate 298e7cfd768814601f2bc6e1ec5a85267c5d8e41a906b916d7ed00fb0b614b66 D:/AutoMath/aldous_caputo_phase1/workspace/exact3_3_3_1.pkl
+[    0.0s] control: Gram entry of the last block scaled by 1+1e-9
+[    0.0s] loaded D:/AutoMath/aldous_caputo_phase1/workspace/exact3_3_3_1.pkl: mu=(3, 3, 1) dim=21 degree 2d=4 sizes [2, 3], 47 blocks
+[    0.1s] 1 OK: Coxeter relations, positive invariant form, full character of (3, 3, 1)
+[    0.1s] 2 OK: 47 Gram blocks (largest 10) exactly positive definite, weights positive
+[    0.6s] 3 OK: 719 exact intertwining identities (30514 level-tensor entries): S equivariant, S1=0, SOS_T and SOS_k invariant, as polynomial identities
+[    0.6s] 4 invariant dimensions (Molien): {'T': 7, 2: 61, 3: 94}   [all monomials: 10626]
+[    0.9s] 4 OK tag T: 19 points, evaluation rank mod 2147483629 = 7 = dim of invariants => unisolvent
+[    0.9s] 4 OK tag 2: 65 points, evaluation rank mod 2147483629 = 61 = dim of invariants => unisolvent
+[    1.0s] 4 OK tag 3: 98 points, evaluation rank mod 2147483629 = 94 = dim of invariants => unisolvent
+[    1.0s] 5 Gram vectors ready; bits of common denominators {'T': 524, 2: 2098, 3: 4287}
+[    1.5s]   40 points, nonzero residuals {'T': 0, 2: 0, 3: 40}; time features/S/slack/bigmul [0, 0, 0, 0]
+[    2.3s] FAILED: nonzero residuals {'T': 0, 2: 0, 3: 98}
+VERDICT: REJECTED - nonzero residuals {'T': 0, 2: 0, 3: 98}
+exit code 1 | hashes unchanged after the run: True
+end 2026-12-26T03:29:13-08:00
+
+start 2026-12-26T03:29:13-08:00
+verifier    d456cb6002d1862aa56119dbe00ca9524e811fccbcb74597bfb3dfde95756624 D:/AutoMath/aldous_caputo_phase2/scripts/verify_det2.py
+certificate dbc502ab0c9dfdff1c20e345205e19fc12a9142080ada3c2815ec9385117f63b D:/AutoMath/aldous_caputo_phase1/workspace/exact3_4_3.pkl
+[    0.3s] control: Gram entry of the last block scaled by 1+1e-9
+[    0.3s] loaded D:/AutoMath/aldous_caputo_phase1/workspace/exact3_4_3.pkl: mu=(4, 3) dim=14 degree 2d=6 sizes [2, 3, 4], 71 blocks
+[    0.4s] 1 OK: Coxeter relations, positive invariant form, full character of (4, 3)
+[    0.4s] 2 OK: 71 Gram blocks (largest 26) exactly positive definite, weights positive
+[    1.4s] 3 OK: 1800 exact intertwining identities (89382 level-tensor entries): S equivariant, S1=0, SOS_T and SOS_k invariant, as polynomial identities
+[    1.5s] 4 invariant dimensions (Molien): {'T': 16, 2: 159, 3: 251, 4: 251}   [all monomials: 27132]
+[    1.8s] 4 OK tag T: 28 points, evaluation rank mod 2147483629 = 16 = dim of invariants => unisolvent
+[    2.0s] 4 OK tag 2: 163 points, evaluation rank mod 2147483629 = 159 = dim of invariants => unisolvent
+[    2.3s] 4 OK tag 3: 255 points, evaluation rank mod 2147483629 = 251 = dim of invariants => unisolvent
+[    2.5s] 4 OK tag 4: 255 points, evaluation rank mod 2147483629 = 251 = dim of invariants => unisolvent
+[    2.6s] 5 Gram vectors ready; bits of common denominators {'T': 894, 2: 8784, 3: 16962, 4: 15799}
+[    4.6s]   40 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 40}; time features/S/slack/bigmul [0, 1, 0, 0]
+[   12.8s]   200 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 200}; time features/S/slack/bigmul [2, 6, 2, 0]
+[   15.7s] FAILED: nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 255}
+VERDICT: REJECTED - nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 255}
+exit code 1 | hashes unchanged after the run: True
+end 2026-12-26T03:29:29-08:00
+

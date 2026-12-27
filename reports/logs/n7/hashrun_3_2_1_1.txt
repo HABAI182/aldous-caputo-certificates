@@ -1,0 +1,20 @@
+start 2026-12-26T03:30:02-08:00
+verifier    d456cb6002d1862aa56119dbe00ca9524e811fccbcb74597bfb3dfde95756624 D:/AutoMath/aldous_caputo_phase2/scripts/verify_det2.py
+certificate 36e5cfa6893d1fead610a5f4f382de4fc677f0760344cf90df30687ddd63470d D:/AutoMath/aldous_caputo_phase1/workspace/exact3_3_2_1_1.pkl
+[    0.8s] loaded D:/AutoMath/aldous_caputo_phase1/workspace/exact3_3_2_1_1.pkl: mu=(3, 2, 1, 1) dim=35 degree 2d=4 sizes [2, 3], 57 blocks
+[    0.9s] 1 OK: Coxeter relations, positive invariant form, full character of (3, 2, 1, 1)
+[    0.9s] 2 OK: 57 Gram blocks (largest 28) exactly positive definite, weights positive
+[    3.0s] 3 OK: 1180 exact intertwining identities (284645 level-tensor entries): S equivariant, S1=0, SOS_T and SOS_k invariant, as polynomial identities
+[    3.0s] 4 invariant dimensions (Molien): {'T': 24, 2: 356, 3: 573}   [all monomials: 73815]
+[    3.8s] 4 OK tag T: 36 points, evaluation rank mod 2147483629 = 24 = dim of invariants => unisolvent
+[    5.7s] 4 OK tag 2: 360 points, evaluation rank mod 2147483629 = 356 = dim of invariants => unisolvent
+[    8.3s] 4 OK tag 3: 577 points, evaluation rank mod 2147483629 = 573 = dim of invariants => unisolvent
+[    8.3s] 5 Gram vectors ready; bits of common denominators {'T': 1080, 2: 14308, 3: 27428}
+[   11.5s]   40 points, nonzero residuals {'T': 0, 2: 0, 3: 0}; time features/S/slack/bigmul [1, 2, 0, 0]
+[   28.3s]   200 points, nonzero residuals {'T': 0, 2: 0, 3: 0}; time features/S/slack/bigmul [6, 11, 2, 1]
+[   46.5s]   400 points, nonzero residuals {'T': 0, 2: 0, 3: 0}; time features/S/slack/bigmul [13, 21, 3, 1]
+[   63.5s]   585 points, nonzero residuals {'T': 0, 2: 0, 3: 0}; time features/S/slack/bigmul [19, 31, 4, 1]
+[   63.5s] 5 OK: residuals vanish at all points {'T': 36, 2: 360, 3: 577}
+VERDICT: DETERMINISTICALLY VERIFIED degree-4 certificate: gap_(3, 2, 1, 1)(w) >= gap_RW(w) for all w>=0 supported on sizes [2, 3]
+exit code 0 | hashes unchanged after the run: True
+end 2026-12-26T03:31:06-08:00

@@ -1,0 +1,9 @@
+[  7.8s] projections for 238 sets
+[  9.1s] point 0 random: all inequalities hold exactly
+[ 10.6s] point 1 near/on a fixed space: all inequalities hold exactly
+[ 11.8s] point 2 random: all inequalities hold exactly
+[ 12.2s] point 3 near/on a fixed space: VIOLATION
+[ 13.5s] point 4 random: all inequalities hold exactly
+[ 15.1s] point 5 near/on a fixed space: all inequalities hold exactly
+least (slack)/tr S by set size {2: '0.00e+00', 3: '0.00e+00', 4: '0.00e+00', 5: '0.00e+00', 6: '0.00e+00'} trace slack 2.08e-02; violations 1
+[runpeak] wall 15s, peak working set 0.18 GiB

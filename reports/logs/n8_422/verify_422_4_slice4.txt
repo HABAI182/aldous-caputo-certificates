@@ -1,0 +1,6 @@
+[    0.5s] loaded ycert_4_2_2.pkl sha256=c11a68c395fbd6140b93797256c05a170f9bf3924f125453d0189745e2fd41e7: mu=(4, 2, 2) dim=56 degree 2d=4 sizes [2, 3, 4], 114 blocks; part ['4'] slice (4, 5)
+[    0.7s] 1 OK: Coxeter relations, positive invariant form, full character of (4, 2, 2)
+[    2.3s] 4 invariant dimensions (Molien): {4: 896}   [all monomials: 455126]
+[   41.4s] 4 OK tag 4: 900 points, evaluation rank mod 2147483629 = 896 = dim of invariants => unisolvent; averages invariant
+[   66.6s] 5 tag 4: nonzero residuals 0 of 180 points (of 900); bits of the Gram denominator 46737
+VERDICT: identities [4] passed (steps 1,4,5; slice 4/5) for sha256 c11a68c395fbd6140b93797256c05a170f9bf3924f125453d0189745e2fd41e7

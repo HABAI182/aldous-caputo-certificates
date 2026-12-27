@@ -1,0 +1,6 @@
+[    4.3s] control: one tensor entry of (4, 3, 1) changed by 1
+[    4.3s] loaded rcert_4_2_1_1.pkl sha256=898af702651c93d7a2f69ab0f2ec2cf25ac3851355cc82312400e20d3d095186: mu=(4, 2, 1, 1) dim=90 degree 2d=4 sizes [2, 3], 84 blocks; part ['struct'] slice (0, 1)
+[    4.6s] 1 OK: Coxeter relations, positive invariant form, full character of (4, 2, 1, 1)
+[    7.7s] 2 OK: 84 Gram blocks (largest 63) exactly positive definite, weights positive
+[   20.9s] FAILED: intertwining of tensor level 2 ->(4, 3, 1) generator 2
+VERDICT: REJECTED - intertwining of tensor level 2 ->(4, 3, 1) generator 2

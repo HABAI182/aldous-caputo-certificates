@@ -1,0 +1,10 @@
+exact3_3_2_1.pkl: OK
+exact3_4_2.pkl: OK
+exact3_3_3_1.pkl: OK
+exact3_3_2_2.pkl: OK
+exact3_3_2_1_1.pkl: OK
+exact3_4_2_1.pkl: OK
+exact3_4_3.pkl: OK
+exact3b_5_2.pkl: FAILED
+exact_n5_d3_c1_1.json: OK
+sha256sum: WARNING: 1 computed checksum did NOT match

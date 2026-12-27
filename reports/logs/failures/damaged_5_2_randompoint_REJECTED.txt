@@ -1,0 +1,7 @@
+1 V=(5, 2): Coxeter relations, positive invariant form, full character: OK  t=6.0s
+Traceback (most recent call last):
+  File "D:\AutoMath\aldous_caputo_phase1\scripts\verify3.py", line 24, in <module>
+    m=len(G); assert L>0 and all(c>0 for c in w) and (G==G.T).all(); sc=max(G[i,i] for i in range(m)); assert sc>0; E=10**16
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit 1

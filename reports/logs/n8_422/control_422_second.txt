@@ -1,0 +1,6 @@
+control: one S Gram entry scaled by 1+1e-9
+file sha256 c11a68c395fbd6140b93797256c05a170f9bf3924f125453d0189745e2fd41e7  mu=(4, 2, 2)
+a representation OK  t=0.9s
+b 114 Gram matrices positive definite OK  t=1.0s
+c point 0 (with equivariance of S and y): MISMATCH ['T', 2, 3, 4]  t=3.4s
+VERDICT: REJECTED c11a68c395fbd6140b93797256c05a170f9bf3924f125453d0189745e2fd41e7

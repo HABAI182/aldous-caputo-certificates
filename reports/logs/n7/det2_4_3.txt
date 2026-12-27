@@ -1,0 +1,14 @@
+[    0.5s] loaded D:/AutoMath/aldous_caputo_phase1/workspace/exact3_4_3.pkl: mu=(4, 3) dim=14 degree 2d=6 sizes [2, 3, 4], 71 blocks
+[    0.5s] 1 OK: Coxeter relations, positive invariant form, full character of (4, 3)
+[    0.5s] 2 OK: 71 Gram blocks (largest 26) exactly positive definite, weights positive
+[    2.2s] 3 OK: 1800 exact intertwining identities (89382 level-tensor entries): S equivariant, S1=0, SOS_T and SOS_k invariant, as polynomial identities
+[    2.2s] 4 invariant dimensions (Molien): {'T': 16, 2: 159, 3: 251, 4: 251}   [all monomials: 27132]
+[    2.7s] 4 OK tag T: 28 points, evaluation rank mod 2147483629 = 16 = dim of invariants => unisolvent
+[    2.9s] 4 OK tag 2: 163 points, evaluation rank mod 2147483629 = 159 = dim of invariants => unisolvent
+[    3.4s] 4 OK tag 3: 255 points, evaluation rank mod 2147483629 = 251 = dim of invariants => unisolvent
+[    3.8s] 4 OK tag 4: 255 points, evaluation rank mod 2147483629 = 251 = dim of invariants => unisolvent
+[    3.8s] 5 Gram vectors ready; bits of common denominators {'T': 894, 2: 8784, 3: 16962, 4: 15799}
+[    6.8s]   40 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0}; time features/S/slack/bigmul [1, 2, 1, 0]
+[   18.9s]   200 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0}; time features/S/slack/bigmul [3, 9, 3, 1]
+[   23.5s] 5 OK: residuals vanish at all points {'T': 28, 2: 163, 3: 255, 4: 255}
+VERDICT: DETERMINISTICALLY VERIFIED degree-6 certificate: gap_(4, 3)(w) >= gap_RW(w) for all w>=0 supported on sizes [2, 3, 4]

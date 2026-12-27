@@ -1,0 +1,5 @@
+[   0.2s] SHA-256 5b546e88d669f176a48b3dc0601849c11d9187a66766bedf30b4c7ca78e5692d
+[   0.5s] CONTROL: entry of K changed by 1
+[   1.7s] 5 monomials of degree 6: 1107568 ; peak 0.76
+[   5.0s]    integer coefficients bounded by 2^471, 25 primes
+[   9.4s] REJECTED: identity 2: 128168 nonzero coefficients (mod 1048573) in degree <=1 of the moved coordinates

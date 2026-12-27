@@ -1,0 +1,34 @@
+Verification log, (2,2,1) certificate
+Sat Dec 26 14:29:06 UTC 2026
+Python 3.13.18
+Linux x86_64
+
+$ sha256sum cert_221.json verify.py tamper.py
+1e108647a11cfeb621092d67bee930fc0efcb2e08fea3064a0cbcc9cf6fa0289  cert_221.json
+d3105a4a6e8fbde35a8ff7f4b52300bd01dbd55e3efe816c8d875457a23a45cb  verify.py
+2034f989d69e1e86233f3fb37f512334fd52d4caabe77540c23fa7edcf84f991  tamper.py
+
+$ python3 -I verify.py cert_221.json
+modules: OK  dim 5
+all weights of squares positive: OK {'S': 65, 'T': 11, 'H': 10, 'P': 35}
+(1) <y,x> = eta|x|^6 + SOS: OK
+(2) tr S - 2<y,x> = SOS: OK
+(3) <y,(1-(12))x> - tr(S L_12) = SOS: OK
+(4) y(gx)=g y(x), S(gx)=g S(x) g^T for all generators: OK
+CERTIFICATE VALID
+exit code 0
+
+$ python3 -I tamper.py cert_221.json verify.py
+rejected weight of one S square changed by 1e-40
+rejected weight of one T square changed by 1e-40
+rejected weight of one H square changed by 1e-40
+rejected weight of one P square changed by 1e-40
+rejected one T weight made negative
+rejected one coefficient of y changed by 1e-40
+rejected eta = 0
+rejected label mu changed to (3,2)
+rejected one entry of a generator changed by 1e-40
+NEGATIVE CONTROLS PASSED
+exit code 0
+
+Arithmetic in both runs: exact integers and fractions; no floating point.

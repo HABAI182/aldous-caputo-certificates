@@ -1,0 +1,12 @@
+[    0.0s] loaded D:/AutoMath/aldous_caputo_phase1/workspace/exact3_3_2_1.pkl: mu=(3, 2, 1) dim=16 degree 2d=4 sizes [2, 3], 40 blocks
+[    0.0s] 1 OK: Coxeter relations, positive invariant form, full character of (3, 2, 1)
+[    0.0s] 2 OK: 40 Gram blocks (largest 15) exactly positive definite, weights positive
+[    0.3s] 3 OK: 586 exact intertwining identities (13232 level-tensor entries): S equivariant, S1=0, SOS_T and SOS_k invariant, as polynomial identities
+[    0.3s] 4 invariant dimensions (Molien): {'T': 9, 2: 94, 3: 120}   [all monomials: 3876]
+[    0.3s] 4 OK tag T: 21 points, evaluation rank mod 2147483629 = 9 = dim of invariants => unisolvent
+[    0.4s] 4 OK tag 2: 98 points, evaluation rank mod 2147483629 = 94 = dim of invariants => unisolvent
+[    0.4s] 4 OK tag 3: 124 points, evaluation rank mod 2147483629 = 120 = dim of invariants => unisolvent
+[    0.4s] 5 Gram vectors ready; bits of common denominators {'T': 583, 2: 2944, 3: 4916}
+[    0.9s]   40 points, nonzero residuals {'T': 0, 2: 0, 3: 0}; time features/S/slack/bigmul [0, 0, 0, 0]
+[    2.1s] 5 OK: residuals vanish at all points {'T': 21, 2: 98, 3: 124}
+VERDICT: DETERMINISTICALLY VERIFIED degree-4 certificate: gap_(3, 2, 1)(w) >= gap_RW(w) for all w>=0 supported on sizes [2, 3]

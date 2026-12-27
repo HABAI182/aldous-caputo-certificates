@@ -1,0 +1,8 @@
+[    1.1s] loaded ycert_5_2_1.pkl sha256=2243c79dc746f8532c24f36dab3fea169462783c74a5069c3d076a09757239dd: mu=(5, 2, 1) dim=64 degree 2d=4 sizes [2, 3, 4, 5], 133 blocks; part ['P', 'T'] slice (0, 1)
+[    1.4s] 1 OK: Coxeter relations, positive invariant form, full character of (5, 2, 1)
+[    6.2s] 4 invariant dimensions (Molien): {'P': 35, 'T': 35}   [all monomials: 766480]
+[   26.1s] 4 OK tag P: 39 points, evaluation rank mod 2147483629 = 35 = dim of invariants => unisolvent; averages invariant
+[   44.8s] 4 OK tag T: 39 points, evaluation rank mod 2147483629 = 35 = dim of invariants => unisolvent; averages invariant
+[   47.5s] 5 tag P: nonzero residuals 0 of 39 points (of 39); bits of the Gram denominator 1379
+[   54.6s] 5 tag T: nonzero residuals 0 of 39 points (of 39); bits of the Gram denominator 1483
+VERDICT: identities ['P', 'T'] passed (steps 1,4,5; slice 0/1) for sha256 2243c79dc746f8532c24f36dab3fea169462783c74a5069c3d076a09757239dd

@@ -1,0 +1,8 @@
+[    1.0s] control: one covariant coefficient changed by 1
+[    1.0s] loaded certs_62.json.gz sha256=210949863f1f7dd14123342f382453971b77708c4bb8d81b2546a24e201cad41: mu=(6, 2) dim=20, 106 blocks, sizes [2, 4, 5, 6]; part ['struct'] slice (0, 1)
+[    1.3s] 1 OK: V_(6,2) (Coxeter, invariant form, character); P_[7]=P_[8]=0; L_[3]=(2/3) sum of pair terms on V and on R^8
+[    1.7s] 2 OK: 106 Gram blocks (largest 42) and 16 multiplier matrices exactly positive definite, weights positive
+[    3.2s] 3 the 1540 cubic covariants are linearly independent
+[    4.8s] FAILED: covariant (5, 2, 1) generator 1
+VERDICT: REJECTED - covariant (5, 2, 1) generator 1
+[runpeak] wall 5s, peak working set 0.21 GiB

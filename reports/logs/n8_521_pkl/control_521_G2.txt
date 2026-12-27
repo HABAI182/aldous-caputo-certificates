@@ -1,0 +1,9 @@
+[    0.9s] control: Gram entry of the last block of tag 2 scaled by 1+1e-9
+[    0.9s] loaded ycert_5_2_1.pkl sha256=2243c79dc746f8532c24f36dab3fea169462783c74a5069c3d076a09757239dd: mu=(5, 2, 1) dim=64 degree 2d=4 sizes [2, 3, 4, 5], 133 blocks; part ['2'] slice (1, 200)
+[    1.2s] 1 OK: Coxeter relations, positive invariant form, full character of (5, 2, 1)
+[    6.0s] 4 invariant dimensions (Molien): {2: 670}   [all monomials: 766480]
+[   15.2s] 4 OK tag 2: 674 points, evaluation rank mod 268435399 = 670 = dim of invariants => unisolvent; averages invariant
+[   25.1s]    S values at 4 points; 29 primes, bound 2^646
+[   26.0s] 5 tag 2: nonzero residuals 4 of 4 points (of 674); bits of the Gram denominator 22059
+[   26.0s] FAILED: identity 2: 4 nonzero residuals
+VERDICT: REJECTED - identity 2: 4 nonzero residuals

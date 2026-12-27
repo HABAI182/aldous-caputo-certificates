@@ -1,0 +1,8 @@
+[   0.2s] SHA-256 5b546e88d669f176a48b3dc0601849c11d9187a66766bedf30b4c7ca78e5692d
+[   0.5s] CONTROL: one diagonal entry of a Gram matrix of S multiplied by 1.05
+[   1.5s] 5 monomials of degree 6: 1107568 ; peak 0.77
+[   5.2s]    integer coefficients bounded by 2^471, 25 primes
+[  10.7s]    prime 1 of 25 ; peak 1.56
+[  16.2s]    prime 2 of 25 ; peak 1.70
+[ 142.0s]    prime 25 of 25 ; peak 1.79
+[ 146.4s] REJECTED: identity T: diagonal dominance surplus 1.259e-03 against correction 8.162e-01

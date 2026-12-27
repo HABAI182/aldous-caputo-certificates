@@ -1,0 +1,16 @@
+[    1.7s] loaded D:/AutoMath/aldous_caputo_phase1/workspace/exact3_4_2_1.pkl: mu=(4, 2, 1) dim=35 degree 2d=4 sizes [2, 3, 4], 69 blocks
+[    1.7s] 1 OK: Coxeter relations, positive invariant form, full character of (4, 2, 1)
+[    1.8s] 2 OK: 69 Gram blocks (largest 28) exactly positive definite, weights positive
+[    4.7s] 3 OK: 1443 exact intertwining identities (285200 level-tensor entries): S equivariant, S1=0, SOS_T and SOS_k invariant, as polynomial identities
+[    4.7s] 4 invariant dimensions (Molien): {'T': 24, 2: 356, 3: 573, 4: 573}   [all monomials: 73815]
+[    5.8s] 4 OK tag T: 36 points, evaluation rank mod 2147483629 = 24 = dim of invariants => unisolvent
+[    7.7s] 4 OK tag 2: 360 points, evaluation rank mod 2147483629 = 356 = dim of invariants => unisolvent
+[   10.5s] 4 OK tag 3: 577 points, evaluation rank mod 2147483629 = 573 = dim of invariants => unisolvent
+[   12.9s] 4 OK tag 4: 577 points, evaluation rank mod 2147483629 = 573 = dim of invariants => unisolvent
+[   13.0s] 5 Gram vectors ready; bits of common denominators {'T': 1200, 2: 11671, 3: 26640, 4: 25545}
+[   16.1s]   40 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0}; time features/S/slack/bigmul [1, 1, 1, 0]
+[   33.5s]   200 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0}; time features/S/slack/bigmul [8, 9, 3, 1]
+[   54.6s]   400 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0}; time features/S/slack/bigmul [15, 18, 6, 2]
+[   73.2s]   585 points, nonzero residuals {'T': 0, 2: 0, 3: 0, 4: 0}; time features/S/slack/bigmul [23, 26, 8, 3]
+[   73.2s] 5 OK: residuals vanish at all points {'T': 36, 2: 360, 3: 577, 4: 577}
+VERDICT: DETERMINISTICALLY VERIFIED degree-4 certificate: gap_(4, 2, 1)(w) >= gap_RW(w) for all w>=0 supported on sizes [2, 3, 4]

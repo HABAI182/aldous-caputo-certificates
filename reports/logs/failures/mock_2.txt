@@ -1,0 +1,8 @@
+[    1.8s] loaded mock.pkl sha256=6c2eef3dd5e42275a92068744fe5b3c0e108074027316067bcde81b744bc5ea8: mu=(4, 2, 1, 1) dim=90 degree 2d=4 sizes [2, 3], 84 blocks; part ['2'] slice (1, 400)
+[    2.3s] 1 OK: Coxeter relations, positive invariant form, full character of (4, 2, 1, 1)
+[    2.9s] 4 invariant dimensions (Molien): {2: 2188}   [all monomials: 2919735]
+[    2.9s] 4 tag 2: rank test left to slice 0 (same points)
+[   43.3s]    S values at 6 points; 35 primes, bound 2^801
+[   45.6s] 5 tag 2: nonzero residuals 6 of 6 points (of 2192); bits of the Gram denominator 604
+[   45.6s] FAILED: identity 2: 6 nonzero residuals
+VERDICT: REJECTED - identity 2: 6 nonzero residuals

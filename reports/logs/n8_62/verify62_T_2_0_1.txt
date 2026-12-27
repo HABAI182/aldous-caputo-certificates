@@ -1,0 +1,9 @@
+[    1.0s] loaded certs_62.json.gz sha256=210949863f1f7dd14123342f382453971b77708c4bb8d81b2546a24e201cad41: mu=(6, 2) dim=20, 106 blocks, sizes [2, 4, 5, 6]; part ['T', '2'] slice (0, 1)
+[    1.3s] 1 OK: V_(6,2) (Coxeter, invariant form, character); P_[7]=P_[8]=0; L_[3]=(2/3) sum of pair terms on V and on R^8
+[    1.3s] 4 invariant dimensions in degree 6 (Molien): {'T': 28, 2: 309}
+[    6.2s] 4 OK tag T: 32 points, evaluation rank mod 2147483629 = 28 = dim of invariants => unisolvent
+[   12.7s] 4 OK tag 2: 313 points, evaluation rank mod 2147483629 = 309 = dim of invariants => unisolvent
+[   18.7s] 5 tag T: nonzero residuals 0 of 32 points (of 32); bits of the Gram denominator 1056
+[   67.6s] 5 tag 2: nonzero residuals 0 of 313 points (of 313); bits of the Gram denominator 7475
+VERDICT: identities ['T', 2] passed (steps 1,4,5; slice 0/1) for sha256 210949863f1f7dd14123342f382453971b77708c4bb8d81b2546a24e201cad41
+[runpeak] wall 68s, peak working set 0.24 GiB

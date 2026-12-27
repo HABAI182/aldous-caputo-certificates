@@ -1,0 +1,17 @@
+[    4.4s] loaded rcert_4_2_1_1.pkl sha256=898af702651c93d7a2f69ab0f2ec2cf25ac3851355cc82312400e20d3d095186: mu=(4, 2, 1, 1) dim=90 degree 2d=4 sizes [2, 3], 84 blocks; part ALL slice (0, 1)
+[    5.0s] 1 OK: Coxeter relations, positive invariant form, full character of (4, 2, 1, 1)
+[    8.1s] 2 OK: 84 Gram blocks (largest 63) exactly positive definite, weights positive
+[   91.0s] 3 level-2 tensors intertwine 147
+[  102.1s] 3 OK: 2303 exact intertwining identities (6117738 tensor entries): S equivariant, S1=0, SOS_T, SOS_k invariant, as polynomial identities
+[  102.5s] 3z OK: L_[4]=(3/8) sum L_B on R^8, L_B<=L_[4] on V for the four triples B; theta={2: '1', 3: '2/3'}: identities 2,3 imply the inequality for size 4
+[  102.7s] 4 invariant dimensions (Molien): {'T': 102, 2: 2188, 3: 4262}   [all monomials: 2919735]
+[  162.7s] 4 OK tag T: 106 points, evaluation rank mod 268435399 = 102 = dim of invariants => unisolvent; averages invariant
+[  221.9s] 4 OK tag 2: 2192 points, evaluation rank mod 268435399 = 2188 = dim of invariants => unisolvent; averages invariant
+[  301.9s] 4 OK tag 3: 4266 points, evaluation rank mod 268435399 = 4262 = dim of invariants => unisolvent; averages invariant
+[  353.0s]    S values at 106 points; 35 primes, bound 2^801
+[  361.0s] 5 tag T: nonzero residuals 0 of 106 points (of 106); bits of the Gram denominator 3564
+[  557.5s]    S values at 2192 points; 35 primes, bound 2^801
+[  904.1s] 5 tag 2: nonzero residuals 0 of 2192 points (of 2192); bits of the Gram denominator 83577
+[ 1221.6s]    S values at 4266 points; 35 primes, bound 2^801
+[ 3012.5s] 5 tag 3: nonzero residuals 0 of 4266 points (of 4266); bits of the Gram denominator 276808
+VERDICT: DETERMINISTICALLY VERIFIED reduced degree-4 certificate: gap_(4, 2, 1, 1)(w) >= gap_RW(w) for all w>=0 (sizes 2,3 by the identities, size 4 by step 3z, larger sizes by Lemma large); sha256 898af702651c93d7a2f69ab0f2ec2cf25ac3851355cc82312400e20d3d095186
