@@ -1,0 +1,7 @@
+release_assets/
+__pycache__/
+*.pyc
+certificates/large/
+run_logs/
+*.part
+work/
