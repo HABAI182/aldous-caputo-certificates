@@ -1,63 +1,754 @@
 {
  "comment": "One entry per check. kind: exact = finite exact computation covering every step; random = exact or modular arithmetic at random points (probabilistic); control = altered copies, which must be rejected. part = one part of an exact verification; the parts n7_52_part1 to n7_52_part4, and the six parts n8_4211_*, each cover a complete one. {cert} is the certificate file, {tmp} a scratch folder, {procs} the number of worker processes.",
  "jobs": [
-  {"id": "n7_322", "cert": "exact3_3_2_2.pkl", "kind": "exact", "cmd": ["verify_det2.py", "{cert}"], "expect": "DETERMINISTICALLY VERIFIED"},
-  {"id": "n7_331", "cert": "exact3_3_3_1.pkl", "kind": "exact", "cmd": ["verify_det2.py", "{cert}"], "expect": "DETERMINISTICALLY VERIFIED"},
-  {"id": "n7_43", "cert": "exact3_4_3.pkl", "kind": "exact", "cmd": ["verify_det2.py", "{cert}"], "expect": "DETERMINISTICALLY VERIFIED"},
-  {"id": "n7_421", "cert": "exact3_4_2_1.pkl", "kind": "exact", "cmd": ["verify_det2.py", "{cert}"], "expect": "DETERMINISTICALLY VERIFIED"},
-  {"id": "n7_3211", "cert": "exact3_3_2_1_1.pkl", "kind": "exact", "cmd": ["verify_det2.py", "{cert}"], "expect": "DETERMINISTICALLY VERIFIED"},
-  {"id": "n7_52", "cert": "exact3b_5_2.pkl", "kind": "exact", "cmd": ["verify_det2.py", "{cert}"], "expect": "DETERMINISTICALLY VERIFIED"},
-  {"id": "n7_322_second", "cert": "exact3_3_2_2.pkl", "kind": "random", "cmd": ["own_verify2.py", "{cert}", "3", "777"], "expect": " PASS"},
-  {"id": "n7_331_second", "cert": "exact3_3_3_1.pkl", "kind": "random", "cmd": ["own_verify2.py", "{cert}", "3", "777"], "expect": " PASS"},
-  {"id": "n7_43_second", "cert": "exact3_4_3.pkl", "kind": "random", "cmd": ["own_verify2.py", "{cert}", "3", "777"], "expect": " PASS"},
-  {"id": "n7_421_second", "cert": "exact3_4_2_1.pkl", "kind": "random", "cmd": ["own_verify2.py", "{cert}", "3", "777"], "expect": " PASS"},
-  {"id": "n7_3211_second", "cert": "exact3_3_2_1_1.pkl", "kind": "random", "cmd": ["own_verify2.py", "{cert}", "3", "777"], "expect": " PASS"},
-  {"id": "n7_52_second", "cert": "exact3b_5_2.pkl", "kind": "random", "cmd": ["own_verify2.py", "{cert}", "1", "777"], "expect": " PASS"},
-  {"id": "mu3_221", "cert": "cert_221.json", "kind": "exact", "cmd": ["-I", "verify_221.py", "{cert}"], "expect": "CERTIFICATE VALID"},
-  {"id": "mu3_321", "cert": "cert_321.json.gz", "kind": "exact", "cmd": ["-I", "verify_blocks_win.py", "{cert}", "{procs}"], "expect": "CERTIFICATE VALID"},
-  {"id": "mu3_331", "cert": "cert_331.json.gz", "kind": "exact", "cmd": ["-I", "verify_blocks_win.py", "{cert}", "{procs}"], "expect": "CERTIFICATE VALID"},
-  {"id": "n8_44", "cert": "exact3b_4_4.pkl", "kind": "exact", "cmd": ["verify_det2.py", "{cert}"], "expect": "DETERMINISTICALLY VERIFIED"},
-  {"id": "n8_44_second", "cert": "exact3b_4_4.pkl", "kind": "random", "cmd": ["verify3.py", "{cert}", "3"], "expect": "VERDICT: VALID"},
-  {"id": "n8_422", "cert": "ycert_4_2_2.pkl", "kind": "exact", "cmd": ["verify_y.py", "{cert}"], "expect": "DETERMINISTICALLY VERIFIED"},
-  {"id": "n8_422_second", "cert": "ycert_4_2_2.pkl", "kind": "random", "cmd": ["verify_y2.py", "{cert}", "3", "1"], "expect": "ACCEPTED"},
-  {"id": "n8_431", "cert": "ycert_4_3_1.pkl", "kind": "exact", "cmd": ["verify_y_fast.py", "{cert}"], "expect": "DETERMINISTICALLY VERIFIED"},
-  {"id": "n8_431_second", "cert": "ycert_4_3_1.pkl", "kind": "random", "cmd": ["verify_y2.py", "{cert}", "3", "1"], "expect": "ACCEPTED"},
-  {"id": "n8_4211", "cert": "rcert_4_2_1_1.pkl", "kind": "exact", "cmd": ["verify_r.py", "{cert}"], "expect": "DETERMINISTICALLY VERIFIED"},
-  {"id": "n8_4211_second", "cert": "rcert_4_2_1_1.pkl", "kind": "random", "cmd": ["verify_r2.py", "{cert}", "3", "1"], "expect": "ACCEPTED"},
-  {"id": "n8_521_json", "cert": "cert_5_2_1.json.gz", "kind": "exact", "cmd": ["-I", "verify_521.py", "{cert}", "{tmp}/dump_521.npz"], "expect": "ACCEPTED: lambda_min"},
-  {"id": "n8_521_json_second", "cert": "cert_5_2_1.json.gz", "kind": "random", "needs": "n8_521_json", "cmd": ["crosscheck_521.py", "{cert}", "{tmp}/dump_521.npz", "2", "20261227"], "expect": "CROSS-CHECK PASSED"},
-  {"id": "n8_521_pkl", "cert": "ycert_5_2_1.pkl", "kind": "exact", "cmd": ["verify_y_fast.py", "{cert}"], "expect": "DETERMINISTICALLY VERIFIED"},
-  {"id": "n8_521_pkl_second", "cert": "ycert_5_2_1.pkl", "kind": "random", "cmd": ["verify_y2.py", "{cert}", "3", "1"], "expect": "ACCEPTED"},
-  {"id": "n8_62", "cert": "certs_62.json.gz", "kind": "exact", "cmd": ["verify62.py", "{cert}"], "expect": "DETERMINISTICALLY VERIFIED"},
-  {"id": "n8_62_second", "cert": "certs_62.json.gz", "kind": "random", "cmd": ["verify62b.py", "{cert}", "12"], "expect": "SECOND CHECK PASSED"},
-  {"id": "n8_53", "cert": "cert_5_3.npz", "kind": "exact", "cmd": ["verify53_portable.py", "{cert}", "save={tmp}/residual_5_3.npz"], "expect": "ACCEPTED (all steps)"},
-  {"id": "n8_53_second", "cert": "cert_5_3.npz", "kind": "random", "needs": "n8_53", "cmd": ["verify53b.py", "{cert}", "{tmp}/residual_5_3.npz", "2"], "expect": "second checker ACCEPTED"},
-  {"id": "ctl_221", "cert": "cert_221.json", "kind": "control", "cmd": ["-I", "tamper_221.py", "{cert}", "{verifiers}/verify_221.py"], "expect": "NEGATIVE CONTROLS PASSED"},
-  {"id": "ctl_331_G", "cert": "exact3_3_3_1.pkl", "kind": "control", "cmd": ["verify_det2.py", "{cert}", "corruptG"], "expect": "VERDICT: REJECTED", "expect_exit": 1},
-  {"id": "ctl_331_B", "cert": "exact3_3_3_1.pkl", "kind": "control", "cmd": ["verify_det2.py", "{cert}", "corruptB"], "expect": "VERDICT: REJECTED", "expect_exit": 1},
-  {"id": "ctl_331_C", "cert": "exact3_3_3_1.pkl", "kind": "control", "cmd": ["verify_det2.py", "{cert}", "corruptC"], "expect": "VERDICT: REJECTED", "expect_exit": 1},
-  {"id": "ctl_422_second", "cert": "ycert_4_2_2.pkl", "kind": "control", "cmd": ["verify_y2.py", "{cert}", "3", "1", "corrupt"], "expect": "VERDICT: REJECTED", "expect_exit": null},
-  {"id": "mu3_221_second", "cert": "cert_221.json", "kind": "random", "cmd": ["check_221_points.py", "{cert}", "20", "1"], "expect": "SECOND CHECK PASSED"},
-  {"id": "mu3_321_second", "cert": "cert_321.json.gz", "kind": "random", "cmd": ["modcheck.py", "{cert}", "0", "1", "{procs}"], "expect": "\nPASS"},
-  {"id": "mu3_331_second", "cert": "cert_331.json.gz", "kind": "random", "cmd": ["modcheck.py", "{cert}", "1", "1", "{procs}"], "expect": "\nPASS"},
-  {"id": "ctl_221_second", "cert": "cert_221.json", "kind": "control", "cmd": ["check_221_points.py", "{cert}", "2", "1", "corrupt"], "expect": "REJECTED: identity", "expect_exit": 1},
-  {"id": "ctl_321", "cert": "cert_321.json.gz", "kind": "control", "cmd": ["-I", "tamper_321.py", "{cert}", "{verifiers}/verify_blocks_win.py", "{procs}"], "expect": "NEGATIVE CONTROLS PASSED"},
-  {"id": "ctl_321_second", "cert": "cert_321.json.gz", "kind": "control", "cmd": ["modcheck.py", "{cert}", "0", "1", "{procs}", "gram"], "expect": "\nFAIL"},
-  {"id": "ctl_mu3_331_gram", "cert": "cert_331.json.gz", "kind": "control", "cmd": ["modcheck.py", "{cert}", "0", "1", "{procs}", "gram"], "expect": "\nFAIL"},
-  {"id": "ctl_mu3_331_y", "cert": "cert_331.json.gz", "kind": "control", "cmd": ["modcheck.py", "{cert}", "0", "1", "{procs}", "y"], "expect": "\nFAIL"},
-  {"id": "ctl_44_second", "cert": "exact3b_4_4.pkl", "kind": "control", "cmd": ["verify3.py", "{cert}", "1", "corrupt"], "expect": "VERDICT: REJECTED", "expect_exit": null},
-  {"id": "ctl_431_G", "cert": "ycert_4_3_1.pkl", "kind": "control", "cmd": ["verify_y_fast.py", "{cert}", "part=P", "corruptG:P"], "expect": "VERDICT: REJECTED", "expect_exit": 1},
-  {"id": "ctl_431_Y", "cert": "ycert_4_3_1.pkl", "kind": "control", "cmd": ["verify_y_fast.py", "{cert}", "part=P", "corruptY"], "expect": "VERDICT: REJECTED", "expect_exit": 1},
-  {"id": "ctl_431_second", "cert": "ycert_4_3_1.pkl", "kind": "control", "cmd": ["verify_y2.py", "{cert}", "1", "1", "corrupt"], "expect": "VERDICT: REJECTED", "expect_exit": null},
-  {"id": "n7_52_part1", "cert": "exact3b_5_2.pkl", "kind": "part", "cmd": ["verify_det2.py", "{cert}", "only=T,2"], "expect": "deterministically verified (partial run)"},
-  {"id": "n7_52_part2", "cert": "exact3b_5_2.pkl", "kind": "part", "cmd": ["verify_det2.py", "{cert}", "only=3"], "expect": "deterministically verified (partial run)"},
-  {"id": "n7_52_part3", "cert": "exact3b_5_2.pkl", "kind": "part", "cmd": ["verify_det2.py", "{cert}", "only=4"], "expect": "deterministically verified (partial run)"},
-  {"id": "n7_52_part4", "cert": "exact3b_5_2.pkl", "kind": "part", "cmd": ["verify_det2.py", "{cert}", "only=5"], "expect": "deterministically verified (partial run)"},
-  {"id": "n8_4211_struct", "cert": "rcert_4_2_1_1.pkl", "kind": "part", "cmd": ["verify_r.py", "{cert}", "part=struct"], "expect": "VERDICT: steps 1-3 passed for sha256 898af702651c93d7a2f69ab0f2ec2cf25ac3851355cc82312400e20d3d095186"},
-  {"id": "n8_4211_T2", "cert": "rcert_4_2_1_1.pkl", "kind": "part", "cmd": ["verify_r.py", "{cert}", "part=T,2"], "expect": "VERDICT: identities ['T', 2] passed (steps 1,4,5; slice 0/1)"},
-  {"id": "n8_4211_3_0", "cert": "rcert_4_2_1_1.pkl", "kind": "part", "cmd": ["verify_r.py", "{cert}", "part=3", "slice=0/4"], "expect": "VERDICT: identities [3] passed (steps 1,4,5; slice 0/4)"},
-  {"id": "n8_4211_3_1", "cert": "rcert_4_2_1_1.pkl", "kind": "part", "cmd": ["verify_r.py", "{cert}", "part=3", "slice=1/4"], "expect": "VERDICT: identities [3] passed (steps 1,4,5; slice 1/4)"},
-  {"id": "n8_4211_3_2", "cert": "rcert_4_2_1_1.pkl", "kind": "part", "cmd": ["verify_r.py", "{cert}", "part=3", "slice=2/4"], "expect": "VERDICT: identities [3] passed (steps 1,4,5; slice 2/4)"},
-  {"id": "n8_4211_3_3", "cert": "rcert_4_2_1_1.pkl", "kind": "part", "cmd": ["verify_r.py", "{cert}", "part=3", "slice=3/4"], "expect": "VERDICT: identities [3] passed (steps 1,4,5; slice 3/4)"}
+  {
+   "id": "n7_322",
+   "cert": "exact3_3_2_2.pkl",
+   "kind": "exact",
+   "cmd": [
+    "verify_det2.py",
+    "{cert}"
+   ],
+   "expect": "DETERMINISTICALLY VERIFIED"
+  },
+  {
+   "id": "n7_331",
+   "cert": "exact3_3_3_1.pkl",
+   "kind": "exact",
+   "cmd": [
+    "verify_det2.py",
+    "{cert}"
+   ],
+   "expect": "DETERMINISTICALLY VERIFIED"
+  },
+  {
+   "id": "n7_43",
+   "cert": "exact3_4_3.pkl",
+   "kind": "exact",
+   "cmd": [
+    "verify_det2.py",
+    "{cert}"
+   ],
+   "expect": "DETERMINISTICALLY VERIFIED"
+  },
+  {
+   "id": "n7_421",
+   "cert": "exact3_4_2_1.pkl",
+   "kind": "exact",
+   "cmd": [
+    "verify_det2.py",
+    "{cert}"
+   ],
+   "expect": "DETERMINISTICALLY VERIFIED"
+  },
+  {
+   "id": "n7_3211",
+   "cert": "exact3_3_2_1_1.pkl",
+   "kind": "exact",
+   "cmd": [
+    "verify_det2.py",
+    "{cert}"
+   ],
+   "expect": "DETERMINISTICALLY VERIFIED"
+  },
+  {
+   "id": "n7_52",
+   "cert": "exact3b_5_2.pkl",
+   "kind": "exact",
+   "cmd": [
+    "verify_det2.py",
+    "{cert}"
+   ],
+   "expect": "DETERMINISTICALLY VERIFIED"
+  },
+  {
+   "id": "n7_322_second",
+   "cert": "exact3_3_2_2.pkl",
+   "kind": "random",
+   "cmd": [
+    "own_verify2.py",
+    "{cert}",
+    "3",
+    "777"
+   ],
+   "expect": " PASS"
+  },
+  {
+   "id": "n7_331_second",
+   "cert": "exact3_3_3_1.pkl",
+   "kind": "random",
+   "cmd": [
+    "own_verify2.py",
+    "{cert}",
+    "3",
+    "777"
+   ],
+   "expect": " PASS"
+  },
+  {
+   "id": "n7_43_second",
+   "cert": "exact3_4_3.pkl",
+   "kind": "random",
+   "cmd": [
+    "own_verify2.py",
+    "{cert}",
+    "3",
+    "777"
+   ],
+   "expect": " PASS"
+  },
+  {
+   "id": "n7_421_second",
+   "cert": "exact3_4_2_1.pkl",
+   "kind": "random",
+   "cmd": [
+    "own_verify2.py",
+    "{cert}",
+    "3",
+    "777"
+   ],
+   "expect": " PASS"
+  },
+  {
+   "id": "n7_3211_second",
+   "cert": "exact3_3_2_1_1.pkl",
+   "kind": "random",
+   "cmd": [
+    "own_verify2.py",
+    "{cert}",
+    "3",
+    "777"
+   ],
+   "expect": " PASS"
+  },
+  {
+   "id": "n7_52_second",
+   "cert": "exact3b_5_2.pkl",
+   "kind": "random",
+   "cmd": [
+    "own_verify2.py",
+    "{cert}",
+    "1",
+    "777"
+   ],
+   "expect": " PASS"
+  },
+  {
+   "id": "mu3_221",
+   "cert": "cert_221.json",
+   "kind": "exact",
+   "cmd": [
+    "-I",
+    "verify_221.py",
+    "{cert}"
+   ],
+   "expect": "CERTIFICATE VALID"
+  },
+  {
+   "id": "mu3_321",
+   "cert": "cert_321.json.gz",
+   "kind": "exact",
+   "cmd": [
+    "-I",
+    "verify_blocks_win.py",
+    "{cert}",
+    "{procs}"
+   ],
+   "expect": "CERTIFICATE VALID"
+  },
+  {
+   "id": "mu3_331",
+   "cert": "cert_331.json.gz",
+   "kind": "exact",
+   "cmd": [
+    "-I",
+    "verify_blocks_win.py",
+    "{cert}",
+    "{procs}"
+   ],
+   "expect": "CERTIFICATE VALID"
+  },
+  {
+   "id": "n8_44",
+   "cert": "exact3b_4_4.pkl",
+   "kind": "exact",
+   "cmd": [
+    "verify_det2.py",
+    "{cert}"
+   ],
+   "expect": "DETERMINISTICALLY VERIFIED"
+  },
+  {
+   "id": "n8_44_second",
+   "cert": "exact3b_4_4.pkl",
+   "kind": "random",
+   "cmd": [
+    "verify3.py",
+    "{cert}",
+    "3"
+   ],
+   "expect": "VERDICT: VALID"
+  },
+  {
+   "id": "n8_422",
+   "cert": "ycert_4_2_2.pkl",
+   "kind": "exact",
+   "cmd": [
+    "verify_y.py",
+    "{cert}"
+   ],
+   "expect": "DETERMINISTICALLY VERIFIED"
+  },
+  {
+   "id": "n8_422_second",
+   "cert": "ycert_4_2_2.pkl",
+   "kind": "random",
+   "cmd": [
+    "verify_y2.py",
+    "{cert}",
+    "3",
+    "1"
+   ],
+   "expect": "ACCEPTED"
+  },
+  {
+   "id": "n8_431",
+   "cert": "ycert_4_3_1.pkl",
+   "kind": "exact",
+   "cmd": [
+    "verify_y_fast.py",
+    "{cert}"
+   ],
+   "expect": "DETERMINISTICALLY VERIFIED"
+  },
+  {
+   "id": "n8_431_second",
+   "cert": "ycert_4_3_1.pkl",
+   "kind": "random",
+   "cmd": [
+    "verify_y2.py",
+    "{cert}",
+    "3",
+    "1"
+   ],
+   "expect": "ACCEPTED"
+  },
+  {
+   "id": "n8_4211",
+   "cert": "rcert_4_2_1_1.pkl",
+   "kind": "exact",
+   "cmd": [
+    "verify_r.py",
+    "{cert}"
+   ],
+   "expect": "DETERMINISTICALLY VERIFIED"
+  },
+  {
+   "id": "n8_4211_second",
+   "cert": "rcert_4_2_1_1.pkl",
+   "kind": "random",
+   "cmd": [
+    "verify_r2.py",
+    "{cert}",
+    "3",
+    "1"
+   ],
+   "expect": "ACCEPTED"
+  },
+  {
+   "id": "n8_521_json",
+   "cert": "cert_5_2_1.json.gz",
+   "kind": "exact",
+   "cmd": [
+    "-I",
+    "verify_521.py",
+    "{cert}",
+    "{tmp}/dump_521.npz"
+   ],
+   "expect": "ACCEPTED: lambda_min"
+  },
+  {
+   "id": "n8_521_json_second",
+   "cert": "cert_5_2_1.json.gz",
+   "kind": "random",
+   "needs": "n8_521_json",
+   "cmd": [
+    "crosscheck_521.py",
+    "{cert}",
+    "{tmp}/dump_521.npz",
+    "2",
+    "20261227"
+   ],
+   "expect": "CROSS-CHECK PASSED"
+  },
+  {
+   "id": "n8_521_pkl",
+   "cert": "ycert_5_2_1.pkl",
+   "kind": "exact",
+   "cmd": [
+    "verify_y_fast.py",
+    "{cert}"
+   ],
+   "expect": "DETERMINISTICALLY VERIFIED"
+  },
+  {
+   "id": "n8_521_pkl_second",
+   "cert": "ycert_5_2_1.pkl",
+   "kind": "random",
+   "cmd": [
+    "verify_y2.py",
+    "{cert}",
+    "3",
+    "1"
+   ],
+   "expect": "ACCEPTED"
+  },
+  {
+   "id": "n8_62",
+   "cert": "certs_62.json.gz",
+   "kind": "exact",
+   "cmd": [
+    "verify62.py",
+    "{cert}"
+   ],
+   "expect": "DETERMINISTICALLY VERIFIED"
+  },
+  {
+   "id": "n8_62_second",
+   "cert": "certs_62.json.gz",
+   "kind": "random",
+   "cmd": [
+    "verify62b.py",
+    "{cert}",
+    "12"
+   ],
+   "expect": "SECOND CHECK PASSED"
+  },
+  {
+   "id": "n8_53",
+   "cert": "cert_5_3.npz",
+   "kind": "exact",
+   "cmd": [
+    "verify53_portable.py",
+    "{cert}",
+    "save={tmp}/residual_5_3.npz"
+   ],
+   "expect": "ACCEPTED (all steps)"
+  },
+  {
+   "id": "n8_53_second",
+   "cert": "cert_5_3.npz",
+   "kind": "random",
+   "needs": "n8_53",
+   "cmd": [
+    "verify53b.py",
+    "{cert}",
+    "{tmp}/residual_5_3.npz",
+    "2"
+   ],
+   "expect": "second checker ACCEPTED"
+  },
+  {
+   "id": "ctl_221",
+   "cert": "cert_221.json",
+   "kind": "control",
+   "cmd": [
+    "-I",
+    "tamper_221.py",
+    "{cert}",
+    "{verifiers}/verify_221.py"
+   ],
+   "expect": "NEGATIVE CONTROLS PASSED"
+  },
+  {
+   "id": "ctl_331_G",
+   "cert": "exact3_3_3_1.pkl",
+   "kind": "control",
+   "cmd": [
+    "verify_det2.py",
+    "{cert}",
+    "corruptG"
+   ],
+   "expect": "VERDICT: REJECTED",
+   "expect_exit": 1
+  },
+  {
+   "id": "ctl_331_B",
+   "cert": "exact3_3_3_1.pkl",
+   "kind": "control",
+   "cmd": [
+    "verify_det2.py",
+    "{cert}",
+    "corruptB"
+   ],
+   "expect": "VERDICT: REJECTED",
+   "expect_exit": 1
+  },
+  {
+   "id": "ctl_331_C",
+   "cert": "exact3_3_3_1.pkl",
+   "kind": "control",
+   "cmd": [
+    "verify_det2.py",
+    "{cert}",
+    "corruptC"
+   ],
+   "expect": "VERDICT: REJECTED",
+   "expect_exit": 1
+  },
+  {
+   "id": "ctl_422_second",
+   "cert": "ycert_4_2_2.pkl",
+   "kind": "control",
+   "cmd": [
+    "verify_y2.py",
+    "{cert}",
+    "3",
+    "1",
+    "corrupt"
+   ],
+   "expect": "VERDICT: REJECTED",
+   "expect_exit": null
+  },
+  {
+   "id": "mu3_221_second",
+   "cert": "cert_221.json",
+   "kind": "random",
+   "cmd": [
+    "check_221_points.py",
+    "{cert}",
+    "20",
+    "1"
+   ],
+   "expect": "SECOND CHECK PASSED"
+  },
+  {
+   "id": "mu3_321_second",
+   "cert": "cert_321.json.gz",
+   "kind": "random",
+   "cmd": [
+    "modcheck.py",
+    "{cert}",
+    "0",
+    "1",
+    "{procs}"
+   ],
+   "expect": "\nPASS"
+  },
+  {
+   "id": "mu3_331_second",
+   "cert": "cert_331.json.gz",
+   "kind": "random",
+   "cmd": [
+    "modcheck.py",
+    "{cert}",
+    "1",
+    "1",
+    "{procs}"
+   ],
+   "expect": "\nPASS"
+  },
+  {
+   "id": "ctl_221_second",
+   "cert": "cert_221.json",
+   "kind": "control",
+   "cmd": [
+    "check_221_points.py",
+    "{cert}",
+    "2",
+    "1",
+    "corrupt"
+   ],
+   "expect": "REJECTED: identity",
+   "expect_exit": 1
+  },
+  {
+   "id": "ctl_321",
+   "cert": "cert_321.json.gz",
+   "kind": "control",
+   "cmd": [
+    "-I",
+    "tamper_321.py",
+    "{cert}",
+    "{verifiers}/verify_blocks_win.py",
+    "{procs}"
+   ],
+   "expect": "NEGATIVE CONTROLS PASSED"
+  },
+  {
+   "id": "ctl_321_second",
+   "cert": "cert_321.json.gz",
+   "kind": "control",
+   "cmd": [
+    "modcheck.py",
+    "{cert}",
+    "0",
+    "1",
+    "{procs}",
+    "gram"
+   ],
+   "expect": "\nFAIL"
+  },
+  {
+   "id": "ctl_mu3_331_gram",
+   "cert": "cert_331.json.gz",
+   "kind": "control",
+   "cmd": [
+    "modcheck.py",
+    "{cert}",
+    "0",
+    "1",
+    "{procs}",
+    "gram"
+   ],
+   "expect": "\nFAIL"
+  },
+  {
+   "id": "ctl_mu3_331_y",
+   "cert": "cert_331.json.gz",
+   "kind": "control",
+   "cmd": [
+    "modcheck.py",
+    "{cert}",
+    "0",
+    "1",
+    "{procs}",
+    "y"
+   ],
+   "expect": "\nFAIL"
+  },
+  {
+   "id": "ctl_44_second",
+   "cert": "exact3b_4_4.pkl",
+   "kind": "control",
+   "cmd": [
+    "verify3.py",
+    "{cert}",
+    "1",
+    "corrupt"
+   ],
+   "expect": "VERDICT: REJECTED",
+   "expect_exit": null
+  },
+  {
+   "id": "ctl_431_G",
+   "cert": "ycert_4_3_1.pkl",
+   "kind": "control",
+   "cmd": [
+    "verify_y_fast.py",
+    "{cert}",
+    "part=P",
+    "corruptG:P"
+   ],
+   "expect": "VERDICT: REJECTED",
+   "expect_exit": 1
+  },
+  {
+   "id": "ctl_431_Y",
+   "cert": "ycert_4_3_1.pkl",
+   "kind": "control",
+   "cmd": [
+    "verify_y_fast.py",
+    "{cert}",
+    "part=P",
+    "corruptY"
+   ],
+   "expect": "VERDICT: REJECTED",
+   "expect_exit": 1
+  },
+  {
+   "id": "ctl_431_second",
+   "cert": "ycert_4_3_1.pkl",
+   "kind": "control",
+   "cmd": [
+    "verify_y2.py",
+    "{cert}",
+    "1",
+    "1",
+    "corrupt"
+   ],
+   "expect": "VERDICT: REJECTED",
+   "expect_exit": null
+  },
+  {
+   "id": "n7_52_part1",
+   "cert": "exact3b_5_2.pkl",
+   "kind": "part",
+   "cmd": [
+    "verify_det2.py",
+    "{cert}",
+    "only=T,2"
+   ],
+   "expect": "deterministically verified (partial run)"
+  },
+  {
+   "id": "n7_52_part2",
+   "cert": "exact3b_5_2.pkl",
+   "kind": "part",
+   "cmd": [
+    "verify_det2.py",
+    "{cert}",
+    "only=3"
+   ],
+   "expect": "deterministically verified (partial run)"
+  },
+  {
+   "id": "n7_52_part3",
+   "cert": "exact3b_5_2.pkl",
+   "kind": "part",
+   "cmd": [
+    "verify_det2.py",
+    "{cert}",
+    "only=4"
+   ],
+   "expect": "deterministically verified (partial run)"
+  },
+  {
+   "id": "n7_52_part4",
+   "cert": "exact3b_5_2.pkl",
+   "kind": "part",
+   "cmd": [
+    "verify_det2.py",
+    "{cert}",
+    "only=5"
+   ],
+   "expect": "deterministically verified (partial run)"
+  },
+  {
+   "id": "n8_4211_struct",
+   "cert": "rcert_4_2_1_1.pkl",
+   "kind": "part",
+   "cmd": [
+    "verify_r.py",
+    "{cert}",
+    "part=struct"
+   ],
+   "expect": "VERDICT: steps 1-3 passed for sha256 898af702651c93d7a2f69ab0f2ec2cf25ac3851355cc82312400e20d3d095186"
+  },
+  {
+   "id": "n8_4211_T2",
+   "cert": "rcert_4_2_1_1.pkl",
+   "kind": "part",
+   "cmd": [
+    "verify_r.py",
+    "{cert}",
+    "part=T,2"
+   ],
+   "expect": "VERDICT: identities ['T', 2] passed (steps 1,4,5; slice 0/1)"
+  },
+  {
+   "id": "n8_4211_3_0",
+   "cert": "rcert_4_2_1_1.pkl",
+   "kind": "part",
+   "cmd": [
+    "verify_r.py",
+    "{cert}",
+    "part=3",
+    "slice=0/4"
+   ],
+   "expect": "VERDICT: identities [3] passed (steps 1,4,5; slice 0/4)"
+  },
+  {
+   "id": "n8_4211_3_1",
+   "cert": "rcert_4_2_1_1.pkl",
+   "kind": "part",
+   "cmd": [
+    "verify_r.py",
+    "{cert}",
+    "part=3",
+    "slice=1/4"
+   ],
+   "expect": "VERDICT: identities [3] passed (steps 1,4,5; slice 1/4)"
+  },
+  {
+   "id": "n8_4211_3_2",
+   "cert": "rcert_4_2_1_1.pkl",
+   "kind": "part",
+   "cmd": [
+    "verify_r.py",
+    "{cert}",
+    "part=3",
+    "slice=2/4"
+   ],
+   "expect": "VERDICT: identities [3] passed (steps 1,4,5; slice 2/4)"
+  },
+  {
+   "id": "n8_4211_3_3",
+   "cert": "rcert_4_2_1_1.pkl",
+   "kind": "part",
+   "cmd": [
+    "verify_r.py",
+    "{cert}",
+    "part=3",
+    "slice=3/4"
+   ],
+   "expect": "VERDICT: identities [3] passed (steps 1,4,5; slice 3/4)"
+  },
+  {
+   "id": "n7_52_compact",
+   "cert": "cert_5_2.json.gz",
+   "kind": "exact",
+   "cmd": [
+    "verify52.py",
+    "{cert}"
+   ],
+   "expect": "VERDICT: DETERMINISTICALLY VERIFIED degree-6 certificate"
+  },
+  {
+   "id": "n7_52_compact_second",
+   "cert": "cert_5_2.json.gz",
+   "kind": "random",
+   "cmd": [
+    "verify52b.py",
+    "{cert}",
+    "24"
+   ],
+   "expect": "SECOND CHECK PASSED"
+  },
+  {
+   "id": "ctl_52_compact",
+   "cert": "cert_5_2.json.gz",
+   "kind": "control",
+   "cmd": [
+    "verify52.py",
+    "{cert}",
+    "corruptG:4"
+   ],
+   "expect": "VERDICT: REJECTED - identity 4:",
+   "expect_exit": 1
+  },
+  {
+   "id": "n8_44_compact",
+   "cert": "cert_4_4.json.gz",
+   "kind": "exact",
+   "cmd": [
+    "verify44.py",
+    "{cert}"
+   ],
+   "expect": "VERDICT: DETERMINISTICALLY VERIFIED degree-6 certificate"
+  },
+  {
+   "id": "n8_44_compact_second",
+   "cert": "cert_4_4.json.gz",
+   "kind": "random",
+   "cmd": [
+    "verify44b.py",
+    "{cert}",
+    "24"
+   ],
+   "expect": "SECOND CHECK PASSED"
+  },
+  {
+   "id": "ctl_44_compact",
+   "cert": "cert_4_4.json.gz",
+   "kind": "control",
+   "cmd": [
+    "verify44.py",
+    "{cert}",
+    "corruptG:4"
+   ],
+   "expect": "VERDICT: REJECTED - identity 4:",
+   "expect_exit": 1
+  }
  ]
 }

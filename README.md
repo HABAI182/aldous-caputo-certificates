@@ -2,6 +2,20 @@
 
 This archive holds exact sum-of-squares certificates, the programs that check them, and the logs of the checks.
 
+## Smaller offline download
+
+See [distribution instructions](DISTRIBUTION.md) for the main package (16 bounds) and the optional archive with three additional certificate files. Use the supplied restore command to reconstruct and check all original hashes.
+
+## Compact alternate certificates
+
+The two degree-six certificates for (5,2) and (4,4) are additional proofs of the same two bounds. The original files and jobs remain available. There are 19 files for 16 distinct statements including the two versions of (5,2,1). Run the two new deterministic checks, two modular checks and two rejection tests with:
+
+    sh scripts/reproduce.sh --group compact
+    # Windows PowerShell
+    .\scripts\reproduce.ps1 --group compact
+
+The new certificates only require sizes 2,4,5 and 2,4 respectively. The checked two-row identity expresses each triple operator as two thirds of the sum of its three pair operators. Sizes above the first row are removed by the size reduction lemma before applying the certificate. The positive pairing with an equivariant quintic replaces the fixed degree-seven multiplier. The second checkers test polynomial identities at samples and are probabilistic.
+
 ## Statement
 
 For `A ⊆ [n]` let `L_A = 1 - P_A`, where `P_A` is the average of all permutations of `A`, and `L(w) = Σ_A w_A L_A` for weights `w_A ≥ 0`. Let `gap_μ(w)` be the least eigenvalue of `L(w)` on the Specht module `V_μ` of `S_n`, and `gap_RW(w)` its least eigenvalue on `V_(n-1,1)`. The Aldous-Caputo conjecture says
@@ -13,6 +27,7 @@ The certificates settle the following shapes. All other shapes of 7 and 8 follow
 | n | Shape | Degree | Multiplier | Reduced | File | Bytes | Where |
 |---|---|---|---|---|---|---|---|
 | 7 | (5,2) | 8 | fixed | no | `exact3b_5_2.pkl` | 2,378,786,758 | release v1.0.0, 3 parts |
+| 7 | (5,2), alternate | 6 | free | yes | `cert_5_2.json.gz` | 2,879,159 | repository |
 | 7 | (4,3) | 6 | fixed | no | `exact3_4_3.pkl` | 12,659,906 | repository |
 | 7 | (4,2,1) | 4 | fixed | no | `exact3_4_2_1.pkl` | 39,876,984 | repository |
 | 7 | (3,3,1) | 4 | fixed | no | `exact3_3_3_1.pkl` | 3,736,851 | repository |
@@ -22,6 +37,7 @@ The certificates settle the following shapes. All other shapes of 7 and 8 follow
 | 6 | (3,2,1), graphs | 6 | free | no | `cert_321.json.gz` | 2,685,436 | repository |
 | 7 | (3,3,1), graphs | 6 | free | no | `cert_331.json.gz` | 5,347,687 | repository |
 | 8 | (4,4) | 8 | fixed | no | `exact3b_4_4.pkl` | 240,283,998 | release v1.0.0 |
+| 8 | (4,4), alternate | 6 | free | yes | `cert_4_4.json.gz` | 1,074,082 | repository |
 | 8 | (4,2,2) | 4 | free | no | `ycert_4_2_2.pkl` | 73,927,025 | repository |
 | 8 | (4,3,1) | 4 | free | no | `ycert_4_3_1.pkl` | 320,396,514 | release v1.0.0 |
 | 8 | (4,2,1,1) | 4 | fixed | yes: size 4 follows from size 3 | `rcert_4_2_1_1.pkl` | 999,465,755 | release v1.0.0 |

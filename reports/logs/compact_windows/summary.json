@@ -1,0 +1,86 @@
+{
+ "environment": {
+  "python": "3.12.10",
+  "system": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "cpus": 32,
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "python-flint": "0.9.0",
+  "numba": "0.68.1"
+ },
+ "results": [
+  {
+   "id": "n7_52_compact",
+   "certificate": "cert_5_2.json.gz",
+   "kind": "exact",
+   "verifier": "verify52.py",
+   "result": "as expected",
+   "exit_code": 0,
+   "seconds": 16.6,
+   "peak_gib_so_far": null,
+   "last_line": "VERDICT: DETERMINISTICALLY VERIFIED degree-6 certificate: gap_(5, 2)(w) >= gap_RW(w) for all w>=0 on the subsets of [7]; sha256 f7f4388b0c4509d6bb9db203ac4c94454472354b6d17faec90ed0a3a91465375",
+   "sha256": "f7f4388b0c4509d6bb9db203ac4c94454472354b6d17faec90ed0a3a91465375"
+  },
+  {
+   "id": "n7_52_compact_second",
+   "certificate": "cert_5_2.json.gz",
+   "kind": "random",
+   "verifier": "verify52b.py",
+   "result": "as expected",
+   "exit_code": 0,
+   "seconds": 0.9,
+   "peak_gib_so_far": null,
+   "last_line": "SECOND CHECK PASSED",
+   "sha256": "f7f4388b0c4509d6bb9db203ac4c94454472354b6d17faec90ed0a3a91465375"
+  },
+  {
+   "id": "ctl_52_compact",
+   "certificate": "cert_5_2.json.gz",
+   "kind": "control",
+   "verifier": "verify52.py",
+   "result": "as expected",
+   "exit_code": 1,
+   "seconds": 8.8,
+   "peak_gib_so_far": null,
+   "last_line": "VERDICT: REJECTED - identity 4: 36 nonzero residuals",
+   "sha256": "f7f4388b0c4509d6bb9db203ac4c94454472354b6d17faec90ed0a3a91465375"
+  },
+  {
+   "id": "n8_44_compact",
+   "certificate": "cert_4_4.json.gz",
+   "kind": "exact",
+   "verifier": "verify44.py",
+   "result": "as expected",
+   "exit_code": 0,
+   "seconds": 13.4,
+   "peak_gib_so_far": null,
+   "last_line": "VERDICT: DETERMINISTICALLY VERIFIED degree-6 certificate: gap_(4, 4)(w) >= gap_RW(w) for all w>=0 on the subsets of [8]; sha256 2ebe5f647fbd881115860db34105f2e8a2d762578a72d48c0f9f8377115767d5",
+   "sha256": "2ebe5f647fbd881115860db34105f2e8a2d762578a72d48c0f9f8377115767d5"
+  },
+  {
+   "id": "n8_44_compact_second",
+   "certificate": "cert_4_4.json.gz",
+   "kind": "random",
+   "verifier": "verify44b.py",
+   "result": "as expected",
+   "exit_code": 0,
+   "seconds": 0.9,
+   "peak_gib_so_far": null,
+   "last_line": "SECOND CHECK PASSED",
+   "sha256": "2ebe5f647fbd881115860db34105f2e8a2d762578a72d48c0f9f8377115767d5"
+  },
+  {
+   "id": "ctl_44_compact",
+   "certificate": "cert_4_4.json.gz",
+   "kind": "control",
+   "verifier": "verify44.py",
+   "result": "as expected",
+   "exit_code": 1,
+   "seconds": 8.5,
+   "peak_gib_so_far": null,
+   "last_line": "VERDICT: REJECTED - identity 4: 40 nonzero residuals",
+   "sha256": "2ebe5f647fbd881115860db34105f2e8a2d762578a72d48c0f9f8377115767d5"
+  }
+ ]
+}

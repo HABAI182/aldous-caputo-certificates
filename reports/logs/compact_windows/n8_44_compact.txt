@@ -1,0 +1,14 @@
+[    0.1s] loaded cert_4_4.json.gz sha256=2ebe5f647fbd881115860db34105f2e8a2d762578a72d48c0f9f8377115767d5: mu=(4, 4) dim=14, 62 blocks, sizes [2, 4]; part ALL slice (0, 1)
+[    0.2s] 1 OK: V_(4,4) (Coxeter, invariant form, character); fixed-space dimensions of Sym([k]) {2: 9, 3: 4, 4: 1, 5: 0, 6: 0, 7: 0, 8: 0} ; P_[5..8]=0; L_[3]=(2/3) sum of pair terms on V and on R^8
+[    0.2s] 2 OK: 62 Gram blocks (largest 14) and 12 multiplier matrices exactly positive definite, weights positive
+[    0.3s] 3 the 560 cubic covariants are linearly independent
+[    1.9s] 3 cubic covariants intertwine: 84 identities; multiplier y equivariant
+[    6.1s] 3 OK: 1058 exact intertwining identities: S equivariant, S1=0, SOS_T and SOS_k invariant
+[    6.2s] 4 invariant dimensions in degree 6 (Molien): {'T': 10, 2: 51, 4: 101}
+[    7.8s] 4 OK tag T: 14 points, evaluation rank mod 2147483629 = 10 = dim of invariants => unisolvent
+[    8.1s] 4 OK tag 2: 55 points, evaluation rank mod 2147483629 = 51 = dim of invariants => unisolvent
+[    8.3s] 4 OK tag 4: 105 points, evaluation rank mod 2147483629 = 101 = dim of invariants => unisolvent
+[    8.8s] 5 tag T: nonzero residuals 0 of 14 points (of 14); bits of the Gram denominator 541
+[   10.2s] 5 tag 2: nonzero residuals 0 of 55 points (of 55); bits of the Gram denominator 1312
+[   13.0s] 5 tag 4: nonzero residuals 0 of 105 points (of 105); bits of the Gram denominator 3077
+VERDICT: DETERMINISTICALLY VERIFIED degree-6 certificate: gap_(4, 4)(w) >= gap_RW(w) for all w>=0 on the subsets of [8]; sha256 2ebe5f647fbd881115860db34105f2e8a2d762578a72d48c0f9f8377115767d5

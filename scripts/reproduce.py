@@ -7,7 +7,7 @@ For every selected job this script
   4. runs the verifier and accepts the job only if the expected verdict line is printed and the exit code is the expected one.
 Logs and summary.json go to run_logs/.
 
-usage: python scripts/reproduce.py [--group quick|standard|all|controls|second|parts] [--only id,id,...] [--list] [--procs N] [--timeout SECONDS] [--no-download]
+usage: python scripts/reproduce.py [--group compact|quick|standard|all|controls|second|parts] [--only id,id,...] [--list] [--procs N] [--timeout SECONDS] [--no-download]
   quick     the certificates stored in this repository that finish in about a minute each (default)
   standard  every check except the two longest certificates, (5,2) and (4,2,1,1)
   all       everything
@@ -20,7 +20,8 @@ ROOT = Path(__file__).resolve().parent.parent
 VER, CERT, LARGE, LOGS = ROOT / 'verifiers', ROOT / 'certificates', ROOT / 'certificates' / 'large', Path(os.environ.get('ACC_LOG_DIR', ROOT / 'run_logs'))
 RELEASE = os.environ.get('ACC_RELEASE_URL', 'https://github.com/HABAI182/aldous-caputo-certificates/releases/download/v1.0.0')
 PARTS = {'exact3b_5_2.pkl': ['exact3b_5_2.pkl.part0', 'exact3b_5_2.pkl.part1', 'exact3b_5_2.pkl.part2']}
-QUICK = ['n7_322', 'n7_331', 'n7_43', 'n7_322_second', 'n7_331_second', 'n7_43_second', 'mu3_221', 'mu3_221_second', 'mu3_321_second', 'n8_422_second', 'n8_62_second', 'ctl_221', 'ctl_221_second', 'ctl_321_second', 'ctl_331_G', 'ctl_331_B', 'ctl_331_C', 'ctl_422_second']
+COMPACT = ['n7_52_compact', 'n7_52_compact_second', 'ctl_52_compact', 'n8_44_compact', 'n8_44_compact_second', 'ctl_44_compact']
+QUICK = COMPACT + ['n7_322', 'n7_331', 'n7_43', 'n7_322_second', 'n7_331_second', 'n7_43_second', 'mu3_221', 'mu3_221_second', 'mu3_321_second', 'n8_422_second', 'n8_62_second', 'ctl_221', 'ctl_221_second', 'ctl_321_second', 'ctl_331_G', 'ctl_331_B', 'ctl_331_C', 'ctl_422_second']
 LONG = ('n7_52', 'n7_52_second', 'n8_4211', 'n8_4211_second')
 
 def sha256(p):
@@ -96,13 +97,13 @@ def run(job, path, tmp, a):
     return dict(id=job['id'], certificate=job['cert'], kind=job['kind'], verifier=[c for c in job['cmd'] if c.endswith('.py')][0], result='timeout' if code == 'timeout' else 'as expected' if good else 'FAILED', exit_code=code, seconds=round(time.time() - t, 1), peak_gib_so_far=peak(), last_line=last[0][:300])
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--group', default='quick', choices=['quick', 'standard', 'all', 'controls', 'second', 'parts']); ap.add_argument('--only', nargs='+', help='job names, separated by commas or spaces'); ap.add_argument('--list', action='store_true')
+    ap = argparse.ArgumentParser(); ap.add_argument('--group', default='quick', choices=['compact','quick', 'standard', 'all', 'controls', 'second', 'parts']); ap.add_argument('--only', nargs='+', help='job names, separated by commas or spaces'); ap.add_argument('--list', action='store_true')
     ap.add_argument('--procs', type=int, default=2, help='worker processes for verify_blocks (memory grows with it)'); ap.add_argument('--timeout', type=int, default=6 * 3600); ap.add_argument('--no-download', action='store_true'); a = ap.parse_args()
     jobs = json.loads((ROOT / 'scripts' / 'jobs.json').read_text())['jobs']; ids = [j['id'] for j in jobs]; whole = [j['id'] for j in jobs if j['kind'] != 'part']
     if a.only:
         pick = [i for part in a.only for i in part.split(',') if i]; unknown = set(pick) - set(ids)
         if unknown: raise SystemExit(f'unknown job: {sorted(unknown)}')
-    else: pick = {'quick': QUICK, 'all': whole, 'standard': [i for i in whole if i not in LONG], 'parts': [i for i in ids if i not in whole], 'controls': [j['id'] for j in jobs if j['kind'] == 'control'], 'second': [j['id'] for j in jobs if j['kind'] == 'random']}[a.group]
+    else: pick = {'compact': COMPACT,'quick': QUICK, 'all': whole, 'standard': [i for i in whole if i not in LONG], 'parts': [i for i in ids if i not in whole], 'controls': [j['id'] for j in jobs if j['kind'] == 'control'], 'second': [j['id'] for j in jobs if j['kind'] == 'random']}[a.group]
     need = {j['needs'] for j in jobs if j['id'] in pick and 'needs' in j}; sel = [j for j in jobs if j['id'] in pick or j['id'] in need]
     if a.list:
         for j in sel: print(f"{j['id']:20} {j['kind']:8} {j['cert']}")

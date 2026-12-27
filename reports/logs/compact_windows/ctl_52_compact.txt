@@ -1,0 +1,17 @@
+[    0.1s] control: one Gram entry of tag 4 scaled by 1+1e-9
+[    0.1s] loaded cert_5_2.json.gz sha256=f7f4388b0c4509d6bb9db203ac4c94454472354b6d17faec90ed0a3a91465375: mu=(5, 2) dim=14, 61 blocks, sizes [2, 4, 5]; part ALL slice (0, 1)
+[    0.2s] 1 OK: V_(5,2) (Coxeter, invariant form, character); P_[6]=P_[7]=0; L_[3]=(2/3) sum of pair terms on V and on R^7
+[    0.2s] 2 OK: 61 Gram blocks (largest 29) and 12 multiplier matrices exactly positive definite, weights positive
+[    0.3s] 3 the 560 cubic covariants are linearly independent
+[    1.2s] 3 cubic covariants intertwine: 72 identities; multiplier y equivariant
+[    2.4s] 3 OK: 1166 exact intertwining identities: S equivariant, S1=0, SOS_T and SOS_k invariant
+[    2.4s] 4 invariant dimensions in degree 6 (Molien): {'T': 20, 2: 199, 4: 302, 5: 199}
+[    2.6s] 4 OK tag T: 24 points, evaluation rank mod 2147483629 = 20 = dim of invariants => unisolvent
+[    2.9s] 4 OK tag 2: 203 points, evaluation rank mod 2147483629 = 199 = dim of invariants => unisolvent
+[    3.4s] 4 OK tag 4: 306 points, evaluation rank mod 2147483629 = 302 = dim of invariants => unisolvent
+[    3.6s] 4 OK tag 5: 203 points, evaluation rank mod 2147483629 = 199 = dim of invariants => unisolvent
+[    4.0s] 5 tag T: nonzero residuals 0 of 24 points (of 24); bits of the Gram denominator 747
+[    7.7s] 5 tag 2: nonzero residuals 0 of 203 points (of 203); bits of the Gram denominator 3400
+[    8.4s] 5 tag 4: nonzero residuals 36 of 306 points (of 306); bits of the Gram denominator 7661
+[    8.4s] FAILED: identity 4: 36 nonzero residuals
+VERDICT: REJECTED - identity 4: 36 nonzero residuals

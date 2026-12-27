@@ -1,0 +1,244 @@
+[
+ {
+  "file": "exact3b_5_2.pkl",
+  "bytes": 2378786758,
+  "sha256": "db1ea932b1766f490995116d7e9e544bb74c6db79e1f336260a2aba35851a9fa",
+  "jobs": [
+   "n7_52",
+   "n7_52_second"
+  ],
+  "optional": true,
+  "archive": "exact3b_5_2.pkl.ac",
+  "packed_bytes": 111344842,
+  "packed_sha256": "11012bd632ff965eafa8eca9db39e021f9544cf7f0c4f67563ec5ca579a434ea"
+ },
+ {
+  "file": "exact3_4_3.pkl",
+  "bytes": 12659906,
+  "sha256": "dbc502ab0c9dfdff1c20e345205e19fc12a9142080ada3c2815ec9385117f63b",
+  "jobs": [
+   "n7_43",
+   "n7_43_second"
+  ],
+  "optional": false,
+  "archive": "exact3_4_3.pkl.ac",
+  "packed_bytes": 1729959,
+  "packed_sha256": "f8275d803f69603f59d79efbdf603ab81baee8b2179eafe1bdcb13d55a218e7f"
+ },
+ {
+  "file": "exact3_4_2_1.pkl",
+  "bytes": 39876984,
+  "sha256": "d51f7a539d2b7a628a8248e3723ce32665d37f2b3e98ebdc7f51fa40a2cabecd",
+  "jobs": [
+   "n7_421",
+   "n7_421_second"
+  ],
+  "optional": false,
+  "archive": "exact3_4_2_1.pkl.ac",
+  "packed_bytes": 5387094,
+  "packed_sha256": "a9e5be0411cd52465e89c1b9b2bd1f51c5546252cc4b930e8680156c6b26b76f"
+ },
+ {
+  "file": "exact3_3_3_1.pkl",
+  "bytes": 3736851,
+  "sha256": "298e7cfd768814601f2bc6e1ec5a85267c5d8e41a906b916d7ed00fb0b614b66",
+  "jobs": [
+   "n7_331",
+   "n7_331_second",
+   "ctl_331_G",
+   "ctl_331_B",
+   "ctl_331_C"
+  ],
+  "optional": false,
+  "archive": "exact3_3_3_1.pkl.ac",
+  "packed_bytes": 257568,
+  "packed_sha256": "8151f7d146f62c520a106fcb5499a8dfc45bb3c095ad6eab9f5bcf588e297419"
+ },
+ {
+  "file": "exact3_3_2_2.pkl",
+  "bytes": 3872834,
+  "sha256": "70540e846aa108dcf3fd10ea3c4346b13f59160aa6ceb835b2f44563cd15382d",
+  "jobs": [
+   "n7_322",
+   "n7_322_second"
+  ],
+  "optional": false,
+  "archive": "exact3_3_2_2.pkl.ac",
+  "packed_bytes": 288068,
+  "packed_sha256": "e8f070aae04c43c5f3343a6c285869efb0c1f4b1fdac615e60e44d3548ee27d8"
+ },
+ {
+  "file": "exact3_3_2_1_1.pkl",
+  "bytes": 36738756,
+  "sha256": "36e5cfa6893d1fead610a5f4f382de4fc677f0760344cf90df30687ddd63470d",
+  "jobs": [
+   "n7_3211",
+   "n7_3211_second"
+  ],
+  "optional": false,
+  "archive": "exact3_3_2_1_1.pkl.ac",
+  "packed_bytes": 3761007,
+  "packed_sha256": "6d1820896b8d2cd68c90e0040bf9e7c1195fe8770769f6664543995658c93422"
+ },
+ {
+  "file": "cert_221.json",
+  "bytes": 187420,
+  "sha256": "1e108647a11cfeb621092d67bee930fc0efcb2e08fea3064a0cbcc9cf6fa0289",
+  "jobs": [
+   "mu3_221",
+   "ctl_221",
+   "mu3_221_second",
+   "ctl_221_second"
+  ],
+  "optional": false
+ },
+ {
+  "file": "cert_321.json.gz",
+  "bytes": 2685436,
+  "sha256": "e3b11fdeae590f1715aba52498aa94c3867819ddae7d7fe0bb038fed2c931f3c",
+  "jobs": [
+   "mu3_321",
+   "mu3_321_second",
+   "ctl_321",
+   "ctl_321_second"
+  ],
+  "optional": false
+ },
+ {
+  "file": "cert_331.json.gz",
+  "bytes": 5347687,
+  "sha256": "73a78ed27f8ed073820e17286eb95ca605c279026e0a66cda1c832b6591282cc",
+  "jobs": [
+   "mu3_331",
+   "mu3_331_second",
+   "ctl_mu3_331_gram",
+   "ctl_mu3_331_y"
+  ],
+  "optional": false
+ },
+ {
+  "file": "exact3b_4_4.pkl",
+  "bytes": 240283998,
+  "sha256": "3aa34dad9c1e980ebe3b9641998e27610c6c7775f7ff8040ab8783abd47257fe",
+  "jobs": [
+   "n8_44",
+   "n8_44_second",
+   "ctl_44_second"
+  ],
+  "optional": true,
+  "archive": "exact3b_4_4.pkl.ac",
+  "packed_bytes": 12516738,
+  "packed_sha256": "884a340914ceb76721fd30291c534183d99b7f31986d94352238ee82a2374e39"
+ },
+ {
+  "file": "ycert_4_2_2.pkl",
+  "bytes": 73927025,
+  "sha256": "c11a68c395fbd6140b93797256c05a170f9bf3924f125453d0189745e2fd41e7",
+  "jobs": [
+   "n8_422",
+   "n8_422_second",
+   "ctl_422_second"
+  ],
+  "optional": false,
+  "archive": "ycert_4_2_2.pkl.ac",
+  "packed_bytes": 14673313,
+  "packed_sha256": "b14ecf9e21bb7f1ad6d6d660367f746cb5984b66a8ce0b473c46926aa3828f53"
+ },
+ {
+  "file": "ycert_4_3_1.pkl",
+  "bytes": 320396514,
+  "sha256": "d89b8ffdb942c0fa2b78ccb4a8609d3c2ddac800ffd25bcabb1ab650eb2dbf12",
+  "jobs": [
+   "n8_431",
+   "n8_431_second",
+   "ctl_431_G",
+   "ctl_431_Y",
+   "ctl_431_second"
+  ],
+  "optional": false,
+  "archive": "ycert_4_3_1.pkl.ac",
+  "packed_bytes": 62116414,
+  "packed_sha256": "907926642ba99bf9def607b0924a3d72625d1a9e8398547bd4db94399826d533"
+ },
+ {
+  "file": "rcert_4_2_1_1.pkl",
+  "bytes": 999465755,
+  "sha256": "898af702651c93d7a2f69ab0f2ec2cf25ac3851355cc82312400e20d3d095186",
+  "jobs": [
+   "n8_4211",
+   "n8_4211_second"
+  ],
+  "optional": false,
+  "archive": "rcert_4_2_1_1.pkl.ac",
+  "packed_bytes": 192664054,
+  "packed_sha256": "bfca0613a089443448590e0e1c48f72da72b12ebda178d518a81d1593d3fe57b"
+ },
+ {
+  "file": "cert_5_2_1.json.gz",
+  "bytes": 15639112,
+  "sha256": "bcb4f942905fa176c8699cfa4f69ab33a08fcbf386ca9cef68dbb76104631c49",
+  "jobs": [
+   "n8_521_json",
+   "n8_521_json_second"
+  ],
+  "optional": false
+ },
+ {
+  "file": "ycert_5_2_1.pkl",
+  "bytes": 236655811,
+  "sha256": "2243c79dc746f8532c24f36dab3fea169462783c74a5069c3d076a09757239dd",
+  "jobs": [
+   "n8_521_pkl",
+   "n8_521_pkl_second"
+  ],
+  "optional": true,
+  "archive": "ycert_5_2_1.pkl.ac",
+  "packed_bytes": 48023253,
+  "packed_sha256": "4b0cb3e84ef2bbdbf2ede42d51bf80b63db3b2f82024cf93470c5f00601fcb2f"
+ },
+ {
+  "file": "certs_62.json.gz",
+  "bytes": 22840920,
+  "sha256": "210949863f1f7dd14123342f382453971b77708c4bb8d81b2546a24e201cad41",
+  "jobs": [
+   "n8_62",
+   "n8_62_second"
+  ],
+  "optional": false
+ },
+ {
+  "file": "cert_5_3.npz",
+  "bytes": 324837883,
+  "sha256": "5b546e88d669f176a48b3dc0601849c11d9187a66766bedf30b4c7ca78e5692d",
+  "jobs": [
+   "n8_53",
+   "n8_53_second"
+  ],
+  "optional": false,
+  "archive": "cert_5_3.npz.ac",
+  "packed_bytes": 60262556,
+  "packed_sha256": "99c4f82865e385d74dcfb3be746f382f8bef48800e86c40d7301e09ab29bf2f4"
+ },
+ {
+  "file": "cert_5_2.json.gz",
+  "bytes": 2879159,
+  "sha256": "f7f4388b0c4509d6bb9db203ac4c94454472354b6d17faec90ed0a3a91465375",
+  "jobs": [
+   "n7_52_compact",
+   "n7_52_compact_second",
+   "ctl_52_compact"
+  ],
+  "optional": false
+ },
+ {
+  "file": "cert_4_4.json.gz",
+  "bytes": 1074082,
+  "sha256": "2ebe5f647fbd881115860db34105f2e8a2d762578a72d48c0f9f8377115767d5",
+  "jobs": [
+   "n8_44_compact",
+   "n8_44_compact_second",
+   "ctl_44_compact"
+  ],
+  "optional": false
+ }
+]

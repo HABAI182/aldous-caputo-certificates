@@ -13,7 +13,7 @@ Peak memory is the largest single process up to that job in the same group; `ver
 | `n7_43` | exact | `exact3_4_3.pkl` | 22.1 | 15.8 | 0.16 |
 | `n7_421` | exact | `exact3_4_2_1.pkl` | 86.8 | 49.8 | 0.33 |
 | `n7_3211` | exact | `exact3_3_2_1_1.pkl` | 91.1 | 51.7 | 0.33 |
-| `n7_52` | exact | `exact3b_5_2.pkl` | - | - | - |
+| `n7_52` | exact | `exact3b_5_2.pkl` | - | 1810.8 | - |
 | `n7_322_second` | random | `exact3_3_2_2.pkl` | 2.2 | 1.6 | 0.16 |
 | `n7_331_second` | random | `exact3_3_3_1.pkl` | 1.7 | 1.2 | 0.16 |
 | `n7_43_second` | random | `exact3_4_3.pkl` | 5.9 | 4.9 | 0.16 |
@@ -57,12 +57,20 @@ Peak memory is the largest single process up to that job in the same group; `ver
 | `ctl_431_Y` | control | `ycert_4_3_1.pkl` | - | 40.7 | 1.24 |
 | `ctl_431_second` | control | `ycert_4_3_1.pkl` | - | 11.0 | 1.24 |
 | `n7_52_part1` | part | `exact3b_5_2.pkl` | - | 633.6 | 2.68 |
-| `n7_52_part2` | part | `exact3b_5_2.pkl` | - | - | - |
-| `n7_52_part3` | part | `exact3b_5_2.pkl` | - | - | - |
+| `n7_52_part2` | part | `exact3b_5_2.pkl` | - | 1457.6 | - |
+| `n7_52_part3` | part | `exact3b_5_2.pkl` | - | 1382.9 | - |
 | `n7_52_part4` | part | `exact3b_5_2.pkl` | - | 739.2 | 2.78 |
 | `n8_4211_struct` | part | `rcert_4_2_1_1.pkl` | - | 86.2 | 2.83 |
 | `n8_4211_T2` | part | `rcert_4_2_1_1.pkl` | - | 743.4 | 4.3 |
-| `n8_4211_3_0` | part | `rcert_4_2_1_1.pkl` | - | - | - |
-| `n8_4211_3_1` | part | `rcert_4_2_1_1.pkl` | - | - | - |
-| `n8_4211_3_2` | part | `rcert_4_2_1_1.pkl` | - | - | - |
+| `n8_4211_3_0` | part | `rcert_4_2_1_1.pkl` | - | 953.0 | - |
+| `n8_4211_3_1` | part | `rcert_4_2_1_1.pkl` | - | 1004.4 | - |
+| `n8_4211_3_2` | part | `rcert_4_2_1_1.pkl` | - | 1006.9 | - |
 | `n8_4211_3_3` | part | `rcert_4_2_1_1.pkl` | - | 909.8 | 4.24 |
+| `n7_52_compact` | exact | `cert_5_2.json.gz` | 16.6 | - | - |
+| `n7_52_compact_second` | random | `cert_5_2.json.gz` | 0.9 | - | - |
+| `ctl_52_compact` | control | `cert_5_2.json.gz` | 8.8 | - | - |
+| `n8_44_compact` | exact | `cert_4_4.json.gz` | 13.4 | - | - |
+| `n8_44_compact_second` | random | `cert_4_4.json.gz` | 0.9 | - | - |
+| `ctl_44_compact` | control | `cert_4_4.json.gz` | 8.5 | - | - |
+
+Later Linux results: [full jobs](https://github.com/HABAI182/aldous-caputo-certificates/actions/runs/52096456403) and [all ten parts](https://github.com/HABAI182/aldous-caputo-certificates/actions/runs/52097075852). A missing peak memory value means no measurement was copied here. The six compact Windows jobs are in [summary.json](logs/compact_windows/summary.json).

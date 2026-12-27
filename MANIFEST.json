@@ -1,6 +1,6 @@
 {
  "archive": "https://github.com/HABAI182/aldous-caputo-certificates",
- "version": "1.0.0",
+ "version": "1.1.0",
  "date": "2026-12-27",
  "certificates": [
   {
@@ -44,7 +44,7 @@
     1945.9
    ],
    "archive_run_windows_seconds": null,
-   "archive_run_github_linux_seconds": null,
+   "archive_run_github_linux_seconds": 1810.8,
    "second_check_windows_seconds": null,
    "second_check_github_linux_seconds": 85.7,
    "log": [
@@ -681,6 +681,86 @@
     "n8_53_second"
    ],
    "source_workspace": "aldous_caputo_mu5_exact_531/workspace/certs"
+  },
+  {
+   "group": "n7 (compact alternate)",
+   "n": 7,
+   "shape": "(5,2)",
+   "statement": "gap_mu(w) >= gap_RW(w) for all weights w >= 0 on the subsets of [n]",
+   "degree": 6,
+   "multiplier": "free quintic multiplier",
+   "reduced": true,
+   "reduction": "size 3 from pairs, sizes above first row by size reduction",
+   "gram_blocks": 61,
+   "file": "cert_5_2.json.gz",
+   "bytes": 2879159,
+   "sha256": "f7f4388b0c4509d6bb9db203ac4c94454472354b6d17faec90ed0a3a91465375",
+   "storage": "repository",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/raw/main/certificates/cert_5_2.json.gz"
+   ],
+   "parts": [],
+   "exact_verifier": "verifiers/verify52.py",
+   "second_verifier": "verifiers/verify52b.py",
+   "second_method": "random points modulo two primes",
+   "recorded_exact_seconds": [
+    16.6
+   ],
+   "archive_run_windows_seconds": 16.6,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": 0.9,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/compact_windows/n7_52_compact.txt",
+    "reports/logs/compact_windows/n7_52_compact_second.txt",
+    "reports/logs/compact_windows/ctl_52_compact.txt"
+   ],
+   "jobs": [
+    "n7_52_compact",
+    "n7_52_compact_second",
+    "ctl_52_compact"
+   ],
+   "source_workspace": "aldous_caputo_compress_52/workspace/release_5_2"
+  },
+  {
+   "group": "n8 (compact alternate)",
+   "n": 8,
+   "shape": "(4,4)",
+   "statement": "gap_mu(w) >= gap_RW(w) for all weights w >= 0 on the subsets of [n]",
+   "degree": 6,
+   "multiplier": "free quintic multiplier",
+   "reduced": true,
+   "reduction": "size 3 from pairs, sizes above first row by size reduction",
+   "gram_blocks": 62,
+   "file": "cert_4_4.json.gz",
+   "bytes": 1074082,
+   "sha256": "2ebe5f647fbd881115860db34105f2e8a2d762578a72d48c0f9f8377115767d5",
+   "storage": "repository",
+   "download": [
+    "https://github.com/HABAI182/aldous-caputo-certificates/raw/main/certificates/cert_4_4.json.gz"
+   ],
+   "parts": [],
+   "exact_verifier": "verifiers/verify44.py",
+   "second_verifier": "verifiers/verify44b.py",
+   "second_method": "random points modulo two primes",
+   "recorded_exact_seconds": [
+    13.4
+   ],
+   "archive_run_windows_seconds": 13.4,
+   "archive_run_github_linux_seconds": null,
+   "second_check_windows_seconds": 0.9,
+   "second_check_github_linux_seconds": null,
+   "log": [
+    "reports/logs/compact_windows/n8_44_compact.txt",
+    "reports/logs/compact_windows/n8_44_compact_second.txt",
+    "reports/logs/compact_windows/ctl_44_compact.txt"
+   ],
+   "jobs": [
+    "n8_44_compact",
+    "n8_44_compact_second",
+    "ctl_44_compact"
+   ],
+   "source_workspace": "aldous_caputo_compact44/workspace/release_4_4"
   }
  ]
 }

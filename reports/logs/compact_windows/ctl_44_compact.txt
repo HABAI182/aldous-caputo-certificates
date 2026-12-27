@@ -1,0 +1,16 @@
+[    0.1s] control: one Gram entry of tag 4 scaled by 1+1e-9
+[    0.1s] loaded cert_4_4.json.gz sha256=2ebe5f647fbd881115860db34105f2e8a2d762578a72d48c0f9f8377115767d5: mu=(4, 4) dim=14, 62 blocks, sizes [2, 4]; part ALL slice (0, 1)
+[    0.2s] 1 OK: V_(4,4) (Coxeter, invariant form, character); fixed-space dimensions of Sym([k]) {2: 9, 3: 4, 4: 1, 5: 0, 6: 0, 7: 0, 8: 0} ; P_[5..8]=0; L_[3]=(2/3) sum of pair terms on V and on R^8
+[    0.2s] 2 OK: 62 Gram blocks (largest 14) and 12 multiplier matrices exactly positive definite, weights positive
+[    0.3s] 3 the 560 cubic covariants are linearly independent
+[    1.5s] 3 cubic covariants intertwine: 84 identities; multiplier y equivariant
+[    4.5s] 3 OK: 1058 exact intertwining identities: S equivariant, S1=0, SOS_T and SOS_k invariant
+[    4.5s] 4 invariant dimensions in degree 6 (Molien): {'T': 10, 2: 51, 4: 101}
+[    5.8s] 4 OK tag T: 14 points, evaluation rank mod 2147483629 = 10 = dim of invariants => unisolvent
+[    6.0s] 4 OK tag 2: 55 points, evaluation rank mod 2147483629 = 51 = dim of invariants => unisolvent
+[    6.2s] 4 OK tag 4: 105 points, evaluation rank mod 2147483629 = 101 = dim of invariants => unisolvent
+[    6.5s] 5 tag T: nonzero residuals 0 of 14 points (of 14); bits of the Gram denominator 541
+[    7.5s] 5 tag 2: nonzero residuals 0 of 55 points (of 55); bits of the Gram denominator 1312
+[    8.1s] 5 tag 4: nonzero residuals 40 of 105 points (of 105); bits of the Gram denominator 3107
+[    8.1s] FAILED: identity 4: 40 nonzero residuals
+VERDICT: REJECTED - identity 4: 40 nonzero residuals
