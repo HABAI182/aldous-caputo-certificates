@@ -9,7 +9,7 @@ Peak memory is the largest single process up to that job in the same group; `ver
 | Job | Kind | Certificate | Windows, s | GitHub Linux, s | Peak memory on Linux, GiB |
 |---|---|---|---|---|---|
 | `n7_322` | exact | `exact3_3_2_2.pkl` | - | - | - |
-| `n7_331` | exact | `exact3_3_3_1.pkl` | - | - | - |
+| `n7_331` | exact | `exact3_3_3_1.pkl` | 3.8 | - | - |
 | `n7_43` | exact | `exact3_4_3.pkl` | - | - | - |
 | `n7_421` | exact | `exact3_4_2_1.pkl` | 86.8 | - | - |
 | `n7_3211` | exact | `exact3_3_2_1_1.pkl` | 91.1 | - | - |
@@ -40,7 +40,7 @@ Peak memory is the largest single process up to that job in the same group; `ver
 | `n8_53` | exact | `cert_5_3.npz` | - | - | - |
 | `n8_53_second` | random | `cert_5_3.npz` | - | - | - |
 | `ctl_221` | control | `cert_221.json` | - | - | - |
-| `ctl_331_G` | control | `exact3_3_3_1.pkl` | - | - | - |
+| `ctl_331_G` | control | `exact3_3_3_1.pkl` | 3.6 | - | - |
 | `ctl_331_B` | control | `exact3_3_3_1.pkl` | - | - | - |
 | `ctl_331_C` | control | `exact3_3_3_1.pkl` | - | - | - |
 | `ctl_422_second` | control | `ycert_4_2_2.pkl` | - | - | - |

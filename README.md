@@ -80,7 +80,7 @@ sha256sum -c ../../SHA256SUMS.release
 
 An exact verifier decides every step by a finite computation: relations and characters of the module, positive definiteness of all Gram matrices, equivariance, and the polynomial identities. Where the identities are tested at points, the verifier also proves that the points determine an invariant form of that degree. The second methods are probabilistic for the identities.
 
-The generators are not included. The verifiers are unchanged copies of the project files, with four small additions: `paths.py` (memory guard, no mathematics), `verify53_portable.py` (`verify53.py` with a memory reading that also works on Linux), `verify_blocks_win.py` (`verify_blocks.py` with the process start method `spawn`), and `check_221_points.py` (new).
+The generators are not included. The verifiers are unchanged copies of the project files, with four small additions: `paths.py` (memory guard, no mathematics), `verify53_portable.py` (`verify53.py` with a memory reading and memory guard that also work on Linux), `verify_blocks_win.py` (`verify_blocks.py` with the process start method `spawn`), and `check_221_points.py` (new).
 
 Random seeds are fixed in the programs or in `scripts/jobs.json`. In the exact verifiers they only choose points; a bad choice leads to a rejection, not to a wrong acceptance.
 

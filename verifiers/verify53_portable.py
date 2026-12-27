@@ -241,14 +241,7 @@ def ident(s,tags,save=None):
         dg=E1.diagonal().astype(object); sr=(np.abs(E1).astype(float).sum(1)*(1+1e-9)-np.abs(E1.diagonal()).astype(float)); surplus=float((np.array([float(x) for x in dg])*(1-1e-9)-sr).min())/2.**56; need(surplus>float(al2.max()),f"identity {t}: diagonal dominance surplus {surplus:.3e} against correction {al2.max():.3e}")
         log(f"6 identity {t}: size {len(al)}, nonzero residual coefficients {int((v!=0).sum())}, largest {r.max():.1e}; surplus {surplus:.3e} > correction row sum {al2.max():.3e}: VALID; peak {peak():.2f}"); del E1,LL,L,Li,hi,lo,S,Qi
     if save: np.savez_compressed(save,N=np.array([hex(Nt).encode()]),**keep); log('exact residual coefficients saved to',save)
-from paths import peak   # portable copy: the only change against verify53.py is this memory reading
-def guard(limit=3.9):
-    import threading
-    def go():
-        while True:
-            if peak()>limit: print('MEMORY GUARD: stop at',peak(),flush=True); os._exit(3)
-            time.sleep(.3)
-    threading.Thread(target=go,daemon=True).start()
+from paths import guard,peak   # portable copy: the only change against verify53.py is this memory reading and memory guard
 if __name__=='__main__':
     guard()
     a=sys.argv[2:]; st='struct' in a or 'ident' not in a; idn='ident' in a or 'struct' not in a; tg=next((x[5:].split(',') for x in a if x.startswith('tags=')),['P','T','2','4']); tg=[x if x in 'PT' else int(x) for x in tg]; s=Cert(sys.argv[1],next((x[8:] for x in a if x.startswith('corrupt=')),None))

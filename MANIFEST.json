@@ -157,7 +157,7 @@
     3,
     2
    ],
-   "archive_run_windows_seconds": null,
+   "archive_run_windows_seconds": 3.8,
    "archive_run_github_linux_seconds": null,
    "second_check_windows_seconds": null,
    "second_check_github_linux_seconds": null,
