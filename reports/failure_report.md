@@ -55,6 +55,7 @@ Counts marked [log] were read from the raw logs in `reports/logs/` by a program 
 | (4,3,1), first complete run | its parent job ended before the residuals for k = 4 | these were computed in a second run |
 | Job for (4,2,1,1) | outer limit of 3600 s reached; its verification process continued and ended with the verdict | none |
 | Job for the remaining n = 8 shapes | outer limit of 2400 s reached | the shapes were settled later |
+| Two runs of the archive scripts on Windows, `verify_y.py` for (4,2,2) and `verify_521.py` | ended with memory allocation errors while the whole computer was short of memory; no verdict | repeated one at a time |
 | (5,3), first numerical run | stopped by the memory guard at 4.46 GiB | repeated with less memory |
 
 **Numerical feasibility tests (FLOAT).** Lines with a decision in the solver logs of the n = 8 work, including repeated constants and trial shapes: 58 feasible, 22 infeasible, 4 undecided. The tests guided the search. Infeasible means that this kind of certificate was not found numerically, not that the inequality fails.

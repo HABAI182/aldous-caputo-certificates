@@ -116,6 +116,10 @@ def main():
     env = dict(python=platform.python_version(), system=platform.platform(), machine=platform.machine(), cpus=os.cpu_count(), **ver); print(json.dumps(env)); res = []
     with tempfile.TemporaryDirectory() as tmp:
         for j in sel:
+            failed = [r['id'] for r in res if r['id'] == j.get('needs') and r['result'] != 'as expected']
+            if failed:
+                print(j['id'], '\n  skipped, because it needs the output of', failed[0], flush=True)
+                res.append(dict(id=j['id'], certificate=j['cert'], kind=j['kind'], result='skipped', exit_code=None, seconds=0, last_line='')); continue
             print(j['id'], flush=True); p = certificate(j['cert'], expected, not a.no_download); r = run(j, p, tmp, a); r['sha256'] = expected.get('certificates/' + j['cert']) or expected.get('release:' + j['cert']); res.append(r)
             print(f"  {r['result']} ({r['kind']}, {r['seconds']} s): {r['last_line'][:160]}", flush=True)
     bad = [r['id'] for r in res if r['result'] != 'as expected']
