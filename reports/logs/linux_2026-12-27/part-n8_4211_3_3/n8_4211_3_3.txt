@@ -1,0 +1,7 @@
+[    3.7s] loaded rcert_4_2_1_1.pkl sha256=898af702651c93d7a2f69ab0f2ec2cf25ac3851355cc82312400e20d3d095186: mu=(4, 2, 1, 1) dim=90 degree 2d=4 sizes [2, 3], 84 blocks; part ['3'] slice (3, 4)
+[    4.0s] 1 OK: Coxeter relations, positive invariant form, full character of (4, 2, 1, 1)
+[    4.6s] 4 invariant dimensions (Molien): {3: 4262}   [all monomials: 2919735]
+[  309.3s] 4 OK tag 3: 4266 points, evaluation rank mod 268435399 = 4262 = dim of invariants => unisolvent; averages invariant
+[  489.4s]    S values at 1066 points; 35 primes, bound 2^801
+[  908.8s] 5 tag 3: nonzero residuals 0 of 1066 points (of 4266); bits of the Gram denominator 276808
+VERDICT: identities [3] passed (steps 1,4,5; slice 3/4) for sha256 898af702651c93d7a2f69ab0f2ec2cf25ac3851355cc82312400e20d3d095186

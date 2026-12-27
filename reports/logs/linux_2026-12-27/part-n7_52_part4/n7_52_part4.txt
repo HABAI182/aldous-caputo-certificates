@@ -1,0 +1,15 @@
+[    3.9s] loaded /home/runner/work/aldous-caputo-certificates/aldous-caputo-certificates/certificates/large/exact3b_5_2.pkl: mu=(5, 2) dim=14 degree 2d=8 sizes [2, 3, 4, 5], 85 blocks
+[    3.9s] 1 OK: Coxeter relations, positive invariant form, full character of (5, 2)
+[   29.8s] 2 OK: 85 Gram blocks (largest 115) exactly positive definite, weights positive
+[   32.9s] 3 OK: 2570 exact intertwining identities (250440 level-tensor entries): S equivariant, S1=0, SOS_T and SOS_k invariant, as polynomial identities
+[   33.0s] 4 invariant dimensions (Molien): {5: 1155}   [all monomials: 203490]
+[   50.6s] 4 OK tag 5: 1159 points, evaluation rank mod 2147483629 = 1155 = dim of invariants => unisolvent
+[   50.9s] 5 Gram vectors ready; bits of common denominators {5: 108717}
+[   70.4s]   40 points, nonzero residuals {5: 0}; time features/S/slack/bigmul [3, 11, 1, 4]
+[  150.8s]   200 points, nonzero residuals {5: 0}; time features/S/slack/bigmul [15, 57, 6, 22]
+[  258.0s]   400 points, nonzero residuals {5: 0}; time features/S/slack/bigmul [31, 119, 12, 44]
+[  376.2s]   600 points, nonzero residuals {5: 0}; time features/S/slack/bigmul [47, 191, 19, 68]
+[  501.2s]   800 points, nonzero residuals {5: 0}; time features/S/slack/bigmul [64, 269, 26, 91]
+[  631.6s]   1000 points, nonzero residuals {5: 0}; time features/S/slack/bigmul [80, 352, 34, 115]
+[  738.8s] 5 OK: residuals vanish at all points {5: 1159}
+VERDICT: identities [5] deterministically verified (partial run)

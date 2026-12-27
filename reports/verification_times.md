@@ -56,13 +56,13 @@ Peak memory is the largest single process up to that job in the same group; `ver
 | `ctl_431_G` | control | `ycert_4_3_1.pkl` | - | 40.4 | 1.24 |
 | `ctl_431_Y` | control | `ycert_4_3_1.pkl` | - | 40.7 | 1.24 |
 | `ctl_431_second` | control | `ycert_4_3_1.pkl` | - | 11.0 | 1.24 |
-| `n7_52_part1` | part | `exact3b_5_2.pkl` | - | - | - |
+| `n7_52_part1` | part | `exact3b_5_2.pkl` | - | 633.6 | 2.68 |
 | `n7_52_part2` | part | `exact3b_5_2.pkl` | - | - | - |
 | `n7_52_part3` | part | `exact3b_5_2.pkl` | - | - | - |
-| `n7_52_part4` | part | `exact3b_5_2.pkl` | - | - | - |
+| `n7_52_part4` | part | `exact3b_5_2.pkl` | - | 739.2 | 2.78 |
 | `n8_4211_struct` | part | `rcert_4_2_1_1.pkl` | - | 86.2 | 2.83 |
-| `n8_4211_T2` | part | `rcert_4_2_1_1.pkl` | - | - | - |
+| `n8_4211_T2` | part | `rcert_4_2_1_1.pkl` | - | 743.4 | 4.3 |
 | `n8_4211_3_0` | part | `rcert_4_2_1_1.pkl` | - | - | - |
 | `n8_4211_3_1` | part | `rcert_4_2_1_1.pkl` | - | - | - |
 | `n8_4211_3_2` | part | `rcert_4_2_1_1.pkl` | - | - | - |
-| `n8_4211_3_3` | part | `rcert_4_2_1_1.pkl` | - | - | - |
+| `n8_4211_3_3` | part | `rcert_4_2_1_1.pkl` | - | 909.8 | 4.24 |
