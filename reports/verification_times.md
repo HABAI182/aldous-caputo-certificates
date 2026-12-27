@@ -60,7 +60,7 @@ Peak memory is the largest single process up to that job in the same group; `ver
 | `n7_52_part2` | part | `exact3b_5_2.pkl` | - | - | - |
 | `n7_52_part3` | part | `exact3b_5_2.pkl` | - | - | - |
 | `n7_52_part4` | part | `exact3b_5_2.pkl` | - | - | - |
-| `n8_4211_struct` | part | `rcert_4_2_1_1.pkl` | - | - | - |
+| `n8_4211_struct` | part | `rcert_4_2_1_1.pkl` | - | 86.2 | 2.83 |
 | `n8_4211_T2` | part | `rcert_4_2_1_1.pkl` | - | - | - |
 | `n8_4211_3_0` | part | `rcert_4_2_1_1.pkl` | - | - | - |
 | `n8_4211_3_1` | part | `rcert_4_2_1_1.pkl` | - | - | - |
