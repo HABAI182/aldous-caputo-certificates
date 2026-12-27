@@ -8,5 +8,5 @@
 6. **The computer.** The recorded project runs used one computer without error-correcting memory. Its system log contains 12 crashes between October 16 and December 25, 2026. Some production runs overlapped in time. Runs on other machines are listed in `verification_times.md`.
 7. **Records without raw logs.** Two altered copies of (4,3,1), its second check, and six altered copies of the first (5,2,1) file are known only from project reports. The archive contains jobs that repeat the check and controls for (4,3,1).
 8. **(4,3,1).** Its original exact verification consists of two partial runs, which together cover all steps. The job `n8_431` does everything in one run.
-9. **Pickle format.** Ten files are Python pickles. See the warning in `README.md`.
+9. **Pickle format.** Eleven of the 17 certificate files are Python pickles. See the warning in `README.md`.
 10. **Logs.** Files in `reports/logs/` were converted to UTF-8 and otherwise not changed. They contain local paths of the project computer. The lists of programs in some logs name files that are not archived.

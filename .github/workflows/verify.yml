@@ -6,7 +6,7 @@ on:
     paths: ['verifiers/**', 'scripts/**', 'certificates/**', 'SHA256SUMS', '.github/workflows/verify.yml']
   workflow_dispatch:
     inputs:
-      full: {description: 'run every check, including the long ones', type: boolean, default: true}
+      groups: {description: 'all, or names from scripts/ci_matrix.json separated by commas', type: string, default: all}
 permissions:
   contents: read
 jobs:
@@ -22,34 +22,33 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: logs-quick, path: run_logs}
+  plan:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    outputs: {matrix: '${{ steps.pick.outputs.matrix }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - id: pick
+        env: {GROUPS_WANTED: '${{ inputs.groups }}'}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          want = os.environ['GROUPS_WANTED'].replace(' ', '').split(','); rows = json.load(open('scripts/ci_matrix.json'))
+          print('matrix=' + json.dumps({'include': [r for r in rows if want == ['all'] or r['name'] in want]}))
+          PY
   full:
-    if: github.event_name == 'workflow_dispatch' && inputs.full
+    needs: plan
     runs-on: ubuntu-24.04
     timeout-minutes: 350
     strategy:
       fail-fast: false
-      matrix:
-        include:
-          - {name: n7-small,  only: 'n7_421,n7_421_second,n7_3211,n7_3211_second'}
-          - {name: n7-52,     only: 'n7_52'}
-          - {name: n7-52-2nd, only: 'n7_52_second'}
-          - {name: mu3-321,   only: 'mu3_321'}
-          - {name: mu3-331,   only: 'mu3_331'}
-          - {name: n8-44,     only: 'n8_44,n8_44_second'}
-          - {name: n8-422,    only: 'n8_422,n8_422_second'}
-          - {name: n8-431,    only: 'n8_431,n8_431_second'}
-          - {name: n8-4211,   only: 'n8_4211'}
-          - {name: n8-4211-2nd, only: 'n8_4211_second'}
-          - {name: n8-521-json, only: 'n8_521_json,n8_521_json_second'}
-          - {name: n8-521-pkl,  only: 'n8_521_pkl,n8_521_pkl_second'}
-          - {name: n8-62,     only: 'n8_62,n8_62_second'}
-          - {name: n8-53,     only: 'n8_53,n8_53_second'}
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12.10'}
       - run: python -m pip install -q -r scripts/requirements.lock
-      - run: python scripts/reproduce.py --only ${{ matrix.only }}
+      - run: python scripts/reproduce.py --procs 4 --only ${{ matrix.only }}
         env: {ACC_MEMORY_LIMIT_GIB: '14', NUMBA_NUM_THREADS: '4', VT: '4'}
       - uses: actions/upload-artifact@v4
         if: always()
