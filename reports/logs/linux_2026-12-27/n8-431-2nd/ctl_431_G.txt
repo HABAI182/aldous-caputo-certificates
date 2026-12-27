@@ -1,0 +1,8 @@
+[    1.4s] control: Gram entry of the last block of tag P scaled by 1+1e-9
+[    1.4s] loaded ycert_4_3_1.pkl sha256=d89b8ffdb942c0fa2b78ccb4a8609d3c2ddac800ffd25bcabb1ab650eb2dbf12: mu=(4, 3, 1) dim=70 degree 2d=4 sizes [2, 3, 4], 120 blocks; part ['P'] slice (0, 1)
+[    1.7s] 1 OK: Coxeter relations, positive invariant form, full character of (4, 3, 1)
+[    5.6s] 4 invariant dimensions (Molien): {'P': 45}   [all monomials: 1088430]
+[   29.8s] 4 OK tag P: 49 points, evaluation rank mod 268435399 = 45 = dim of invariants => unisolvent; averages invariant
+[   39.6s] 5 tag P: nonzero residuals 49 of 49 points (of 49); bits of the Gram denominator 1692
+[   39.6s] FAILED: identity P: 49 nonzero residuals
+VERDICT: REJECTED - identity P: 49 nonzero residuals

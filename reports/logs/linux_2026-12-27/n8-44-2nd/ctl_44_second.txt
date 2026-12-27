@@ -1,0 +1,4 @@
+1 V=(4, 4): Coxeter relations, positive invariant form, full character: OK  t=1.4s
+2 103 Gram blocks (largest 47) positive definite, weights positive: OK  t=2.0s
+3 point 0 (with equivariance): MISMATCH  t=58.5s
+VERDICT: REJECTED

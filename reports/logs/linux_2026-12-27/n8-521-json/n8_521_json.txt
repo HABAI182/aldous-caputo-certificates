@@ -1,0 +1,41 @@
+[   0.0s] SHA-256 bcb4f942905fa176c8699cfa4f69ab33a08fcbf386ca9cef68dbb76104631c49 bytes 15639112
+[   0.4s] 1 OK modules V_(5,2,1) and V_(7,1): Coxeter relations, invariant form, Jucys-Murphy contents
+[   1.1s]   S block (8,) multiplicity 2 OK
+[   5.8s]   S block (7, 1) multiplicity 4 OK
+[  19.9s]   S block (6, 2) multiplicity 6 OK
+[  28.4s]   S block (6, 1, 1) multiplicity 3 OK
+[  38.6s]   S block (5, 3) multiplicity 3 OK
+[  42.3s]   S block (4, 4) multiplicity 1 OK
+[  50.2s]   S block (5, 1, 1, 1) multiplicity 2 OK
+[  61.9s]   S block (4, 2, 2) multiplicity 2 OK
+[  84.1s]   S block (5, 2, 1) multiplicity 5 OK
+[  89.3s]   S block (4, 1, 1, 1, 1) multiplicity 1 OK
+[  97.8s]   S block (4, 3, 1) multiplicity 1 OK
+[ 107.7s]   S block (4, 2, 1, 1) multiplicity 1 OK
+[ 107.8s]   y block (8,) multiplicity 1 OK
+[ 108.1s]   y block (7, 1) multiplicity 2 OK
+[ 109.4s]   y block (6, 2) multiplicity 4 OK
+[ 110.0s]   y block (6, 1, 1) multiplicity 1 OK
+[ 111.8s]   y block (5, 3) multiplicity 4 OK
+[ 115.0s]   y block (5, 2, 1) multiplicity 5 OK
+[ 115.8s]   y block (5, 1, 1, 1) multiplicity 1 OK
+[ 116.5s]   y block (4, 4) multiplicity 2 OK
+[ 119.5s]   y block (4, 3, 1) multiplicity 4 OK
+[ 122.2s]   y block (4, 2, 2) multiplicity 5 OK
+[ 125.0s]   y block (4, 2, 1, 1) multiplicity 3 OK
+[ 126.2s]   y block (4, 1, 1, 1, 1) multiplicity 2 OK
+[ 127.7s]   y block (3, 3, 2) multiplicity 2 OK
+[ 129.4s]   y block (3, 3, 1, 1) multiplicity 2 OK
+[ 131.7s]   y block (3, 2, 2, 1) multiplicity 3 OK
+[ 133.6s]   y block (3, 2, 1, 1, 1) multiplicity 2 OK
+[ 134.2s]   y block (3, 1, 1, 1, 1, 1) multiplicity 1 OK
+[ 134.6s]   y block (2, 2, 2, 2) multiplicity 1 OK
+[ 134.6s] 2 OK 21616 intertwining identities; all Q blocks positive definite
+[ 148.1s] 3 OK exact coefficients of m, tr S - m and P_2, ..., P_5 on 766480 quartic monomials
+[ 159.9s] 4 OK m monomials 2080 residual terms 380912 worst row sum / delta = 0.0002
+[ 166.2s] 4 OK tr monomials 2080 residual terms 380912 worst row sum / delta = 0.0010
+[ 167.6s] 4 OK k2 monomials 1260 residual terms 263527 worst row sum / delta = 0.0207
+[ 171.6s] 4 OK k3 monomials 1870 residual terms 341263 worst row sum / delta = 0.0394
+[ 176.7s] 4 OK k4 monomials 2044 residual terms 376778 worst row sum / delta = 0.0137
+[ 182.3s] 4 OK k5 monomials 2077 residual terms 380755 worst row sum / delta = 0.0141
+ACCEPTED: lambda_min(L(w) on V_(5,2,1)) >= gap_RW(w) for all hyperedge weights w >= 0 on 8 points (by the proof in README.md)

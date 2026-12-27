@@ -1,0 +1,38 @@
+{
+ "environment": {
+  "python": "3.12.10",
+  "system": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "cpus": 4,
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "python-flint": "0.9.0",
+  "numba": "0.68.1"
+ },
+ "results": [
+  {
+   "id": "n8_53",
+   "certificate": "cert_5_3.npz",
+   "kind": "exact",
+   "verifier": "verify53_portable.py",
+   "result": "as expected",
+   "exit_code": 0,
+   "seconds": 540.0,
+   "peak_gib_so_far": 4.09,
+   "last_line": "[ 539.6s] VERDICT: ACCEPTED (all steps): gap_(5,3)(w) >= gap_RW(w) for all w>=0, n=8",
+   "sha256": "5b546e88d669f176a48b3dc0601849c11d9187a66766bedf30b4c7ca78e5692d"
+  },
+  {
+   "id": "n8_53_second",
+   "certificate": "cert_5_3.npz",
+   "kind": "random",
+   "verifier": "verify53b.py",
+   "result": "as expected",
+   "exit_code": 0,
+   "seconds": 45.6,
+   "peak_gib_so_far": 4.09,
+   "last_line": "[  45.1s] VERDICT: second checker ACCEPTED (probabilistic, prime 2^61-1)",
+   "sha256": "5b546e88d669f176a48b3dc0601849c11d9187a66766bedf30b4c7ca78e5692d"
+  }
+ ]
+}

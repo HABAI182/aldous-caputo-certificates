@@ -1,0 +1,22 @@
+[    1.2s] loaded ycert_4_3_1.pkl sha256=d89b8ffdb942c0fa2b78ccb4a8609d3c2ddac800ffd25bcabb1ab650eb2dbf12: mu=(4, 3, 1) dim=70 degree 2d=4 sizes [2, 3, 4], 120 blocks; part ALL slice (0, 1)
+[    1.5s] 1 OK: Coxeter relations, positive invariant form, full character of (4, 3, 1)
+[    2.3s] 2 OK: 120 Gram blocks (largest 43) exactly positive definite, weights positive
+[   22.6s] 3 level-2 tensors intertwine 140
+[   29.8s] 3 OK: 2901 exact intertwining identities (2242072 tensor entries): S equivariant, S1=0, SOS_P, SOS_T, SOS_k invariant, as polynomial identities
+[   33.0s] 3y OK: y built from 155 projections and 39 rational numbers; equivariant by construction and at test points; delta=1/20
+[   33.1s] 4 invariant dimensions (Molien): {'P': 45, 'T': 45, 2: 857, 3: 1653, 4: 2060}   [all monomials: 1088430]
+[   54.4s] 4 OK tag P: 49 points, evaluation rank mod 268435399 = 45 = dim of invariants => unisolvent; averages invariant
+[   74.3s] 4 OK tag T: 49 points, evaluation rank mod 268435399 = 45 = dim of invariants => unisolvent; averages invariant
+[   90.1s] 4 OK tag 2: 861 points, evaluation rank mod 268435399 = 857 = dim of invariants => unisolvent; averages invariant
+[  117.3s] 4 OK tag 3: 1657 points, evaluation rank mod 268435399 = 1653 = dim of invariants => unisolvent; averages invariant
+[  156.4s] 4 OK tag 4: 2064 points, evaluation rank mod 268435399 = 2060 = dim of invariants => unisolvent; averages invariant
+[  164.1s] 5 tag P: nonzero residuals 0 of 49 points (of 49); bits of the Gram denominator 1662
+[  170.9s]    S values at 49 points; 28 primes, bound 2^630
+[  173.1s] 5 tag T: nonzero residuals 0 of 49 points (of 49); bits of the Gram denominator 1781
+[  219.6s]    S values at 861 points; 28 primes, bound 2^631
+[  260.5s] 5 tag 2: nonzero residuals 0 of 861 points (of 861); bits of the Gram denominator 31396
+[  351.4s]    S values at 1657 points; 28 primes, bound 2^631
+[  493.5s] 5 tag 3: nonzero residuals 0 of 1657 points (of 1657); bits of the Gram denominator 109371
+[  607.3s]    S values at 2064 points; 28 primes, bound 2^631
+[  811.6s] 5 tag 4: nonzero residuals 0 of 2064 points (of 2064); bits of the Gram denominator 109055
+VERDICT: DETERMINISTICALLY VERIFIED degree-4 certificate with multiplier: gap_(4, 3, 1)(w) >= gap_RW(w) for all w>=0 supported on sizes [2, 3, 4]; sha256 d89b8ffdb942c0fa2b78ccb4a8609d3c2ddac800ffd25bcabb1ab650eb2dbf12

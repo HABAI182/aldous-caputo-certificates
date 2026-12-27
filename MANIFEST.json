@@ -46,7 +46,7 @@
    "archive_run_windows_seconds": null,
    "archive_run_github_linux_seconds": null,
    "second_check_windows_seconds": null,
-   "second_check_github_linux_seconds": null,
+   "second_check_github_linux_seconds": 85.7,
    "log": [
     "reports/logs/n7/det2_5_2_restored_clean.txt"
    ],
@@ -81,10 +81,10 @@
     24,
     16
    ],
-   "archive_run_windows_seconds": null,
-   "archive_run_github_linux_seconds": null,
-   "second_check_windows_seconds": null,
-   "second_check_github_linux_seconds": null,
+   "archive_run_windows_seconds": 22.1,
+   "archive_run_github_linux_seconds": 15.8,
+   "second_check_windows_seconds": 5.9,
+   "second_check_github_linux_seconds": 4.9,
    "log": [
     "reports/logs/n7/hashrun_4_3.txt"
    ],
@@ -120,9 +120,9 @@
     61
    ],
    "archive_run_windows_seconds": 86.8,
-   "archive_run_github_linux_seconds": null,
+   "archive_run_github_linux_seconds": 49.8,
    "second_check_windows_seconds": 12.3,
-   "second_check_github_linux_seconds": null,
+   "second_check_github_linux_seconds": 8.3,
    "log": [
     "reports/logs/n7/hashrun_4_2_1.txt"
    ],
@@ -158,9 +158,9 @@
     2
    ],
    "archive_run_windows_seconds": 3.8,
-   "archive_run_github_linux_seconds": null,
-   "second_check_windows_seconds": null,
-   "second_check_github_linux_seconds": null,
+   "archive_run_github_linux_seconds": 2.3,
+   "second_check_windows_seconds": 1.7,
+   "second_check_github_linux_seconds": 1.2,
    "log": [
     "reports/logs/n7/hashrun_3_3_1.txt"
    ],
@@ -198,10 +198,10 @@
     4,
     3
    ],
-   "archive_run_windows_seconds": null,
-   "archive_run_github_linux_seconds": null,
-   "second_check_windows_seconds": null,
-   "second_check_github_linux_seconds": null,
+   "archive_run_windows_seconds": 3.8,
+   "archive_run_github_linux_seconds": 2.8,
+   "second_check_windows_seconds": 2.2,
+   "second_check_github_linux_seconds": 1.6,
    "log": [
     "reports/logs/n7/hashrun_3_2_2.txt"
    ],
@@ -237,9 +237,9 @@
     64
    ],
    "archive_run_windows_seconds": 91.1,
-   "archive_run_github_linux_seconds": null,
+   "archive_run_github_linux_seconds": 51.7,
    "second_check_windows_seconds": 12.4,
-   "second_check_github_linux_seconds": null,
+   "second_check_github_linux_seconds": 8.4,
    "log": [
     "reports/logs/n7/hashrun_3_2_1_1.txt"
    ],
@@ -273,10 +273,10 @@
    "recorded_exact_seconds": [
     1
    ],
-   "archive_run_windows_seconds": null,
-   "archive_run_github_linux_seconds": null,
+   "archive_run_windows_seconds": 0.8,
+   "archive_run_github_linux_seconds": 0.7,
    "second_check_windows_seconds": 2.4,
-   "second_check_github_linux_seconds": null,
+   "second_check_github_linux_seconds": 2.2,
    "log": [
     "reports/logs/mu3_221/verification_log.txt"
    ],
@@ -314,9 +314,9 @@
     138
    ],
    "archive_run_windows_seconds": null,
-   "archive_run_github_linux_seconds": null,
+   "archive_run_github_linux_seconds": 83.2,
    "second_check_windows_seconds": 3.4,
-   "second_check_github_linux_seconds": null,
+   "second_check_github_linux_seconds": 1.1,
    "log": [
     "reports/logs/mu3_321/verification_log.txt"
    ],
@@ -354,9 +354,9 @@
     939
    ],
    "archive_run_windows_seconds": null,
-   "archive_run_github_linux_seconds": null,
+   "archive_run_github_linux_seconds": 1022.5,
    "second_check_windows_seconds": null,
-   "second_check_github_linux_seconds": null,
+   "second_check_github_linux_seconds": 12.6,
    "log": [
     "reports/logs/mu3_331/verification_log.txt"
    ],
@@ -394,9 +394,9 @@
     445
    ],
    "archive_run_windows_seconds": null,
-   "archive_run_github_linux_seconds": null,
+   "archive_run_github_linux_seconds": 419.4,
    "second_check_windows_seconds": null,
-   "second_check_github_linux_seconds": null,
+   "second_check_github_linux_seconds": 77.3,
    "log": [
     "reports/logs/n8_44/verify_44_local.txt"
    ],
@@ -432,9 +432,9 @@
     396
    ],
    "archive_run_windows_seconds": 436.1,
-   "archive_run_github_linux_seconds": null,
-   "second_check_windows_seconds": null,
-   "second_check_github_linux_seconds": null,
+   "archive_run_github_linux_seconds": 364.3,
+   "second_check_windows_seconds": 19.9,
+   "second_check_github_linux_seconds": 12.6,
    "log": [
     "reports/logs/n8_422/verify_422_single_process.txt"
    ],
@@ -468,9 +468,9 @@
    "second_method": "random points or primes, probabilistic",
    "recorded_exact_seconds": null,
    "archive_run_windows_seconds": null,
-   "archive_run_github_linux_seconds": null,
+   "archive_run_github_linux_seconds": 812.4,
    "second_check_windows_seconds": null,
-   "second_check_github_linux_seconds": null,
+   "second_check_github_linux_seconds": 42.9,
    "log": [
     "reports/logs/n8_431/verify_431_fast.txt",
     "reports/logs/n8_431/verify_431_tag4_local.txt"
@@ -512,7 +512,7 @@
    "archive_run_windows_seconds": null,
    "archive_run_github_linux_seconds": null,
    "second_check_windows_seconds": null,
-   "second_check_github_linux_seconds": null,
+   "second_check_github_linux_seconds": 78.9,
    "log": [
     "reports/logs/n8_4211/verify_4211_full_local.txt"
    ],
@@ -547,9 +547,9 @@
     303
    ],
    "archive_run_windows_seconds": 212.5,
-   "archive_run_github_linux_seconds": null,
+   "archive_run_github_linux_seconds": 182.7,
    "second_check_windows_seconds": 128.7,
-   "second_check_github_linux_seconds": null,
+   "second_check_github_linux_seconds": 92.0,
    "log": [
     "reports/logs/n8_521_json/verify_521_local.txt"
    ],
@@ -584,9 +584,9 @@
     683
    ],
    "archive_run_windows_seconds": null,
-   "archive_run_github_linux_seconds": null,
+   "archive_run_github_linux_seconds": 648.2,
    "second_check_windows_seconds": null,
-   "second_check_github_linux_seconds": null,
+   "second_check_github_linux_seconds": 35.5,
    "log": [
     "reports/logs/n8_521_pkl/verify_521_fast.txt"
    ],
@@ -621,9 +621,9 @@
     329
    ],
    "archive_run_windows_seconds": 261.8,
-   "archive_run_github_linux_seconds": null,
-   "second_check_windows_seconds": null,
-   "second_check_github_linux_seconds": null,
+   "archive_run_github_linux_seconds": 270.1,
+   "second_check_windows_seconds": 3.3,
+   "second_check_github_linux_seconds": 1.8,
    "log": [
     "reports/logs/n8_62/verify62_local.txt"
    ],
@@ -660,9 +660,9 @@
     390
    ],
    "archive_run_windows_seconds": null,
-   "archive_run_github_linux_seconds": null,
+   "archive_run_github_linux_seconds": 540.0,
    "second_check_windows_seconds": null,
-   "second_check_github_linux_seconds": null,
+   "second_check_github_linux_seconds": 45.6,
    "log": [
     "reports/logs/n8_53/verify53_local.txt"
    ],

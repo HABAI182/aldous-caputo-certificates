@@ -1,0 +1,2 @@
+control: one weight of S scaled by 1+1e-9
+REJECTED: identity (2) at point 0

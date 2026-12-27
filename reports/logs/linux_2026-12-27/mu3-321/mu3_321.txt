@@ -1,0 +1,8 @@
+[   0s] (0) modules V_(3, 2, 1) (dim 16) and V_(5,1): Coxeter relations, invariant forms, characters: OK
+[  82s] Gram matrices exactly positive definite, blocks: {'S': 10, 'H': 10, 'P': 11, 'T': 11}
+[  82s] (4) covariance y(gx)=g y(x), S(gx)=g S(x) g^T for every adjacent transposition: OK
+[  82s] (1) <y,x> = eta|x|^6 + SOS: OK, eta = 1/20
+[  82s] (2) tr S - 2<y,x> = SOS: OK
+[  82s] (3) <y,(1-(12))x> - tr(S(1-(12))) = SOS: OK
+[  82s] monomials of degree 6 compared: 25836 25836 24543
+CERTIFICATE VALID: lambda_min(L(G),V_(3, 2, 1)) >= 2 gap_RW(G)

@@ -1,0 +1,7 @@
+file sha256 c11a68c395fbd6140b93797256c05a170f9bf3924f125453d0189745e2fd41e7  mu=(4, 2, 2)
+a representation OK  t=0.5s
+b 114 Gram matrices positive definite OK  t=0.6s
+c point 0 (with equivariance of S and y): OK  t=8.8s
+c point 1: OK  t=10.6s
+c point 2: OK  t=12.5s
+VERDICT: ACCEPTED (probabilistic second check) c11a68c395fbd6140b93797256c05a170f9bf3924f125453d0189745e2fd41e7

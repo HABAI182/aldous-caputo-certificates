@@ -1,0 +1,10 @@
+rejected weight of one S square changed by 1e-40
+rejected weight of one T square changed by 1e-40
+rejected weight of one H square changed by 1e-40
+rejected weight of one P square changed by 1e-40
+rejected one T weight made negative
+rejected one coefficient of y changed by 1e-40
+rejected eta = 0
+rejected label mu changed to (3,2)
+rejected one entry of a generator changed by 1e-40
+NEGATIVE CONTROLS PASSED

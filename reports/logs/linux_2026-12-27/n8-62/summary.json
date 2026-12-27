@@ -1,0 +1,38 @@
+{
+ "environment": {
+  "python": "3.12.10",
+  "system": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "cpus": 4,
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "python-flint": "0.9.0",
+  "numba": "0.68.1"
+ },
+ "results": [
+  {
+   "id": "n8_62",
+   "certificate": "certs_62.json.gz",
+   "kind": "exact",
+   "verifier": "verify62.py",
+   "result": "as expected",
+   "exit_code": 0,
+   "seconds": 270.1,
+   "peak_gib_so_far": 0.29,
+   "last_line": "VERDICT: DETERMINISTICALLY VERIFIED degree-6 certificate: gap_(6, 2)(w) >= gap_RW(w) for all w>=0 on the subsets of [8]; sha256 210949863f1f7dd14123342f382453971b77708c4bb8d81b2546a24e201cad41",
+   "sha256": "210949863f1f7dd14123342f382453971b77708c4bb8d81b2546a24e201cad41"
+  },
+  {
+   "id": "n8_62_second",
+   "certificate": "certs_62.json.gz",
+   "kind": "random",
+   "verifier": "verify62b.py",
+   "result": "as expected",
+   "exit_code": 0,
+   "seconds": 2.8,
+   "peak_gib_so_far": 0.29,
+   "last_line": "SECOND CHECK PASSED",
+   "sha256": "210949863f1f7dd14123342f382453971b77708c4bb8d81b2546a24e201cad41"
+  }
+ ]
+}

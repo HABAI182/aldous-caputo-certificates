@@ -1,0 +1,12 @@
+sha256 210949863f1f7dd14123342f382453971b77708c4bb8d81b2546a24e201cad41
+[  1.2s] p=2147483587: S1=0 failures 0; identity T nonzero residuals 0 of 12
+[  1.3s] p=2147483587: identity 2 nonzero residuals 0 of 12
+[  1.4s] p=2147483587: identity 4 nonzero residuals 0 of 12
+[  1.5s] p=2147483587: identity 5 nonzero residuals 0 of 12
+[  1.6s] p=2147483587: identity 6 nonzero residuals 0 of 12
+[  2.3s] p=2147483579: S1=0 failures 0; identity T nonzero residuals 0 of 12
+[  2.4s] p=2147483579: identity 2 nonzero residuals 0 of 12
+[  2.5s] p=2147483579: identity 4 nonzero residuals 0 of 12
+[  2.5s] p=2147483579: identity 5 nonzero residuals 0 of 12
+[  2.6s] p=2147483579: identity 6 nonzero residuals 0 of 12
+SECOND CHECK PASSED

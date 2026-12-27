@@ -1,0 +1,4 @@
+(5, 2) degree 8 blocks 85 Gram entry types {'int'} tags ['2', '3', '4', '5', 'S', 'T'] 2.7s
+all Gram positive definite (characteristic polynomial signs), weights positive: True 11.1s
+point 0 residuals zero True S1=0 True equivariant True slack invariant True 85.4s
+REFEREE CHECK (5, 2) PASS

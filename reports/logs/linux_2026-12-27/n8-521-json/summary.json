@@ -1,0 +1,38 @@
+{
+ "environment": {
+  "python": "3.12.10",
+  "system": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "cpus": 4,
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "python-flint": "0.9.0",
+  "numba": "0.68.1"
+ },
+ "results": [
+  {
+   "id": "n8_521_json",
+   "certificate": "cert_5_2_1.json.gz",
+   "kind": "exact",
+   "verifier": "verify_521.py",
+   "result": "as expected",
+   "exit_code": 0,
+   "seconds": 182.7,
+   "peak_gib_so_far": 2.45,
+   "last_line": "ACCEPTED: lambda_min(L(w) on V_(5,2,1)) >= gap_RW(w) for all hyperedge weights w >= 0 on 8 points (by the proof in README.md)",
+   "sha256": "bcb4f942905fa176c8699cfa4f69ab33a08fcbf386ca9cef68dbb76104631c49"
+  },
+  {
+   "id": "n8_521_json_second",
+   "certificate": "cert_5_2_1.json.gz",
+   "kind": "random",
+   "verifier": "crosscheck_521.py",
+   "result": "as expected",
+   "exit_code": 0,
+   "seconds": 92.0,
+   "peak_gib_so_far": 2.45,
+   "last_line": "CROSS-CHECK PASSED",
+   "sha256": "bcb4f942905fa176c8699cfa4f69ab33a08fcbf386ca9cef68dbb76104631c49"
+  }
+ ]
+}

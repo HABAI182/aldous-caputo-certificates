@@ -1,0 +1,38 @@
+{
+ "environment": {
+  "python": "3.12.10",
+  "system": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "cpus": 4,
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "python-flint": "0.9.0",
+  "numba": "0.68.1"
+ },
+ "results": [
+  {
+   "id": "n8_44_second",
+   "certificate": "exact3b_4_4.pkl",
+   "kind": "random",
+   "verifier": "verify3.py",
+   "result": "as expected",
+   "exit_code": 0,
+   "seconds": 77.3,
+   "peak_gib_so_far": 0.87,
+   "last_line": "VERDICT: VALID degree-8 certificate: gap_(4, 4)(w) >= gap_RW(w) for all w>=0 on sizes [2, 3, 4]; sizes > 4 are automatic (P_A=0)",
+   "sha256": "3aa34dad9c1e980ebe3b9641998e27610c6c7775f7ff8040ab8783abd47257fe"
+  },
+  {
+   "id": "ctl_44_second",
+   "certificate": "exact3b_4_4.pkl",
+   "kind": "control",
+   "verifier": "verify3.py",
+   "result": "as expected",
+   "exit_code": 0,
+   "seconds": 58.7,
+   "peak_gib_so_far": 0.87,
+   "last_line": "VERDICT: REJECTED",
+   "sha256": "3aa34dad9c1e980ebe3b9641998e27610c6c7775f7ff8040ab8783abd47257fe"
+  }
+ ]
+}

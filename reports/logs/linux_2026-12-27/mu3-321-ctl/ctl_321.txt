@@ -1,0 +1,10 @@
+rejected one S Gram entry changed by 1e-40 ['AssertionError: identity (2)']
+rejected one H Gram entry changed by 1e-40 ['AssertionError: identity (3)']
+rejected one T Gram entry changed by 1e-40 ['AssertionError: identity (2)']
+rejected one coefficient of y changed by 1e-40 ['AssertionError: identity (1)']
+rejected one H Gram diagonal entry made negative ['AssertionError: Gram matrix not positive definite']
+rejected one integer of an S basis vector changed by 1 ['AssertionError: covariance fails']
+rejected eta changed to 1/21 ['AssertionError: identity (1)']
+rejected constant raised to 2.000001 ['AssertionError: identity (2)']
+rejected label mu changed to (3,3) ['AssertionError']
+NEGATIVE CONTROLS PASSED

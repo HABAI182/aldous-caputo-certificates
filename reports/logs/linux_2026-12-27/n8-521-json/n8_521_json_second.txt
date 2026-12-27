@@ -1,0 +1,15 @@
+point 0 m equal
+point 0 tr equal
+point 0 k2 equal
+point 0 k3 equal
+point 0 k4 equal
+point 0 k5 equal
+45s
+point 1 m equal
+point 1 tr equal
+point 1 k2 equal
+point 1 k3 equal
+point 1 k4 equal
+point 1 k5 equal
+92s
+CROSS-CHECK PASSED

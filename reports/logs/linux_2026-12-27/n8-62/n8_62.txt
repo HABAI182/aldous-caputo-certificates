@@ -1,0 +1,18 @@
+[    0.8s] loaded certs_62.json.gz sha256=210949863f1f7dd14123342f382453971b77708c4bb8d81b2546a24e201cad41: mu=(6, 2) dim=20, 106 blocks, sizes [2, 4, 5, 6]; part ALL slice (0, 1)
+[    1.0s] 1 OK: V_(6,2) (Coxeter, invariant form, character); P_[7]=P_[8]=0; L_[3]=(2/3) sum of pair terms on V and on R^8
+[    1.2s] 2 OK: 106 Gram blocks (largest 42) and 16 multiplier matrices exactly positive definite, weights positive
+[    2.5s] 3 the 1540 cubic covariants are linearly independent
+[    8.6s] 3 cubic covariants intertwine: 112 identities; multiplier y equivariant
+[   18.4s] 3 OK: 2589 exact intertwining identities: S equivariant, S1=0, SOS_T and SOS_k invariant
+[   18.5s] 4 invariant dimensions in degree 6 (Molien): {'T': 28, 2: 309, 4: 626, 5: 514, 6: 309}
+[   22.6s] 4 OK tag T: 32 points, evaluation rank mod 2147483629 = 28 = dim of invariants => unisolvent
+[   29.2s] 4 OK tag 2: 313 points, evaluation rank mod 2147483629 = 309 = dim of invariants => unisolvent
+[   39.7s] 4 OK tag 4: 630 points, evaluation rank mod 2147483629 = 626 = dim of invariants => unisolvent
+[   48.6s] 4 OK tag 5: 518 points, evaluation rank mod 2147483629 = 514 = dim of invariants => unisolvent
+[   55.3s] 4 OK tag 6: 313 points, evaluation rank mod 2147483629 = 309 = dim of invariants => unisolvent
+[   59.2s] 5 tag T: nonzero residuals 0 of 32 points (of 32); bits of the Gram denominator 1056
+[   91.2s] 5 tag 2: nonzero residuals 0 of 313 points (of 313); bits of the Gram denominator 7475
+[  164.9s] 5 tag 4: nonzero residuals 0 of 630 points (of 630); bits of the Gram denominator 19374
+[  229.8s] 5 tag 5: nonzero residuals 0 of 518 points (of 518); bits of the Gram denominator 18550
+[  269.9s] 5 tag 6: nonzero residuals 0 of 313 points (of 313); bits of the Gram denominator 11012
+VERDICT: DETERMINISTICALLY VERIFIED degree-6 certificate: gap_(6, 2)(w) >= gap_RW(w) for all w>=0 on the subsets of [8]; sha256 210949863f1f7dd14123342f382453971b77708c4bb8d81b2546a24e201cad41

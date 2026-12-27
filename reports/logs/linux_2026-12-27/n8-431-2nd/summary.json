@@ -1,0 +1,62 @@
+{
+ "environment": {
+  "python": "3.12.10",
+  "system": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "cpus": 4,
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "python-flint": "0.9.0",
+  "numba": "0.68.1"
+ },
+ "results": [
+  {
+   "id": "n8_431_second",
+   "certificate": "ycert_4_3_1.pkl",
+   "kind": "random",
+   "verifier": "verify_y2.py",
+   "result": "as expected",
+   "exit_code": 0,
+   "seconds": 42.9,
+   "peak_gib_so_far": 0.95,
+   "last_line": "VERDICT: ACCEPTED (probabilistic second check) d89b8ffdb942c0fa2b78ccb4a8609d3c2ddac800ffd25bcabb1ab650eb2dbf12",
+   "sha256": "d89b8ffdb942c0fa2b78ccb4a8609d3c2ddac800ffd25bcabb1ab650eb2dbf12"
+  },
+  {
+   "id": "ctl_431_G",
+   "certificate": "ycert_4_3_1.pkl",
+   "kind": "control",
+   "verifier": "verify_y_fast.py",
+   "result": "as expected",
+   "exit_code": 1,
+   "seconds": 40.4,
+   "peak_gib_so_far": 1.24,
+   "last_line": "VERDICT: REJECTED - identity P: 49 nonzero residuals",
+   "sha256": "d89b8ffdb942c0fa2b78ccb4a8609d3c2ddac800ffd25bcabb1ab650eb2dbf12"
+  },
+  {
+   "id": "ctl_431_Y",
+   "certificate": "ycert_4_3_1.pkl",
+   "kind": "control",
+   "verifier": "verify_y_fast.py",
+   "result": "as expected",
+   "exit_code": 1,
+   "seconds": 40.7,
+   "peak_gib_so_far": 1.24,
+   "last_line": "VERDICT: REJECTED - identity P: 49 nonzero residuals",
+   "sha256": "d89b8ffdb942c0fa2b78ccb4a8609d3c2ddac800ffd25bcabb1ab650eb2dbf12"
+  },
+  {
+   "id": "ctl_431_second",
+   "certificate": "ycert_4_3_1.pkl",
+   "kind": "control",
+   "verifier": "verify_y2.py",
+   "result": "as expected",
+   "exit_code": 0,
+   "seconds": 11.0,
+   "peak_gib_so_far": 1.24,
+   "last_line": "VERDICT: REJECTED d89b8ffdb942c0fa2b78ccb4a8609d3c2ddac800ffd25bcabb1ab650eb2dbf12",
+   "sha256": "d89b8ffdb942c0fa2b78ccb4a8609d3c2ddac800ffd25bcabb1ab650eb2dbf12"
+  }
+ ]
+}

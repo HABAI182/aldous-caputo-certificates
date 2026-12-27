@@ -1,0 +1,6 @@
+[    0.0s] control: one block tensor entry changed by 1
+[    0.0s] loaded /home/runner/work/aldous-caputo-certificates/aldous-caputo-certificates/certificates/exact3_3_3_1.pkl: mu=(3, 3, 1) dim=21 degree 2d=4 sizes [2, 3], 47 blocks
+[    0.1s] 1 OK: Coxeter relations, positive invariant form, full character of (3, 3, 1)
+[    0.1s] 2 OK: 47 Gram blocks (largest 10) exactly positive definite, weights positive
+[    0.5s] FAILED: intertwining of block 2 ((1, 1), (1, 1, 1, 1, 1)) generator 5
+VERDICT: REJECTED - intertwining of block 2 ((1, 1), (1, 1, 1, 1, 1)) generator 5

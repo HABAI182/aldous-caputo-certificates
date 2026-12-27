@@ -1,0 +1,3 @@
+cert_331.json.gz p 67108837 seed 1 tamper None | (0) relations, invariant forms, characters exact OK, orbit 5040 0s
+failing points per identity: {'(1)': 0, '(2)': 0, '(3)': 0, '(4)y': 0, '(4)S': 0} | blocks 57 min eigenvalue of unit-diagonal scaled Gram [float]: 7.021e-03 | nonzero values: 5040 5040 12s
+PASS
