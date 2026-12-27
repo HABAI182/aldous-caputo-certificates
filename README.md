@@ -61,6 +61,8 @@ cat exact3b_5_2.pkl.part0 exact3b_5_2.pkl.part1 exact3b_5_2.pkl.part2 > exact3b_
 sha256sum -c ../../SHA256SUMS.release
 ```
 
+On Windows join the parts in `cmd` with `copy /b exact3b_5_2.pkl.part0+exact3b_5_2.pkl.part1+exact3b_5_2.pkl.part2 exact3b_5_2.pkl`. Do not use `cat` with `>` in Windows PowerShell, which damages binary files.
+
 **Pickle files.** Loading a pickle can execute code. `scripts/scan_pickle.py` lists what a file would import without loading it; the files here refer only to `fractions.Fraction`, NumPy arrays and one empty class. Compare the SHA-256 value first in any case.
 
 ## What the verifiers do

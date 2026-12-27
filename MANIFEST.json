@@ -431,7 +431,7 @@
    "recorded_exact_seconds": [
     396
    ],
-   "archive_run_windows_seconds": null,
+   "archive_run_windows_seconds": 436.1,
    "archive_run_github_linux_seconds": null,
    "second_check_windows_seconds": null,
    "second_check_github_linux_seconds": null,
@@ -546,9 +546,9 @@
    "recorded_exact_seconds": [
     303
    ],
-   "archive_run_windows_seconds": null,
+   "archive_run_windows_seconds": 212.5,
    "archive_run_github_linux_seconds": null,
-   "second_check_windows_seconds": 135.2,
+   "second_check_windows_seconds": 128.7,
    "second_check_github_linux_seconds": null,
    "log": [
     "reports/logs/n8_521_json/verify_521_local.txt"

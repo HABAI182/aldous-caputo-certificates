@@ -25,14 +25,14 @@ Peak memory is the largest single process up to that job in the same group; `ver
 | `mu3_331` | exact | `cert_331.json.gz` | - | - | - |
 | `n8_44` | exact | `exact3b_4_4.pkl` | - | - | - |
 | `n8_44_second` | random | `exact3b_4_4.pkl` | - | - | - |
-| `n8_422` | exact | `ycert_4_2_2.pkl` | FAILED | - | - |
+| `n8_422` | exact | `ycert_4_2_2.pkl` | 436.1 | - | - |
 | `n8_422_second` | random | `ycert_4_2_2.pkl` | - | - | - |
 | `n8_431` | exact | `ycert_4_3_1.pkl` | - | - | - |
 | `n8_431_second` | random | `ycert_4_3_1.pkl` | - | - | - |
 | `n8_4211` | exact | `rcert_4_2_1_1.pkl` | - | - | - |
 | `n8_4211_second` | random | `rcert_4_2_1_1.pkl` | - | - | - |
-| `n8_521_json` | exact | `cert_5_2_1.json.gz` | FAILED | - | - |
-| `n8_521_json_second` | random | `cert_5_2_1.json.gz` | 135.2 | - | - |
+| `n8_521_json` | exact | `cert_5_2_1.json.gz` | 212.5 | - | - |
+| `n8_521_json_second` | random | `cert_5_2_1.json.gz` | 128.7 | - | - |
 | `n8_521_pkl` | exact | `ycert_5_2_1.pkl` | - | - | - |
 | `n8_521_pkl_second` | random | `ycert_5_2_1.pkl` | - | - | - |
 | `n8_62` | exact | `certs_62.json.gz` | 261.8 | - | - |
