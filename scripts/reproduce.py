@@ -7,7 +7,7 @@ For every selected job this script
   4. runs the verifier and accepts the job only if the expected verdict line is printed and the exit code is the expected one.
 Logs and summary.json go to run_logs/.
 
-usage: python scripts/reproduce.py [--group quick|standard|all|controls|second] [--only id,id] [--list] [--procs N] [--timeout SECONDS] [--no-download]
+usage: python scripts/reproduce.py [--group quick|standard|all|controls|second] [--only id,id,...] [--list] [--procs N] [--timeout SECONDS] [--no-download]
   quick     the certificates stored in this repository that finish in about a minute each (default)
   standard  every check except the two longest certificates, (5,2) and (4,2,1,1)
   all       everything
@@ -95,11 +95,11 @@ def run(job, path, tmp, a):
     return dict(id=job['id'], certificate=job['cert'], kind=job['kind'], verifier=[c for c in job['cmd'] if c.endswith('.py')][0], result='timeout' if code == 'timeout' else 'as expected' if good else 'FAILED', exit_code=code, seconds=round(time.time() - t, 1), peak_gib_so_far=peak(), last_line=last[0][:300])
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--group', default='quick', choices=['quick', 'standard', 'all', 'controls', 'second']); ap.add_argument('--only'); ap.add_argument('--list', action='store_true')
+    ap = argparse.ArgumentParser(); ap.add_argument('--group', default='quick', choices=['quick', 'standard', 'all', 'controls', 'second']); ap.add_argument('--only', nargs='+', help='job names, separated by commas or spaces'); ap.add_argument('--list', action='store_true')
     ap.add_argument('--procs', type=int, default=2, help='worker processes for verify_blocks (memory grows with it)'); ap.add_argument('--timeout', type=int, default=6 * 3600); ap.add_argument('--no-download', action='store_true'); a = ap.parse_args()
     jobs = json.loads((ROOT / 'scripts' / 'jobs.json').read_text())['jobs']; ids = [j['id'] for j in jobs]
     if a.only:
-        pick = a.only.split(','); unknown = set(pick) - set(ids)
+        pick = [i for part in a.only for i in part.split(',') if i]; unknown = set(pick) - set(ids)
         if unknown: raise SystemExit(f'unknown job: {sorted(unknown)}')
     else: pick = {'quick': QUICK, 'all': ids, 'standard': [i for i in ids if i not in LONG], 'controls': [j['id'] for j in jobs if j['kind'] == 'control'], 'second': [j['id'] for j in jobs if j['kind'] == 'random']}[a.group]
     need = {j['needs'] for j in jobs if j['id'] in pick and 'needs' in j}; sel = [j for j in jobs if j['id'] in pick or j['id'] in need]
