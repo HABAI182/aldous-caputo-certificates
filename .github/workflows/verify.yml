@@ -6,7 +6,7 @@ on:
     paths: ['verifiers/**', 'scripts/**', 'certificates/**', 'SHA256SUMS*', '.github/workflows/verify.yml']
   workflow_dispatch:
     inputs:
-      groups: {description: 'all, or names from scripts/ci_matrix.json separated by commas', type: string, default: all}
+      groups: {description: 'all, parts, or names from scripts/ci_matrix.json separated by commas', type: string, default: all}
 permissions:
   contents: read
 jobs:
@@ -33,7 +33,7 @@ jobs:
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, os
           want = os.environ['GROUPS_WANTED'].replace(' ', '').split(','); rows = json.load(open('scripts/ci_matrix.json'))
-          print('matrix=' + json.dumps({'include': [r for r in rows if want == ['all'] or r['name'] in want]}))
+          print('matrix=' + json.dumps({'include': [r for r in rows if r['name'] in want or want == ['all'] and not r['name'].startswith('part-') or want == ['parts'] and r['name'].startswith('part-')]}))
           PY
   full:
     needs: plan

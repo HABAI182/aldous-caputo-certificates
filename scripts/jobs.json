@@ -1,5 +1,5 @@
 {
- "comment": "One entry per check. kind: exact = finite exact computation covering every step; random = exact or modular arithmetic at random points (probabilistic); control = altered copies, which must be rejected. {cert} is the certificate file, {tmp} a scratch folder, {procs} the number of worker processes.",
+ "comment": "One entry per check. kind: exact = finite exact computation covering every step; random = exact or modular arithmetic at random points (probabilistic); control = altered copies, which must be rejected. part = one part of an exact verification; the parts n7_52_part1 to n7_52_part4, and the six parts n8_4211_*, each cover a complete one. {cert} is the certificate file, {tmp} a scratch folder, {procs} the number of worker processes.",
  "jobs": [
   {"id": "n7_322", "cert": "exact3_3_2_2.pkl", "kind": "exact", "cmd": ["verify_det2.py", "{cert}"], "expect": "DETERMINISTICALLY VERIFIED"},
   {"id": "n7_331", "cert": "exact3_3_3_1.pkl", "kind": "exact", "cmd": ["verify_det2.py", "{cert}"], "expect": "DETERMINISTICALLY VERIFIED"},
@@ -48,6 +48,16 @@
   {"id": "ctl_44_second", "cert": "exact3b_4_4.pkl", "kind": "control", "cmd": ["verify3.py", "{cert}", "1", "corrupt"], "expect": "VERDICT: REJECTED", "expect_exit": null},
   {"id": "ctl_431_G", "cert": "ycert_4_3_1.pkl", "kind": "control", "cmd": ["verify_y_fast.py", "{cert}", "part=P", "corruptG:P"], "expect": "VERDICT: REJECTED", "expect_exit": 1},
   {"id": "ctl_431_Y", "cert": "ycert_4_3_1.pkl", "kind": "control", "cmd": ["verify_y_fast.py", "{cert}", "part=P", "corruptY"], "expect": "VERDICT: REJECTED", "expect_exit": 1},
-  {"id": "ctl_431_second", "cert": "ycert_4_3_1.pkl", "kind": "control", "cmd": ["verify_y2.py", "{cert}", "1", "1", "corrupt"], "expect": "VERDICT: REJECTED", "expect_exit": null}
+  {"id": "ctl_431_second", "cert": "ycert_4_3_1.pkl", "kind": "control", "cmd": ["verify_y2.py", "{cert}", "1", "1", "corrupt"], "expect": "VERDICT: REJECTED", "expect_exit": null},
+  {"id": "n7_52_part1", "cert": "exact3b_5_2.pkl", "kind": "part", "cmd": ["verify_det2.py", "{cert}", "only=T,2"], "expect": "deterministically verified (partial run)"},
+  {"id": "n7_52_part2", "cert": "exact3b_5_2.pkl", "kind": "part", "cmd": ["verify_det2.py", "{cert}", "only=3"], "expect": "deterministically verified (partial run)"},
+  {"id": "n7_52_part3", "cert": "exact3b_5_2.pkl", "kind": "part", "cmd": ["verify_det2.py", "{cert}", "only=4"], "expect": "deterministically verified (partial run)"},
+  {"id": "n7_52_part4", "cert": "exact3b_5_2.pkl", "kind": "part", "cmd": ["verify_det2.py", "{cert}", "only=5"], "expect": "deterministically verified (partial run)"},
+  {"id": "n8_4211_struct", "cert": "rcert_4_2_1_1.pkl", "kind": "part", "cmd": ["verify_r.py", "{cert}", "part=struct"], "expect": "VERDICT: steps 1-3 passed for sha256 898af702651c93d7a2f69ab0f2ec2cf25ac3851355cc82312400e20d3d095186"},
+  {"id": "n8_4211_T2", "cert": "rcert_4_2_1_1.pkl", "kind": "part", "cmd": ["verify_r.py", "{cert}", "part=T,2"], "expect": "VERDICT: identities ['T', 2] passed (steps 1,4,5; slice 0/1)"},
+  {"id": "n8_4211_3_0", "cert": "rcert_4_2_1_1.pkl", "kind": "part", "cmd": ["verify_r.py", "{cert}", "part=3", "slice=0/4"], "expect": "VERDICT: identities [3] passed (steps 1,4,5; slice 0/4)"},
+  {"id": "n8_4211_3_1", "cert": "rcert_4_2_1_1.pkl", "kind": "part", "cmd": ["verify_r.py", "{cert}", "part=3", "slice=1/4"], "expect": "VERDICT: identities [3] passed (steps 1,4,5; slice 1/4)"},
+  {"id": "n8_4211_3_2", "cert": "rcert_4_2_1_1.pkl", "kind": "part", "cmd": ["verify_r.py", "{cert}", "part=3", "slice=2/4"], "expect": "VERDICT: identities [3] passed (steps 1,4,5; slice 2/4)"},
+  {"id": "n8_4211_3_3", "cert": "rcert_4_2_1_1.pkl", "kind": "part", "cmd": ["verify_r.py", "{cert}", "part=3", "slice=3/4"], "expect": "VERDICT: identities [3] passed (steps 1,4,5; slice 3/4)"}
  ]
 }

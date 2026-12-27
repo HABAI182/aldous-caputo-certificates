@@ -52,7 +52,11 @@
    ],
    "jobs": [
     "n7_52",
-    "n7_52_second"
+    "n7_52_second",
+    "n7_52_part1",
+    "n7_52_part2",
+    "n7_52_part3",
+    "n7_52_part4"
    ],
    "source_workspace": "aldous_caputo_phase1/workspace"
   },
@@ -518,7 +522,13 @@
    ],
    "jobs": [
     "n8_4211",
-    "n8_4211_second"
+    "n8_4211_second",
+    "n8_4211_struct",
+    "n8_4211_T2",
+    "n8_4211_3_0",
+    "n8_4211_3_1",
+    "n8_4211_3_2",
+    "n8_4211_3_3"
    ],
    "source_workspace": "aldous_caputo_mu4_exact_4211/workspace/certs"
   },

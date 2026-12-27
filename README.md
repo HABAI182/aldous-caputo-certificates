@@ -48,6 +48,7 @@ sh scripts/reproduce.sh                      # Linux, macOS: quick group, a few 
 sh scripts/reproduce.sh --group standard     # everything except the two longest certificates
 sh scripts/reproduce.sh --group all          # everything; downloads 4.5 GB
 sh scripts/reproduce.sh --only n7_52         # single jobs; --list shows the names
+sh scripts/reproduce.sh --group parts        # the two longest checks in ten parts, for several computers
 ```
 
 The script downloads missing large files, compares every SHA-256 value, reads pickle files without executing them, runs the verifiers and writes `run_logs/summary.json`. A job counts as passed only if the expected verdict line appears. Measured times and memory are in `reports/verification_times.md`.

@@ -7,10 +7,11 @@ For every selected job this script
   4. runs the verifier and accepts the job only if the expected verdict line is printed and the exit code is the expected one.
 Logs and summary.json go to run_logs/.
 
-usage: python scripts/reproduce.py [--group quick|standard|all|controls|second] [--only id,id,...] [--list] [--procs N] [--timeout SECONDS] [--no-download]
+usage: python scripts/reproduce.py [--group quick|standard|all|controls|second|parts] [--only id,id,...] [--list] [--procs N] [--timeout SECONDS] [--no-download]
   quick     the certificates stored in this repository that finish in about a minute each (default)
   standard  every check except the two longest certificates, (5,2) and (4,2,1,1)
   all       everything
+  parts     (5,2) and (4,2,1,1) again in ten parts, which can run on different computers
 The exit code is 0 only if every selected job passed."""
 import argparse, hashlib, json, os, platform, re, subprocess, sys, tempfile, time, urllib.request
 from pathlib import Path
@@ -95,13 +96,13 @@ def run(job, path, tmp, a):
     return dict(id=job['id'], certificate=job['cert'], kind=job['kind'], verifier=[c for c in job['cmd'] if c.endswith('.py')][0], result='timeout' if code == 'timeout' else 'as expected' if good else 'FAILED', exit_code=code, seconds=round(time.time() - t, 1), peak_gib_so_far=peak(), last_line=last[0][:300])
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--group', default='quick', choices=['quick', 'standard', 'all', 'controls', 'second']); ap.add_argument('--only', nargs='+', help='job names, separated by commas or spaces'); ap.add_argument('--list', action='store_true')
+    ap = argparse.ArgumentParser(); ap.add_argument('--group', default='quick', choices=['quick', 'standard', 'all', 'controls', 'second', 'parts']); ap.add_argument('--only', nargs='+', help='job names, separated by commas or spaces'); ap.add_argument('--list', action='store_true')
     ap.add_argument('--procs', type=int, default=2, help='worker processes for verify_blocks (memory grows with it)'); ap.add_argument('--timeout', type=int, default=6 * 3600); ap.add_argument('--no-download', action='store_true'); a = ap.parse_args()
-    jobs = json.loads((ROOT / 'scripts' / 'jobs.json').read_text())['jobs']; ids = [j['id'] for j in jobs]
+    jobs = json.loads((ROOT / 'scripts' / 'jobs.json').read_text())['jobs']; ids = [j['id'] for j in jobs]; whole = [j['id'] for j in jobs if j['kind'] != 'part']
     if a.only:
         pick = [i for part in a.only for i in part.split(',') if i]; unknown = set(pick) - set(ids)
         if unknown: raise SystemExit(f'unknown job: {sorted(unknown)}')
-    else: pick = {'quick': QUICK, 'all': ids, 'standard': [i for i in ids if i not in LONG], 'controls': [j['id'] for j in jobs if j['kind'] == 'control'], 'second': [j['id'] for j in jobs if j['kind'] == 'random']}[a.group]
+    else: pick = {'quick': QUICK, 'all': whole, 'standard': [i for i in whole if i not in LONG], 'parts': [i for i in ids if i not in whole], 'controls': [j['id'] for j in jobs if j['kind'] == 'control'], 'second': [j['id'] for j in jobs if j['kind'] == 'random']}[a.group]
     need = {j['needs'] for j in jobs if j['id'] in pick and 'needs' in j}; sel = [j for j in jobs if j['id'] in pick or j['id'] in need]
     if a.list:
         for j in sel: print(f"{j['id']:20} {j['kind']:8} {j['cert']}")
@@ -126,7 +127,7 @@ def main():
     bad = [r['id'] for r in res if r['result'] != 'as expected']
     (LOGS / 'summary.json').write_text(json.dumps(dict(environment=env, results=res), indent=1), encoding='utf-8')
     count = lambda k: f"{sum(r['kind'] == k and r['result'] == 'as expected' for r in res)}/{sum(r['kind'] == k for r in res)}"
-    print(f"\nexact checks {count('exact')}, random-point checks {count('random')}, rejected controls {count('control')}"); print('ALL SELECTED JOBS AS EXPECTED' if not bad else f'NOT AS EXPECTED: {bad}')
+    print(f"\nexact checks {count('exact')}, random-point checks {count('random')}, rejected controls {count('control')}, parts {count('part')}"); print('ALL SELECTED JOBS AS EXPECTED' if not bad else f'NOT AS EXPECTED: {bad}')
     return 1 if bad else 0
 
 if __name__ == '__main__': sys.exit(main())
